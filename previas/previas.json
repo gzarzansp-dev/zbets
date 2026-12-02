@@ -1,6 +1,266 @@
 {
- "contrastado": "2 dic 2026",
+ "contrastado": "2 dic 2026, 12:00",
  "previas": [
+  {
+   "id": "nas-qad",
+   "comp": "saudi",
+   "h": "saudi-nas",
+   "a": "saudi-qad",
+   "d": 2,
+   "date": "vie 4 dic",
+   "time": "18:30",
+   "venue": "Al-Awwal Park (Riad) · Liga Saudí, jornada 14",
+   "tag": "Duelo por el liderato",
+   "ctx": [
+    "Al-Nassr y Al-Qadsiah llegan empatados a 31 puntos tras 13 jornadas; el Al-Hilal suma 30 con dos partidos menos (World Soccer Talk).",
+    "El Al-Qadsiah ha ganado los cinco últimos duelos directos, incluido un 3-1 en el más reciente (Telecomasia).",
+    "Hora: ESPN la da a las 12:30 (hora del este de EE. UU.) y Telecomasia a las 17:30 (UTC): ambas equivalen a las 18:30 en España.",
+    "El derbi Al-Nassr–Al-Hilal que figuraba antes no se juega esta semana: el borrador de la liga lo sitúa en la jornada 17, entre el 31 de diciembre y el 2 de enero (LiveScore)."
+   ],
+   "form": [
+    [
+     "Al Nassr",
+     "Pleno de seis victorias en casa en liga; ganó 1-0 al Al-Hazem tras caer 3-1 ante el Al-Ahli."
+    ],
+    [
+     "Al Qadsiah",
+     "Cuatro victorias seguidas y diez partidos sin perder fuera."
+    ]
+   ],
+   "bajas": {
+    "h": [
+     [
+      "Sultan Al-Ghannam",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Nawaf Al-Aqidi",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Nader Al-Sharari",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Kingsley Coman",
+      "Baja",
+      "Lesión"
+     ]
+    ],
+    "a": [
+     [
+      "Mateo Retegui",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Christopher Bonsu Baah",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Nahitan Nández",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Ali Badra Diabaté",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Waleed Al-Ahmad",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Ali Hazazi",
+      "Baja",
+      "Lesión"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Puntos tras 13 jornadas",
+     "31",
+     "31"
+    ],
+    [
+     "Goles a favor / en contra",
+     "30 / 14",
+     "34 / 12"
+    ]
+   ],
+   "mercado": "Telecomasia no se moja en el 1X2 y espera goles de ambos: «Ambos marcan y más de 2.5» a 1,60 en 1xBet.",
+   "ang": [
+    "Dos ataques potentes y un historial reciente con goles: «Ambos marcan» y «Más de 2.5 goles» tienen respaldo.",
+    "El Al-Qadsiah domina el cara a cara: el hándicap asiático +0.5 visitante es una alternativa al favorito local."
+   ],
+   "src": [
+    [
+     "ESPN · calendario de la Liga Saudí",
+     "https://www.espn.com/soccer/schedule/_/league/ksa.1/saudi-pro-league"
+    ],
+    [
+     "Telecomasia · previa Al Nassr–Al Qadsiah",
+     "https://www.telecomasia.net/sports-betting/tips/football/al-nassr-vs-al-qadsiah-match-prediction-04-december-2026/"
+    ],
+    [
+     "World Soccer Talk · el Al-Nassr tras 13 jornadas",
+     "https://worldsoccertalk.com/news/cristiano-ronaldo-sends-warning-to-saudi-pro-league-rivals-as-al-nassr-repeats-key-detail-from-title-winning-season-after-13-rounds/"
+    ],
+    [
+     "LiveScore · fechas de los derbis de la Liga Saudí",
+     "https://www.livescore.com/en/news/football/more/al-hilal-and-al-nassr-among-the-highlights-when-will-the-derby-and-clasico-matches-be-held-in-the-roshn-league-goal/"
+    ],
+    [
+     "Fancode · Al-Nassr–Al-Qadsiah (J14)",
+     "https://www.fancode.com/football/tour/roshn-saudi-league-20262027-19802831/video-highlights/r14-alnassr-fc-vs-alqadsiah-fc-preview-roshn-saudi-league-202627-230272"
+    ]
+   ],
+   "nb": "Bajas según una sola fuente (Telecomasia); sin parte oficial de los clubes. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Al Nassr",
+   "an": "Al Qadsiah"
+  },
+  {
+   "id": "scl-fcp",
+   "comp": "portugal",
+   "h": "portugal-scl",
+   "a": "portugal-fcp",
+   "d": 3,
+   "date": "sáb 5 dic",
+   "time": "19:00",
+   "venue": "Azores · Liga Portugal, jornada 13",
+   "tag": "Visita del líder",
+   "ctx": [
+    "El Oporto llega como líder de la liga portuguesa y este curso fichó a Chris Smalling (Football Web Pages).",
+    "Flashscore lo sitúa el sábado 5 a las 18:00 hora de Portugal (19:00 en España).",
+    "En la misma jornada, el Sporting abre el viernes ante el Marítimo y el Benfica visita al Nacional el sábado."
+   ],
+   "form": [
+    [
+     "Santa Clara",
+     "Sin datos de forma contrastados."
+    ],
+    [
+     "Oporto",
+     "Líder de la liga."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "Un líder a domicilio en las Azores, con viaje largo: el hándicap asiático puede ofrecer mejor cuota que el 1X2 del Oporto."
+   ],
+   "src": [
+    [
+     "Flashscore · horarios de las jornadas 13 y 14",
+     "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-datas-e-horas-dos-jogos-das-13-e-14-jornadas/lGuJkwIj/"
+    ],
+    [
+     "Football Web Pages · Liga Portugal en diciembre",
+     "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+    ]
+   ],
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Santa Clara",
+   "an": "Porto"
+  },
+  {
+   "id": "bas-fb",
+   "comp": "superlig",
+   "h": "superlig-bas",
+   "a": "superlig-fb",
+   "d": 3,
+   "date": "sáb 5 dic",
+   "time": "17:00",
+   "venue": "Başakşehir Fatih Terim · Süper Lig, jornada 14",
+   "tag": "Visita grande en Estambul",
+   "ctx": [
+    "Es el partido grande de la jornada turca: el Fenerbahçe visita al Başakşehir el sábado a las 16:00 UTC (17:00 en España), según FotMob y Mackolik.",
+    "El Başakşehir llega con cuatro victorias seguidas; el Fenerbahçe, con cuatro triunfos y un empate en sus últimos cinco, incluidos Shakhtar y Liverpool.",
+    "Historial: 20 victorias del Fenerbahçe, 9 del Başakşehir y 5 empates (FotMob).",
+    "El Fenerbahçe–Trabzonspor que figuraba antes es el domingo 13, fuera del plazo de siete días."
+   ],
+   "form": [
+    [
+     "Başakşehir",
+     "Cuatro victorias seguidas (Eyüpspor, Çorum, Göztepe, Samsunspor) tras perder con el Beşiktaş."
+    ],
+    [
+     "Fenerbahçe",
+     "Invicto en sus últimos cinco partidos."
+    ]
+   ],
+   "bajas": {
+    "h": [
+     [
+      "Yusuf Sarı",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Christopher Opéri",
+      "Baja",
+      "Lesión"
+     ]
+    ],
+    "a": [
+     [
+      "Nathan Aké",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Marco Asensio",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Amara Diouf",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Jayden Oosterwolde",
+      "Baja",
+      "Lesión"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Victorias en el historial (FotMob)",
+     "9",
+     "20"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "Dos equipos en racha: el «Ambos marcan» puede tener más valor que el 1X2 de un Fenerbahçe con varias bajas."
+   ],
+   "src": [
+    [
+     "FotMob · Başakşehir–Fenerbahçe",
+     "https://www.fotmob.com/es/matches/istanbul-basaksehir-vs-fenerbahce/xmsw1"
+    ],
+    [
+     "Mackolik · calendario de la Süper Lig 2026-27",
+     "https://www.mackolik.com/index.php/puan-durumu/t%C3%BCrkiye-s%C3%BCper-lig/fikstur/482ofyysbdbeoxauk19yg7tdt"
+    ]
+   ],
+   "nb": "La lista de bajas de FotMob es ambigua sobre qué jugador es de cada equipo: confírmala antes del partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Buyuksehyr|Basaksehir",
+   "an": "Fenerbahce"
+  },
   {
    "id": "tot-ars",
    "comp": "premier",
@@ -14,7 +274,8 @@
    "ctx": [
     "Derbi del norte de Londres. El último, en febrero de 2026, terminó 1-4 para el Arsenal en casa del Tottenham.",
     "Squawka subraya que el Arsenal ha ganado 9 de sus 12 partidos de liga esta temporada.",
-    "Algunas webs lo situaban el sábado 5; la Premier League, FotMob y Squawka lo dan el domingo 6."
+    "Algunas webs lo situaban el sábado 5; la Premier League, FotMob y Squawka lo dan el domingo 6.",
+    "El Arsenal juega antes en Brentford a mitad de semana y viene de empatar 2-2 con el Manchester City (Yahoo Sports, 1 dic)."
    ],
    "form": [
     [
@@ -63,7 +324,12 @@
      [
       "Bukayo Saka",
       "Baja",
-      "Lesión muscular, vuelta prevista a mediados de diciembre"
+      "Cuádriceps desde octubre; Arteta dice que aún le faltan semanas para entrenar con el grupo"
+     ],
+     [
+      "Declan Rice",
+      "Duda",
+      "Golpe en el muslo; se perdió el 2-2 ante el City y es duda para Brentford"
      ],
      [
       "Noni Madueke",
@@ -105,8 +371,15 @@
     [
      "Wikipedia · North London derby",
      "https://en.wikipedia.org/wiki/North_London_derby"
+    ],
+    [
+     "Yahoo Sports · Arteta sobre Rice y Saka (1 dic)",
+     "https://sports.yahoo.com/articles/arsenal-mikel-arteta-reveals-declan-141334565.html"
     ]
-   ]
+   ],
+   "nb": "Squawka situaba la vuelta de Saka a mediados de diciembre; Arteta (1 dic) habla de varias semanas más sin entrenar con el grupo. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Tottenham",
+   "an": "Arsenal"
   },
   {
    "id": "ath-rma",
@@ -139,26 +412,26 @@
      [
       "Iñigo Ruiz de Galarreta",
       "Baja",
-      "Sanción"
-     ],
-     [
-      "Dani Vivian",
-      "Baja",
-      "Gemelo"
+      "Sanción (según previas anteriores; Jornada Perfecta no la recoge)"
      ],
      [
       "Gorka Guruzeta",
       "Baja",
+      "Rodilla"
+     ],
+     [
+      "Unai Egiluz",
+      "Baja",
       "Lesión"
+     ],
+     [
+      "Dani Vivian",
+      "Duda",
+      "Gemelo"
      ],
      [
       "Maroan Sannadi",
-      "Baja",
-      "Lesión"
-     ],
-     [
-      "Unai Eguiluz",
-      "Baja",
+      "Duda",
       "Lesión"
      ],
      [
@@ -171,12 +444,17 @@
      [
       "Ibrahima Konaté",
       "Duda",
-      "Lesión en el sóleo (1 dic), pendiente de pruebas"
+      "Sóleo; baja ante la Real Sociedad, el club espera tenerlo para el Arsenal"
+     ],
+     [
+      "Jude Bellingham",
+      "Duda",
+      "Expulsado ante el Alavés; el Madrid ha recurrido la sanción"
      ],
      [
       "Rodrygo",
       "Baja",
-      "Rotura de ligamento cruzado"
+      "Ligamento cruzado, en la fase final de la recuperación"
      ],
      [
       "Raúl Asencio",
@@ -186,7 +464,7 @@
      [
       "Endrick",
       "Baja",
-      "Lesión muscular"
+      "Abductor"
      ]
     ]
    },
@@ -209,6 +487,14 @@
    ],
    "src": [
     [
+     "Yahoo Sports · Konaté, duda para San Mamés (1 dic)",
+     "https://sports.yahoo.com/soccer/articles/real-madrid-defender-doubt-face-171900126.html"
+    ],
+    [
+     "Jornada Perfecta · lesionados de la jornada 15 (30 nov)",
+     "https://www.jornadaperfecta.com/blog/lesionados-j15-26-27/"
+    ],
+    [
      "El Desmarque · lesión de Konaté (1 dic)",
      "https://www.eldesmarque.com/futbol/liga-1a-division/20261201/lesion-sorpresa-real-madrid-baja-ultima-hora-confirmada_18_020866011.html"
     ],
@@ -228,7 +514,10 @@
      "ESPN Deportes · Arsenal–Real Madrid",
      "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17585686/arsenal-vs-real-madrid-una-final-anticipada-en-la-fase-liga-de-la-champions"
     ]
-   ]
+   ],
+   "nb": "Jornada Perfecta da a Vivian y Sannadi como dudas; otras fuentes de la revisión anterior los daban como baja. La Real Sociedad–Real Madrid se juega esta noche: revisaremos el resultado. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Ath Bilbao",
+   "an": "Real Madrid"
   },
   {
    "id": "atm-bet",
@@ -257,8 +546,35 @@
     ]
    ],
    "bajas": {
-    "h": [],
-    "a": []
+    "h": [
+     [
+      "Ademola Lookman",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Alexander Sørloth",
+      "Baja",
+      "Lesión muscular"
+     ],
+     [
+      "Cristian Romero",
+      "Duda",
+      "Sin motivo detallado"
+     ]
+    ],
+    "a": [
+     [
+      "Dani Ceballos",
+      "Duda",
+      "Sin motivo detallado"
+     ],
+     [
+      "Giovani Lo Celso",
+      "Duda",
+      "Sin motivo detallado"
+     ]
+    ]
    },
    "datos": [],
    "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
@@ -267,6 +583,10 @@
     "Con los dos equipos cansados, los mercados de tarjetas y faltas pueden ser más estables que los de goles."
    ],
    "src": [
+    [
+     "Jornada Perfecta · lesionados de la jornada 15 (30 nov)",
+     "https://www.jornadaperfecta.com/blog/lesionados-j15-26-27/"
+    ],
     [
      "Jornada Perfecta · alineaciones probables",
      "https://www.jornadaperfecta.com/blog/alineaciones-atletico-betis-j15-26-27/"
@@ -284,7 +604,9 @@
      "https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-atletico-de-madrid-tras-vencer-3-2-al-elche"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido a 2 de diciembre."
+   "nb": "Bajas según Jornada Perfecta (30 nov), sin parte oficial de los clubes todavía. El Barcelona–Atlético se juega esta noche. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Ath Madrid",
+   "an": "Betis"
   },
   {
    "id": "laz-ata",
@@ -295,31 +617,62 @@
    "date": "dom 6 dic",
    "time": "15:00",
    "venue": "Estadio Olímpico · Serie A, jornada 14",
-   "tag": "Visita del líder",
+   "tag": "El líder recibe",
    "ctx": [
-    "DAZN lo destaca como el gran partido de la jornada: el Atalanta llega líder e invicto.",
-    "Calcio d’Angolo también lo señala como el partido más destacado de la jornada 14."
+    "La Lazio de Gattuso es líder con 35 puntos tras 13 jornadas; el Atalanta de Sarri es décimo con 18 (11contro11, Lazionews).",
+    "La Lazio viene de ganar 1-2 en Turín, 3-0 al Lecce y empatar 1-1 en Nápoles.",
+    "DAZN presentaba al Atalanta como líder invicto; la clasificación actual no lo confirma."
    ],
    "form": [
     [
      "Lazio",
-     "Sin datos de forma contrastados."
+     "Líder, con dos victorias seguidas."
     ],
     [
      "Atalanta",
-     "Líder e invicto en el campeonato."
+     "Décimo, por debajo de lo habitual en los últimos años."
     ]
    ],
    "bajas": {
-    "h": [],
+    "h": [
+     [
+      "Adam Marušić",
+      "Baja",
+      "Lesión"
+     ],
+     [
+      "Nuno Tavares",
+      "Duda",
+      "Lesión; improbable que llegue"
+     ],
+     [
+      "Josip Šutalo",
+      "Duda",
+      "Lesión; improbable que llegue"
+     ],
+     [
+      "Taylor",
+      "Duda",
+      "Debe volver a entrenar con el grupo"
+     ]
+    ],
     "a": []
    },
    "datos": [],
    "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
    "ang": [
-    "Un líder invicto a domicilio suele llevar cuota corta: el hándicap asiático +0.5 del local o el empate tienen más margen si la Lazio se hace fuerte en casa."
+    "La Lazio llega líder y en casa frente a un Atalanta irregular: el 1X2 local o el «local o empate» tienen respaldo en la tabla.",
+    "Zaccagni superó la prueba ante el Torino y podría volver al once: revisa sus props cuando salgan las alineaciones."
    ],
    "src": [
+    [
+     "Lazionews · probables Lazio–Atalanta (1 dic)",
+     "https://www.lazionews.eu/notizie/probabili-formazioni-lazio-atalanta/"
+    ],
+    [
+     "11contro11 · clasificación tras 13 jornadas",
+     "https://11contro11.it/serie-a-2026-2027-la-classifica-a-confronto-dopo-13-giornate/"
+    ],
     [
      "DAZN · próxima jornada de Serie A",
      "https://www.dazn.com/it-IT/news/calcio/prossimo-turno-serie-a-partite-orari-dove-vederle-e-calendario/1x1e1ktvfzys91la5bxz4an5s4"
@@ -329,7 +682,165 @@
      "https://sport.sky.it/calcio/serie-a/calendario-serie-a-anticipi-posticipi-2026-2027-big-match-su-sky"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido a 2 de diciembre."
+   "nb": "Corregido respecto a la revisión anterior: el líder es la Lazio, no el Atalanta. Krstovic (Atalanta) jugaría con máscara. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Lazio",
+   "an": "Atalanta"
+  },
+  {
+   "id": "gir-vll",
+   "comp": "segunda",
+   "h": "laliga-gir",
+   "a": "segunda-vll",
+   "d": 4,
+   "date": "dom 6 dic",
+   "time": "21:00",
+   "venue": "Montilivi · Segunda División, jornada 17",
+   "tag": "Recién descendido",
+   "ctx": [
+    "El Girona, recién descendido, es cuarto con 27 puntos en 16 jornadas; el Valladolid es undécimo con 22 (LaLiga).",
+    "LaLiga ya fija el partido el domingo 6 a las 21:00 en Montilivi.",
+    "Últimos seis duelos: cuatro victorias del Girona, una del Valladolid y un empate (futboltotal)."
+   ],
+   "form": [
+    [
+     "Girona",
+     "Tres victorias y dos derrotas en sus últimos cinco; ganó 3-2 en Huesca en Copa."
+    ],
+    [
+     "Valladolid",
+     "Dos victorias, dos empates y una derrota; ganó 3-1 a la Real Sociedad B."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [
+    [
+     "Goles a favor / en contra en liga",
+     "28 / 17",
+     "26 / 23"
+    ],
+    [
+     "Probabilidad según futboltotal",
+     "54 %",
+     "22 %"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "Los dos equipos marcan con facilidad (28 y 26 goles en 16 jornadas): «Más de 2.5 goles» merece un vistazo."
+   ],
+   "src": [
+    [
+     "LaLiga · Girona–Real Valladolid (J17)",
+     "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-girona-fc-real-valladolid-cf-17"
+    ],
+    [
+     "futboltotal · Girona–Valladolid",
+     "https://futboltotal.futbol/partido/girona-vs-valladolid-segunda-division-2026-12-06"
+    ]
+   ],
+   "nb": "No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Girona",
+   "an": "Valladolid"
+  },
+  {
+   "id": "om-nic",
+   "comp": "ligue1",
+   "h": "ligue1-om",
+   "a": "ligue1-ogcn",
+   "d": 4,
+   "date": "dom 6 dic",
+   "time": "20:45",
+   "venue": "Vélodrome · Ligue 1, jornada 13",
+   "tag": "Clásico del sur",
+   "ctx": [
+    "Cierra la jornada 13 el domingo a las 20:45, según la programación oficial de la Ligue 1.",
+    "La jornada la abre el viernes un Toulouse–PSG.",
+    "El Marsella juega cuatro días después en Europa League ante el Celta."
+   ],
+   "form": [
+    [
+     "Marsella",
+     "Con Europa League el jueves siguiente."
+    ],
+    [
+     "Niza",
+     "Sin datos de forma contrastados."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "Con el partido ante el Celta cuatro días después, vigila posibles rotaciones del Marsella."
+   ],
+   "src": [
+    [
+     "Ligue 1 · programación TV de las jornadas 13 a 18",
+     "https://ligue1.com/fr/articles/l1_article_5979-"
+    ]
+   ],
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Marseille",
+   "an": "Nice"
+  },
+  {
+   "id": "s04-bvb",
+   "comp": "bundesliga",
+   "h": "bundesliga-s04",
+   "a": "bundesliga-bvb",
+   "d": 4,
+   "date": "dom 6 dic",
+   "time": "15:30",
+   "venue": "Veltins-Arena · Bundesliga, jornada 12",
+   "tag": "Derbi del Ruhr",
+   "ctx": [
+    "Vuelve el derbi del Ruhr: es el primero en Bundesliga desde 2023, con hasta 62.271 espectadores en la Veltins-Arena (anstosszeiten.de).",
+    "Después llega la Champions: el Dortmund recibe al Inter el miércoles 9.",
+    "En la misma jornada, el Bayern abre el viernes ante el Paderborn."
+   ],
+   "form": [
+    [
+     "Schalke",
+     "Recién ascendido; sin datos de forma contrastados."
+    ],
+    [
+     "Dortmund",
+     "Con el Inter en Champions tres días después."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "Los derbis suelen traer más faltas y tarjetas: compara la línea de tarjetas con las medias de ambos equipos antes de apostar.",
+    "El Inter en Champions el miércoles puede llevar a rotaciones en el Dortmund."
+   ],
+   "src": [
+    [
+     "anstosszeiten.de · jornada 12",
+     "https://anstosszeiten.de/bundesliga/spieltag-12/"
+    ],
+    [
+     "Football Web Pages · Bundesliga en diciembre",
+     "https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"
+    ],
+    [
+     "FC Bayern · calendario hasta la jornada 18",
+     "https://fcbayern.com/de/news/2026/11/bundesliga-partien-des-fc-bayern-bis-spieltag-18-angesetzt"
+    ]
+   ],
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Schalke 04",
+   "an": "Dortmund"
   },
   {
    "id": "bar-mci",
@@ -446,7 +957,9 @@
      "https://www.fotmob.com/matches/manchester-city-vs-barcelona/2eydul"
     ]
    ],
-   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes."
+   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes.",
+   "hn": "Barcelona",
+   "an": "Man City"
   },
   {
    "id": "ars-rma",
@@ -477,8 +990,13 @@
     "h": [
      [
       "Bukayo Saka",
+      "Baja",
+      "Cuádriceps; según Arteta (1 dic), aún a semanas de entrenar con el grupo"
+     ],
+     [
+      "Declan Rice",
       "Duda",
-      "Lesión muscular, vuelta prevista a mediados de diciembre"
+      "Golpe en el muslo"
      ]
     ],
     "a": [
@@ -549,7 +1067,9 @@
      "https://www.eldesmarque.com/futbol/liga-1a-division/20261201/lesion-sorpresa-real-madrid-baja-ultima-hora-confirmada_18_020866011.html"
     ]
    ],
-   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman."
+   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman.",
+   "hn": "Arsenal",
+   "an": "Real Madrid"
   },
   {
    "id": "bvb-int",
@@ -576,12 +1096,38 @@
     ]
    ],
    "bajas": {
-    "h": [],
+    "h": [
+     [
+      "Emre Can",
+      "Baja",
+      "Rodilla, vuelta prevista en enero"
+     ],
+     [
+      "Samuele Inacio",
+      "Baja",
+      "Operado de rodilla"
+     ],
+     [
+      "Marcel Sabitzer",
+      "Duda",
+      "Gemelo"
+     ],
+     [
+      "Konstantinos Karetsas",
+      "Duda",
+      "Tobillo"
+     ]
+    ],
     "a": [
+     [
+      "Alessandro Bastoni",
+      "Duda",
+      "Cuádriceps izquierdo; el club habla de varios partidos fuera"
+     ],
      [
       "Hakan Çalhanoğlu",
       "Duda",
-      "Lesión en el muslo hace una semana, unas dos semanas de baja estimadas"
+      "Flexor del muslo derecho"
      ],
      [
       "Piotr Zieliński",
@@ -603,147 +1149,15 @@
     [
      "Oddspedia · Dortmund–Inter",
      "https://oddspedia.com/football/borussia-dortmund-inter-milano-55932"
-    ]
-   ],
-   "nb": "Volveremos a mirarlo cuando se publiquen las previas de esta semana."
-  },
-  {
-   "id": "gir-vll",
-   "comp": "segunda",
-   "h": "laliga-gir",
-   "a": "segunda-vll",
-   "d": 4,
-   "date": "dom 6 dic",
-   "time": "Por confirmar",
-   "venue": "Montilivi · Segunda División, jornada 17",
-   "tag": "Recién descendido",
-   "ctx": [
-    "El Girona juega en Segunda tras descender la temporada pasada: terminó 19º en Primera, según Wikipedia.",
-    "LaLiga sitúa el partido el domingo 6 de diciembre, dentro de la jornada 17."
-   ],
-   "form": [
-    [
-     "Girona",
-     "Sin datos de forma contrastados."
     ],
     [
-     "Valladolid",
-     "Sin datos de forma contrastados."
+     "RotoWire · Dortmund–Inter (noticias de bajas)",
+     "https://www.rotowire.com/betting/soccer/game/borussia-dortmund-vs-inter-milan-odds-2026-12-09-2685474"
     ]
    ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Información escasa a 2 de diciembre: espera a las previas del fin de semana antes de apostar."
-   ],
-   "src": [
-    [
-     "LaLiga · Girona–Real Valladolid (J17)",
-     "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-hypermotion-girona-fc-real-valladolid-cf-17"
-    ],
-    [
-     "Wikipedia · temporada 2025-26 de Osasuna (clasificación final)",
-     "https://en.wikipedia.org/wiki/2025%E2%80%9326_CA_Osasuna_season"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
-  },
-  {
-   "id": "om-nic",
-   "comp": "ligue1",
-   "h": "ligue1-om",
-   "a": "ligue1-ogcn",
-   "d": 4,
-   "date": "dom 6 dic",
-   "time": "20:45",
-   "venue": "Vélodrome · Ligue 1, jornada 13",
-   "tag": "Clásico del sur",
-   "ctx": [
-    "Cierra la jornada 13 el domingo a las 20:45, según la programación oficial de la Ligue 1.",
-    "La jornada la abre el viernes un Toulouse–PSG.",
-    "El Marsella juega cuatro días después en Europa League ante el Celta."
-   ],
-   "form": [
-    [
-     "Marsella",
-     "Con Europa League el jueves siguiente."
-    ],
-    [
-     "Niza",
-     "Sin datos de forma contrastados."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Con el partido ante el Celta cuatro días después, vigila posibles rotaciones del Marsella."
-   ],
-   "src": [
-    [
-     "Ligue 1 · programación TV de las jornadas 13 a 18",
-     "https://ligue1.com/fr/articles/l1_article_5979-"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
-  },
-  {
-   "id": "s04-bvb",
-   "comp": "bundesliga",
-   "h": "bundesliga-s04",
-   "a": "bundesliga-bvb",
-   "d": 4,
-   "date": "dom 6 dic",
-   "time": "15:30",
-   "venue": "Veltins-Arena · Bundesliga, jornada 12",
-   "tag": "Derbi del Ruhr",
-   "ctx": [
-    "Vuelve el derbi del Ruhr: es el primero en Bundesliga desde 2023, con hasta 62.271 espectadores en la Veltins-Arena (anstosszeiten.de).",
-    "Después llega la Champions: el Dortmund recibe al Inter el miércoles 9.",
-    "En la misma jornada, el Bayern abre el viernes ante el Paderborn."
-   ],
-   "form": [
-    [
-     "Schalke",
-     "Recién ascendido; sin datos de forma contrastados."
-    ],
-    [
-     "Dortmund",
-     "Con el Inter en Champions tres días después."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Los derbis suelen traer más faltas y tarjetas: compara la línea de tarjetas con las medias de ambos equipos antes de apostar.",
-    "El Inter en Champions el miércoles puede llevar a rotaciones en el Dortmund."
-   ],
-   "src": [
-    [
-     "anstosszeiten.de · jornada 12",
-     "https://anstosszeiten.de/bundesliga/spieltag-12/"
-    ],
-    [
-     "Football Web Pages · Bundesliga en diciembre",
-     "https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"
-    ],
-    [
-     "FC Bayern · calendario hasta la jornada 18",
-     "https://fcbayern.com/de/news/2026/11/bundesliga-partien-des-fc-bayern-bis-spieltag-18-angesetzt"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
+   "nb": "Las noticias de bajas de RotoWire son de finales de noviembre: confirma el parte de la semana del partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Dortmund",
+   "an": "Inter"
   },
   {
    "id": "om-cel",
@@ -785,7 +1199,9 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--europa-league-league-phase-fixtures-and-results-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Marseille",
+   "an": "Celta"
   },
   {
    "id": "b04-bjk",
@@ -826,152 +1242,9 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--2026-27-uefa-europa-league-league-phase-fixtures-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
-  },
-  {
-   "id": "scl-fcp",
-   "comp": "portugal",
-   "h": "portugal-scl",
-   "a": "portugal-fcp",
-   "d": 3,
-   "date": "sáb 5 dic",
-   "time": "19:00",
-   "venue": "Azores · Liga Portugal, jornada 13",
-   "tag": "Visita del líder",
-   "ctx": [
-    "El Oporto llega como líder de la liga portuguesa y este curso fichó a Chris Smalling (Football Web Pages).",
-    "Flashscore lo sitúa el sábado 5 a las 18:00 hora de Portugal (19:00 en España).",
-    "En la misma jornada, el Sporting abre el viernes ante el Marítimo y el Benfica visita al Nacional el sábado."
-   ],
-   "form": [
-    [
-     "Santa Clara",
-     "Sin datos de forma contrastados."
-    ],
-    [
-     "Oporto",
-     "Líder de la liga."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Un líder a domicilio en las Azores, con viaje largo: el hándicap asiático puede ofrecer mejor cuota que el 1X2 del Oporto."
-   ],
-   "src": [
-    [
-     "Flashscore · horarios de las jornadas 13 y 14",
-     "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-datas-e-horas-dos-jogos-das-13-e-14-jornadas/lGuJkwIj/"
-    ],
-    [
-     "Football Web Pages · Liga Portugal en diciembre",
-     "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
-  },
-  {
-   "id": "nas-hil",
-   "comp": "saudi",
-   "h": "saudi-nas",
-   "a": "saudi-hil",
-   "d": 8,
-   "date": "jue 10 dic",
-   "time": "18:00",
-   "venue": "Riad · Liga Saudí, jornada 17",
-   "tag": "Derbi de Riad",
-   "ctx": [
-    "Primer derbi de liga de la temporada entre el Al-Nassr de Cristiano Ronaldo y el Al-Hilal.",
-    "Hay fuentes que lo dan el jueves 10 a las 18:00 (hora española) y otras que lo situaban el viernes 11; además, la liga estudia trasladarlo al King Fahd Sports City (World Soccer Talk).",
-    "Últimos duelos de liga: 1-1 en mayo de 2026 y 3-1 para el Al-Hilal en enero de 2026."
-   ],
-   "form": [
-    [
-     "Al-Nassr",
-     "Sin datos de forma contrastados."
-    ],
-    [
-     "Al-Hilal",
-     "Ganó el último derbi en enero de 2026."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [
-    [
-     "Resultado del último derbi de liga (mayo 2026)",
-     "1",
-     "1"
-    ]
-   ],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Fecha y estadio sin confirmar del todo: comprueba el calendario oficial de la SPL antes de apostar.",
-    "Los últimos derbis han tenido goles de los dos equipos: «Ambos marcan» es un mercado a vigilar."
-   ],
-   "src": [
-    [
-     "World Soccer Talk · posible cambio de estadio",
-     "https://worldsoccertalk.com/news/cristiano-ronaldo-reportedly-set-to-see-al-nassr-vs-al-hilal-derby-in-spl-moved-from-al-awwal-park/"
-    ],
-    [
-     "OddsCalendar · Al-Nassr–Al-Hilal",
-     "https://www.oddscalendar.com/football/saudi-arabia/saudi-pro-league/al-nassr-vs-al-hilal-saudi-fc/1603122"
-    ],
-    [
-     "Foot Africa · historial",
-     "https://foot-africa.com/en/match/al-hilal-vs-al-nassr-fc/"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
-  },
-  {
-   "id": "fb-ts",
-   "comp": "superlig",
-   "h": "superlig-fb",
-   "a": "superlig-ts",
-   "d": 11,
-   "date": "dom 13 dic",
-   "time": "17:00",
-   "venue": "Estambul · Süper Lig, jornada 16",
-   "tag": "Derbi (semana que viene)",
-   "ctx": [
-    "Esta semana no hay derbi en la Süper Lig; el próximo grande es el Fenerbahçe–Trabzonspor del domingo 13 a las 19:00 hora turca (17:00 en España), según la federación turca.",
-    "El Beşiktaş–Galatasaray se jugó el lunes 30 de noviembre.",
-    "El Beşiktaş visita al Leverkusen en Europa League el jueves 10."
-   ],
-   "form": [
-    [
-     "Fenerbahçe",
-     "Sin datos de forma contrastados."
-    ],
-    [
-     "Trabzonspor",
-     "Sin datos de forma contrastados."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": []
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Falta más de una semana: volveremos a revisarlo con las bajas y la forma actualizadas."
-   ],
-   "src": [
-    [
-     "Sporx · calendario de derbis de la primera vuelta",
-     "https://www.sporx.com/super-lig-de-derbi-tarihleri-belli-oldu-SXHBQ1176139SXQ"
-    ]
-   ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido."
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en esta revisión (la página no cargó); datos contrastados con el resto de fuentes.",
+   "hn": "Leverkusen",
+   "an": "Besiktas"
   }
  ]
 }
