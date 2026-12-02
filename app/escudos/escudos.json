@@ -1,0 +1,23 @@
+{
+ "_info": "Escudos aportados por el usuario. Clave: ruta dentro de app/escudos. Valor: nombres del equipo (football-data.co.uk, API-Football y otros).",
+ "laliga/alaves.png": ["Alaves", "Deportivo Alaves"],
+ "laliga/athletic.png": ["Ath Bilbao", "Athletic Club", "Athletic Bilbao", "Athletic"],
+ "laliga/atlmadrid.png": ["Ath Madrid", "Atletico Madrid", "Atletico de Madrid", "Atletico"],
+ "laliga/barcelona.png": ["Barcelona", "FC Barcelona"],
+ "laliga/betis.png": ["Betis", "Real Betis"],
+ "laliga/celta.png": ["Celta", "Celta Vigo", "Celta de Vigo"],
+ "laliga/deportivocoruna.png": ["La Coruna", "Deportivo La Coruna", "Dep La Coruna", "Deportivo"],
+ "laliga/elche.png": ["Elche"],
+ "laliga/espanyol.png": ["Espanol", "Espanyol"],
+ "laliga/getafe.png": ["Getafe"],
+ "laliga/levante.png": ["Levante"],
+ "laliga/malaga.png": ["Malaga"],
+ "laliga/osasuna.png": ["Osasuna"],
+ "laliga/racingsantander.png": ["Santander", "Racing Santander", "Racing"],
+ "laliga/rayovallecano.png": ["Vallecano", "Rayo Vallecano"],
+ "laliga/realmadrid.png": ["Real Madrid"],
+ "laliga/realsociedad.png": ["Sociedad", "Real Sociedad"],
+ "laliga/sevilla.png": ["Sevilla"],
+ "laliga/valencia.png": ["Valencia"],
+ "laliga/villarreal.png": ["Villarreal"]
+}

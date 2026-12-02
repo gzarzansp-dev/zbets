@@ -178,6 +178,11 @@ async function main() {
     }
   }
 
+  // Escudos propios (app/escudos): se usan en lugar de los de API-Football cuando el nombre coincide.
+  const crests = await readJSON(path.join(ROOT, 'app', 'escudos', 'escudos.json'), {});
+  const crestBy = new Map();
+  for (const [file, names] of Object.entries(crests || {})) if (Array.isArray(names)) for (const n of names) crestBy.set(slugT(n), 'escudos/' + file);
+  for (const t of teams.values()) { const c = crestBy.get(slugT(t.name)); if (c) t.logo = c; }
   const upd = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
   const pvRaw = await readJSON(path.join(ROOT, 'previas', 'previas.json'), []);
   const pv = Array.isArray(pvRaw) ? pvRaw : pvRaw?.previas || [];
@@ -187,6 +192,7 @@ async function main() {
   if (!tpl.includes('<!--ZB-DATA-->')) throw new Error('La plantilla app/index.html no tiene el marcador <!--ZB-DATA-->');
   const json = JSON.stringify(RD).replace(/</g, '\\u003c');
   await fs.mkdir(path.join(ROOT, 'dist'), { recursive: true });
+  await fs.cp(path.join(ROOT, 'app', 'escudos'), path.join(ROOT, 'dist', 'escudos'), { recursive: true }).catch(() => {});
   await fs.writeFile(path.join(ROOT, 'dist', 'index.html'), tpl.replace('<!--ZB-DATA-->', `<script id="zb-data" type="application/json">${json}</script>`));
   console.log(`[zbets] app generada: ${comps.length} competiciones, ${teams.size} equipos, ${fx.length} partidos, ${pl.length} jugadores, ${inj.length} bajas, ${Object.keys(odds).length} partidos con cuotas Winamax, ${Object.keys(mo).length} con cuotas medias · ${(json.length / 1024).toFixed(0)} KB`);
 }
