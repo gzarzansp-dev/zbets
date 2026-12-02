@@ -186,6 +186,26 @@ async function main() {
   // Nombres completos en español para los equipos que football-data.co.uk abrevia (se guarda el original en fn).
   const nombres = await readJSON(path.join(ROOT, 'scripts', 'nombres.json'), {});
   for (const t of teams.values()) if (nombres[t.name]) { t.fn = t.name; t.name = nombres[t.name]; }
+
+  // Calendario oficial (calendario/partidos.json): añade los próximos partidos que football-data.co.uk aún no publica.
+  const cal = await readJSON(path.join(ROOT, 'calendario', 'partidos.json'), {});
+  const calMiss = [];
+  let calAdd = 0;
+  const findT = (comp, n) => { const k = slugT(n); return [...teams.values()].find((t) => t.lg === comp && (slugT(t.name) === k || (t.fn && slugT(t.fn) === k))); };
+  for (const c of cal?.partidos || []) {
+    const h = findT(c.comp, c.local), a = findT(c.comp, c.visitante);
+    if (!h || !a) { calMiss.push(`${c.comp}: ${c.local} - ${c.visitante}`); continue; }
+    const d = dayDiff(c.fecha, today);
+    if (d < 0) continue;
+    if (fx.some((e) => e.h === h.id && e.a === a.id && Math.abs(e.d - d) <= 2)) {
+      const e = fx.find((e) => e.h === h.id && e.a === a.id && Math.abs(e.d - d) <= 2);
+      if (!e.p) { e.d = d; e.t = c.hora; }
+      continue;
+    }
+    fx.push({ id: `cal-${c.comp}-${c.fecha}-${h.id}-${a.id}`, c: c.comp, d, t: c.hora, h: h.id, a: a.id, p: 0, r: '' });
+    calAdd++;
+  }
+  if (calMiss.length) console.log('[zbets] calendario: equipos no encontrados ->', calMiss.join(' | '));
   const upd = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
   const pvRaw = await readJSON(path.join(ROOT, 'previas', 'previas.json'), []);
   const pv = Array.isArray(pvRaw) ? pvRaw : pvRaw?.previas || [];
@@ -197,6 +217,7 @@ async function main() {
   await fs.mkdir(path.join(ROOT, 'dist'), { recursive: true });
   await fs.cp(path.join(ROOT, 'app', 'escudos'), path.join(ROOT, 'dist', 'escudos'), { recursive: true }).catch(() => {});
   await fs.writeFile(path.join(ROOT, 'dist', 'index.html'), tpl.replace('<!--ZB-DATA-->', `<script id="zb-data" type="application/json">${json}</script>`));
+  console.log(`[zbets] calendario oficial: ${calAdd} partidos añadidos`);
   console.log(`[zbets] app generada: ${comps.length} competiciones, ${teams.size} equipos, ${fx.length} partidos, ${pl.length} jugadores, ${inj.length} bajas, ${Object.keys(odds).length} partidos con cuotas Winamax, ${Object.keys(mo).length} con cuotas medias · ${(json.length / 1024).toFixed(0)} KB`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });

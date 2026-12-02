@@ -1,0 +1,862 @@
+{
+ "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
+ "revisado": "2 dic 2026",
+ "partidos": [
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-04",
+   "hora": "21:00",
+   "local": "Alavés",
+   "visitante": "Espanyol",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-05",
+   "hora": "14:00",
+   "local": "Racing de Santander",
+   "visitante": "Deportivo",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-05",
+   "hora": "16:15",
+   "local": "Rayo Vallecano",
+   "visitante": "Levante",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-05",
+   "hora": "18:30",
+   "local": "Villarreal",
+   "visitante": "Real Sociedad",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-05",
+   "hora": "21:00",
+   "local": "Barcelona",
+   "visitante": "Celta",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-06",
+   "hora": "14:00",
+   "local": "Osasuna",
+   "visitante": "Elche",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-06",
+   "hora": "16:15",
+   "local": "Athletic Club",
+   "visitante": "Real Madrid",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "local": "Getafe",
+   "visitante": "Valencia",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-06",
+   "hora": "21:00",
+   "local": "Atlético de Madrid",
+   "visitante": "Real Betis",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-07",
+   "hora": "21:00",
+   "local": "Sevilla",
+   "visitante": "Málaga",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-11",
+   "hora": "21:00",
+   "local": "Elche",
+   "visitante": "Sevilla",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-12",
+   "hora": "14:00",
+   "local": "Levante",
+   "visitante": "Alavés",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-12",
+   "hora": "16:15",
+   "local": "Villarreal",
+   "visitante": "Rayo Vallecano",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "local": "Málaga",
+   "visitante": "Barcelona",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-12",
+   "hora": "21:00",
+   "local": "Real Betis",
+   "visitante": "Racing de Santander",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-13",
+   "hora": "14:00",
+   "local": "Atlético de Madrid",
+   "visitante": "Valencia",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-13",
+   "hora": "16:15",
+   "local": "Deportivo",
+   "visitante": "Athletic Club",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-13",
+   "hora": "18:30",
+   "local": "Real Sociedad",
+   "visitante": "Getafe",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-13",
+   "hora": "21:00",
+   "local": "Real Madrid",
+   "visitante": "Osasuna",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-14",
+   "hora": "21:00",
+   "local": "Espanyol",
+   "visitante": "Celta",
+   "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-05",
+   "hora": "14:00",
+   "local": "Real Sociedad B",
+   "visitante": "Leganés",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-05",
+   "hora": "16:15",
+   "local": "Sabadell",
+   "visitante": "Eibar",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-05",
+   "hora": "18:30",
+   "local": "Andorra",
+   "visitante": "Real Oviedo",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-05",
+   "hora": "21:00",
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-06",
+   "hora": "14:00",
+   "local": "Celta B",
+   "visitante": "Mallorca",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-06",
+   "hora": "16:15",
+   "local": "Castellón",
+   "visitante": "Almería",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "local": "Ceuta",
+   "visitante": "Albacete",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "local": "Sporting de Gijón",
+   "visitante": "Granada",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-06",
+   "hora": "21:00",
+   "local": "Girona",
+   "visitante": "Real Valladolid",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-07",
+   "hora": "16:15",
+   "local": "Burgos",
+   "visitante": "Cádiz",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-07",
+   "hora": "18:30",
+   "local": "Córdoba",
+   "visitante": "Las Palmas",
+   "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "13:30",
+   "local": "Chelsea",
+   "visitante": "Liverpool",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "16:00",
+   "local": "Aston Villa",
+   "visitante": "Crystal Palace",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "16:00",
+   "local": "Bournemouth",
+   "visitante": "Hull City",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "16:00",
+   "local": "Manchester United",
+   "visitante": "Coventry",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "16:00",
+   "local": "Leeds",
+   "visitante": "Ipswich Town",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "18:30",
+   "local": "Nottingham Forest",
+   "visitante": "Brighton",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-05",
+   "hora": "21:00",
+   "local": "Brentford",
+   "visitante": "Manchester City",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "local": "Everton",
+   "visitante": "Fulham",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "local": "Newcastle",
+   "visitante": "Sunderland",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-06",
+   "hora": "17:30",
+   "local": "Tottenham",
+   "visitante": "Arsenal",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-12",
+   "hora": "16:00",
+   "local": "Fulham",
+   "visitante": "Brentford",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-12",
+   "hora": "16:00",
+   "local": "Ipswich Town",
+   "visitante": "Newcastle",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-12",
+   "hora": "16:00",
+   "local": "Liverpool",
+   "visitante": "Leeds",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "local": "Manchester City",
+   "visitante": "Chelsea",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-13",
+   "hora": "15:00",
+   "local": "Arsenal",
+   "visitante": "Bournemouth",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-13",
+   "hora": "15:00",
+   "local": "Brighton",
+   "visitante": "Everton",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-13",
+   "hora": "15:00",
+   "local": "Sunderland",
+   "visitante": "Nottingham Forest",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-13",
+   "hora": "17:30",
+   "local": "Coventry",
+   "visitante": "Aston Villa",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-13",
+   "hora": "20:00",
+   "local": "Crystal Palace",
+   "visitante": "Manchester United",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-14",
+   "hora": "21:00",
+   "local": "Hull City",
+   "visitante": "Tottenham",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-04",
+   "hora": "20:45",
+   "local": "Bologna",
+   "visitante": "Roma",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-05",
+   "hora": "15:00",
+   "local": "Monza",
+   "visitante": "Como",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-05",
+   "hora": "18:00",
+   "local": "Frosinone",
+   "visitante": "Inter",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-05",
+   "hora": "20:45",
+   "local": "Napoli",
+   "visitante": "Lecce",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-06",
+   "hora": "12:30",
+   "local": "Genoa",
+   "visitante": "Torino",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "local": "Lazio",
+   "visitante": "Atalanta",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-06",
+   "hora": "18:00",
+   "local": "Juventus",
+   "visitante": "Udinese",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-06",
+   "hora": "20:45",
+   "local": "Milan",
+   "visitante": "Parma",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-07",
+   "hora": "18:30",
+   "local": "Venezia",
+   "visitante": "Sassuolo",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-07",
+   "hora": "20:45",
+   "local": "Fiorentina",
+   "visitante": "Cagliari",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-11",
+   "hora": "20:45",
+   "local": "Udinese",
+   "visitante": "Frosinone",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-12",
+   "hora": "15:00",
+   "local": "Cagliari",
+   "visitante": "Venezia",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-12",
+   "hora": "18:00",
+   "local": "Lecce",
+   "visitante": "Sassuolo",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-12",
+   "hora": "20:45",
+   "local": "Como",
+   "visitante": "Bologna",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-13",
+   "hora": "12:30",
+   "local": "Lazio",
+   "visitante": "Roma",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-13",
+   "hora": "15:00",
+   "local": "Inter",
+   "visitante": "Torino",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-13",
+   "hora": "18:00",
+   "local": "Parma",
+   "visitante": "Fiorentina",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-13",
+   "hora": "20:45",
+   "local": "Napoli",
+   "visitante": "Milan",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-14",
+   "hora": "18:30",
+   "local": "Atalanta",
+   "visitante": "Genoa",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-14",
+   "hora": "20:45",
+   "local": "Juventus",
+   "visitante": "Monza",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-04",
+   "hora": "20:30",
+   "local": "Bayern Múnich",
+   "visitante": "Paderborn",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "15:30",
+   "local": "Union Berlín",
+   "visitante": "Hamburgo",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "15:30",
+   "local": "Augsburgo",
+   "visitante": "Colonia",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "15:30",
+   "local": "Friburgo",
+   "visitante": "Hoffenheim",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "15:30",
+   "local": "Bayer Leverkusen",
+   "visitante": "Gladbach",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "15:30",
+   "local": "RB Leipzig",
+   "visitante": "Mainz",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-05",
+   "hora": "18:30",
+   "local": "Eintracht Frankfurt",
+   "visitante": "Werder Bremen",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-06",
+   "hora": "15:30",
+   "local": "Schalke 04",
+   "visitante": "Borussia Dortmund",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-06",
+   "hora": "17:30",
+   "local": "Elversberg",
+   "visitante": "Stuttgart",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-11",
+   "hora": "20:30",
+   "local": "Hamburgo",
+   "visitante": "Schalke 04",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-12",
+   "hora": "15:30",
+   "local": "Paderborn",
+   "visitante": "Elversberg",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-12",
+   "hora": "15:30",
+   "local": "Colonia",
+   "visitante": "RB Leipzig",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-12",
+   "hora": "15:30",
+   "local": "Stuttgart",
+   "visitante": "Union Berlín",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-12",
+   "hora": "15:30",
+   "local": "Borussia Dortmund",
+   "visitante": "Augsburgo",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "local": "Gladbach",
+   "visitante": "Eintracht Frankfurt",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-13",
+   "hora": "15:30",
+   "local": "Mainz",
+   "visitante": "Friburgo",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-13",
+   "hora": "17:30",
+   "local": "Hoffenheim",
+   "visitante": "Bayern Múnich",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-13",
+   "hora": "19:30",
+   "local": "Werder Bremen",
+   "visitante": "Bayer Leverkusen",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-04",
+   "hora": "20:45",
+   "local": "Toulouse",
+   "visitante": "PSG",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-05",
+   "hora": "17:15",
+   "local": "Lille",
+   "visitante": "Auxerre",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-05",
+   "hora": "20:45",
+   "local": "Lens",
+   "visitante": "Le Havre",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-05",
+   "hora": "20:45",
+   "local": "Mónaco",
+   "visitante": "Angers",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-05",
+   "hora": "20:45",
+   "local": "Estrasburgo",
+   "visitante": "Lorient",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-05",
+   "hora": "20:45",
+   "local": "Paris FC",
+   "visitante": "Le Mans",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "local": "Troyes",
+   "visitante": "Lyon",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-06",
+   "hora": "17:15",
+   "local": "Rennes",
+   "visitante": "Brest",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-06",
+   "hora": "20:45",
+   "local": "Marsella",
+   "visitante": "Niza",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-11",
+   "hora": "20:45",
+   "local": "Auxerre",
+   "visitante": "Toulouse",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-12",
+   "hora": "17:15",
+   "local": "PSG",
+   "visitante": "Paris FC",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-12",
+   "hora": "20:45",
+   "local": "Niza",
+   "visitante": "Lens",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-12",
+   "hora": "20:45",
+   "local": "Angers",
+   "visitante": "Estrasburgo",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-12",
+   "hora": "20:45",
+   "local": "Brest",
+   "visitante": "Troyes",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-12",
+   "hora": "20:45",
+   "local": "Le Havre",
+   "visitante": "Le Mans",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-13",
+   "hora": "15:00",
+   "local": "Lorient",
+   "visitante": "Lille",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-13",
+   "hora": "17:15",
+   "local": "Rennes",
+   "visitante": "Mónaco",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "ligue1",
+   "fecha": "2026-12-13",
+   "hora": "20:45",
+   "local": "Lyon",
+   "visitante": "Marsella",
+   "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  }
+ ]
+}
