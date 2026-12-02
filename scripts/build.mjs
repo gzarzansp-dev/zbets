@@ -183,6 +183,9 @@ async function main() {
   const crestBy = new Map();
   for (const [file, names] of Object.entries(crests || {})) if (Array.isArray(names)) for (const n of names) crestBy.set(slugT(n), 'escudos/' + file);
   for (const t of teams.values()) { const c = crestBy.get(slugT(t.name)); if (c) t.logo = c; }
+  // Nombres completos en español para los equipos que football-data.co.uk abrevia (se guarda el original en fn).
+  const nombres = await readJSON(path.join(ROOT, 'scripts', 'nombres.json'), {});
+  for (const t of teams.values()) if (nombres[t.name]) { t.fn = t.name; t.name = nombres[t.name]; }
   const upd = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
   const pvRaw = await readJSON(path.join(ROOT, 'previas', 'previas.json'), []);
   const pv = Array.isArray(pvRaw) ? pvRaw : pvRaw?.previas || [];
