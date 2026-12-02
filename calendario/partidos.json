@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "2 dic 2026",
+ "revisado": "2 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -249,6 +249,38 @@
    "local": "Córdoba",
    "visitante": "Las Palmas",
    "fuente": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-17"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-11",
+   "hora": "20:30",
+   "local": "Almería",
+   "visitante": "Albacete",
+   "fuente": "https://www.laliga.com/noticias/horarios-de-la-jornada-18-de-laliga-hypermotion-2026-27"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-12",
+   "hora": "16:15",
+   "local": "Cádiz",
+   "visitante": "Sabadell",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cadiz-cf-ce-sabadell-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-13",
+   "hora": "16:15",
+   "local": "Granada",
+   "visitante": "Girona",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-granada-cf-girona-fc-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-14",
+   "hora": "20:30",
+   "local": "Eldense",
+   "visitante": "Andorra",
+   "fuente": "https://www.laliga.com/noticias/horarios-de-la-jornada-18-de-laliga-hypermotion-2026-27"
   },
   {
    "comp": "premier",
@@ -857,6 +889,150 @@
    "local": "Lyon",
    "visitante": "Marsella",
    "fuente": "https://ligue1.com/fr/articles/l1_article_5979-"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-04",
+   "hora": "18:00",
+   "local": "Galatasaray",
+   "visitante": "Rizespor",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-05",
+   "hora": "11:30",
+   "local": "Konyaspor",
+   "visitante": "Gaziantep",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-05",
+   "hora": "14:00",
+   "local": "Amedspor",
+   "visitante": "Alanyaspor",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-05",
+   "hora": "17:00",
+   "local": "Başakşehir",
+   "visitante": "Fenerbahçe",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-06",
+   "hora": "11:30",
+   "local": "Erzurumspor",
+   "visitante": "Kocaelispor",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-06",
+   "hora": "14:00",
+   "local": "Gençlerbirliği",
+   "visitante": "Eyüpspor",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-06",
+   "hora": "14:00",
+   "local": "Beşiktaş",
+   "visitante": "Samsunspor",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-06",
+   "hora": "17:00",
+   "local": "Trabzonspor",
+   "visitante": "Çorum",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-07",
+   "hora": "18:00",
+   "local": "Kasımpaşa",
+   "visitante": "Göztepe",
+   "fuente": "https://www.tff.org/Default.aspx?pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-11",
+   "hora": "18:00",
+   "local": "Çorum",
+   "visitante": "Amedspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-12",
+   "hora": "11:30",
+   "local": "Erzurumspor",
+   "visitante": "Kasımpaşa",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-12",
+   "hora": "14:00",
+   "local": "Alanyaspor",
+   "visitante": "Samsunspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-12",
+   "hora": "17:00",
+   "local": "Eyüpspor",
+   "visitante": "Galatasaray",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-13",
+   "hora": "11:30",
+   "local": "Kocaelispor",
+   "visitante": "Gençlerbirliği",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-13",
+   "hora": "14:00",
+   "local": "Rizespor",
+   "visitante": "Başakşehir",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-13",
+   "hora": "14:00",
+   "local": "Göztepe",
+   "visitante": "Konyaspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-13",
+   "hora": "17:00",
+   "local": "Fenerbahçe",
+   "visitante": "Trabzonspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-14",
+   "hora": "18:00",
+   "local": "Gaziantep",
+   "visitante": "Beşiktaş",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
   }
  ]
 }
