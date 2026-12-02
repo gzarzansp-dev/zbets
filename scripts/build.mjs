@@ -187,7 +187,7 @@ async function main() {
   const pvRaw = await readJSON(path.join(ROOT, 'previas', 'previas.json'), []);
   const pv = Array.isArray(pvRaw) ? pvRaw : pvRaw?.previas || [];
   const pvAt = Array.isArray(pvRaw) ? '' : pvRaw?.contrastado || '';
-  const RD = { today, upd, pvAt, pv: Array.isArray(pv) ? pv.filter((x) => x && x.id && x.comp && x.h && x.a) : [], comps: Object.keys(LEAGUES).filter((k) => comps.includes(k)), teams: [...teams.values()], lt, fx, pl, inj, odds, mo, src: { fd: fdComps.size > 0, api: comps.some((k) => !fdComps.has(k)) } };
+  const RD = { today, upd, cr: Object.fromEntries(crestBy), pvAt, pv: Array.isArray(pv) ? pv.filter((x) => x && x.id && x.comp && x.h && x.a) : [], comps: Object.keys(LEAGUES).filter((k) => comps.includes(k)), teams: [...teams.values()], lt, fx, pl, inj, odds, mo, src: { fd: fdComps.size > 0, api: comps.some((k) => !fdComps.has(k)) } };
   const tpl = await fs.readFile(path.join(ROOT, 'app', 'index.html'), 'utf8');
   if (!tpl.includes('<!--ZB-DATA-->')) throw new Error('La plantilla app/index.html no tiene el marcador <!--ZB-DATA-->');
   const json = JSON.stringify(RD).replace(/</g, '\\u003c');

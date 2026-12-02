@@ -1,23 +1,461 @@
 {
  "_info": "Escudos aportados por el usuario. Clave: ruta dentro de app/escudos. Valor: nombres del equipo (football-data.co.uk, API-Football y otros).",
- "laliga/alaves.png": ["Alaves", "Deportivo Alaves"],
- "laliga/athletic.png": ["Ath Bilbao", "Athletic Club", "Athletic Bilbao", "Athletic"],
- "laliga/atlmadrid.png": ["Ath Madrid", "Atletico Madrid", "Atletico de Madrid", "Atletico"],
- "laliga/barcelona.png": ["Barcelona", "FC Barcelona"],
- "laliga/betis.png": ["Betis", "Real Betis"],
- "laliga/celta.png": ["Celta", "Celta Vigo", "Celta de Vigo"],
- "laliga/deportivocoruna.png": ["La Coruna", "Deportivo La Coruna", "Dep La Coruna", "Deportivo"],
- "laliga/elche.png": ["Elche"],
- "laliga/espanyol.png": ["Espanol", "Espanyol"],
- "laliga/getafe.png": ["Getafe"],
- "laliga/levante.png": ["Levante"],
- "laliga/malaga.png": ["Malaga"],
- "laliga/osasuna.png": ["Osasuna"],
- "laliga/racingsantander.png": ["Santander", "Racing Santander", "Racing"],
- "laliga/rayovallecano.png": ["Vallecano", "Rayo Vallecano"],
- "laliga/realmadrid.png": ["Real Madrid"],
- "laliga/realsociedad.png": ["Sociedad", "Real Sociedad"],
- "laliga/sevilla.png": ["Sevilla"],
- "laliga/valencia.png": ["Valencia"],
- "laliga/villarreal.png": ["Villarreal"]
+ "laliga/alaves.webp": [
+  "Alaves",
+  "Deportivo Alaves"
+ ],
+ "laliga/athletic.webp": [
+  "Ath Bilbao",
+  "Athletic Club",
+  "Athletic Bilbao",
+  "Athletic"
+ ],
+ "laliga/atlmadrid.webp": [
+  "Ath Madrid",
+  "Atletico Madrid",
+  "Atletico de Madrid",
+  "Atletico"
+ ],
+ "laliga/barcelona.webp": [
+  "Barcelona",
+  "FC Barcelona"
+ ],
+ "laliga/betis.webp": [
+  "Betis",
+  "Real Betis"
+ ],
+ "laliga/celta.webp": [
+  "Celta",
+  "Celta Vigo",
+  "Celta de Vigo"
+ ],
+ "laliga/deportivocoruna.webp": [
+  "La Coruna",
+  "Deportivo La Coruna",
+  "Deportivo"
+ ],
+ "laliga/elche.webp": [
+  "Elche"
+ ],
+ "laliga/espanyol.webp": [
+  "Espanol",
+  "Espanyol"
+ ],
+ "laliga/getafe.webp": [
+  "Getafe"
+ ],
+ "laliga/levante.webp": [
+  "Levante"
+ ],
+ "laliga/malaga.webp": [
+  "Malaga"
+ ],
+ "laliga/osasuna.webp": [
+  "Osasuna"
+ ],
+ "laliga/racingsantander.webp": [
+  "Santander",
+  "Racing Santander"
+ ],
+ "laliga/rayovallecano.webp": [
+  "Vallecano",
+  "Rayo Vallecano"
+ ],
+ "laliga/realmadrid.webp": [
+  "Real Madrid"
+ ],
+ "laliga/realsociedad.webp": [
+  "Sociedad",
+  "Real Sociedad"
+ ],
+ "laliga/sevilla.webp": [
+  "Sevilla"
+ ],
+ "laliga/valencia.webp": [
+  "Valencia"
+ ],
+ "laliga/villarreal.webp": [
+  "Villarreal"
+ ],
+ "segunda/albacete.webp": [
+  "Albacete"
+ ],
+ "segunda/almeria.webp": [
+  "Almeria"
+ ],
+ "segunda/andorra.webp": [
+  "Andorra"
+ ],
+ "segunda/burgos.webp": [
+  "Burgos"
+ ],
+ "segunda/cadiz.webp": [
+  "Cadiz"
+ ],
+ "segunda/castellon.webp": [
+  "Castellon"
+ ],
+ "segunda/celta.webp": [
+  "Celta B",
+  "Celta Fortuna"
+ ],
+ "segunda/ceuta.webp": [
+  "Ceuta"
+ ],
+ "segunda/cordoba.webp": [
+  "Cordoba"
+ ],
+ "segunda/eibar.webp": [
+  "Eibar"
+ ],
+ "segunda/eldense.webp": [
+  "Eldense"
+ ],
+ "segunda/girona.webp": [
+  "Girona"
+ ],
+ "segunda/granada.webp": [
+  "Granada"
+ ],
+ "segunda/leganes.webp": [
+  "Leganes"
+ ],
+ "segunda/mallorca.webp": [
+  "Mallorca"
+ ],
+ "segunda/realoviedo.webp": [
+  "Oviedo",
+  "Real Oviedo"
+ ],
+ "segunda/realsociedad.webp": [
+  "Sociedad B",
+  "Real Sociedad B"
+ ],
+ "segunda/sabadell.webp": [
+  "Sabadell"
+ ],
+ "segunda/sporting.webp": [
+  "Sp Gijon",
+  "Sporting Gijon"
+ ],
+ "segunda/tenerife.webp": [
+  "Tenerife"
+ ],
+ "segunda/udlaspalmas.webp": [
+  "Las Palmas",
+  "UD Las Palmas"
+ ],
+ "segunda/valladolid.webp": [
+  "Valladolid",
+  "Real Valladolid"
+ ],
+ "premier/arsenal.webp": [
+  "Arsenal"
+ ],
+ "premier/astonvilla.webp": [
+  "Aston Villa"
+ ],
+ "premier/bournemouth.webp": [
+  "Bournemouth"
+ ],
+ "premier/brentford.webp": [
+  "Brentford"
+ ],
+ "premier/brighton.webp": [
+  "Brighton"
+ ],
+ "premier/chelsea.webp": [
+  "Chelsea"
+ ],
+ "premier/coventry.webp": [
+  "Coventry"
+ ],
+ "premier/crystalpalace.webp": [
+  "Crystal Palace"
+ ],
+ "premier/everton.webp": [
+  "Everton"
+ ],
+ "premier/fulham.webp": [
+  "Fulham"
+ ],
+ "premier/hull_city.webp": [
+  "Hull",
+  "Hull City"
+ ],
+ "premier/ipswich_town.webp": [
+  "Ipswich",
+  "Ipswich Town"
+ ],
+ "premier/leeds.webp": [
+  "Leeds",
+  "Leeds United"
+ ],
+ "premier/liverpool.webp": [
+  "Liverpool"
+ ],
+ "premier/manchestercity.webp": [
+  "Man City",
+  "Manchester City"
+ ],
+ "premier/manchesterunited.webp": [
+  "Man United",
+  "Manchester United"
+ ],
+ "premier/newcastle.webp": [
+  "Newcastle",
+  "Newcastle United"
+ ],
+ "premier/nottingham_forest.webp": [
+  "Nott'm Forest",
+  "Nottingham Forest"
+ ],
+ "premier/sunderland.webp": [
+  "Sunderland"
+ ],
+ "premier/tottenham.webp": [
+  "Tottenham",
+  "Tottenham Hotspur"
+ ],
+ "seriea/atalanta.webp": [
+  "Atalanta"
+ ],
+ "seriea/bologna.webp": [
+  "Bologna"
+ ],
+ "seriea/cagliari.webp": [
+  "Cagliari"
+ ],
+ "seriea/como.webp": [
+  "Como"
+ ],
+ "seriea/fiorentina.webp": [
+  "Fiorentina"
+ ],
+ "seriea/frosinone.webp": [
+  "Frosinone"
+ ],
+ "seriea/genoa.webp": [
+  "Genoa"
+ ],
+ "seriea/inter.webp": [
+  "Inter",
+  "Inter Milan",
+  "Internazionale"
+ ],
+ "seriea/juventus.webp": [
+  "Juventus"
+ ],
+ "seriea/lazio.webp": [
+  "Lazio"
+ ],
+ "seriea/lecce.webp": [
+  "Lecce"
+ ],
+ "seriea/milan.webp": [
+  "Milan",
+  "AC Milan"
+ ],
+ "seriea/monza.webp": [
+  "Monza"
+ ],
+ "seriea/napoli.webp": [
+  "Napoli"
+ ],
+ "seriea/parma.webp": [
+  "Parma"
+ ],
+ "seriea/roma.webp": [
+  "Roma",
+  "AS Roma"
+ ],
+ "seriea/sassuolo.webp": [
+  "Sassuolo"
+ ],
+ "seriea/torino.webp": [
+  "Torino"
+ ],
+ "seriea/udinese.webp": [
+  "Udinese"
+ ],
+ "seriea/venezia.webp": [
+  "Venezia"
+ ],
+ "ligue1/angers.webp": [
+  "Angers"
+ ],
+ "ligue1/auxerre.webp": [
+  "Auxerre"
+ ],
+ "ligue1/havre.webp": [
+  "Le Havre"
+ ],
+ "ligue1/le_mans.webp": [
+  "Le Mans"
+ ],
+ "ligue1/lille.webp": [
+  "Lille"
+ ],
+ "ligue1/lorient.webp": [
+  "Lorient"
+ ],
+ "ligue1/monaco.webp": [
+  "Monaco"
+ ],
+ "ligue1/niza.webp": [
+  "Nice",
+  "Niza"
+ ],
+ "ligue1/olimpiquemarsella.webp": [
+  "Marseille",
+  "Marsella",
+  "Olympique Marseille"
+ ],
+ "ligue1/olympiquelyon.webp": [
+  "Lyon",
+  "Olympique Lyonnais"
+ ],
+ "ligue1/paris_fc.webp": [
+  "Paris FC"
+ ],
+ "ligue1/psg.webp": [
+  "Paris SG",
+  "Paris Saint Germain",
+  "PSG"
+ ],
+ "ligue1/racingetrasburgo.webp": [
+  "Strasbourg",
+  "Estrasburgo"
+ ],
+ "ligue1/racinglens.webp": [
+  "Lens"
+ ],
+ "ligue1/rennais.webp": [
+  "Rennes"
+ ],
+ "ligue1/stadebretois.webp": [
+  "Brest"
+ ],
+ "ligue1/toulouse.webp": [
+  "Toulouse"
+ ],
+ "ligue1/troyes.webp": [
+  "Troyes"
+ ],
+ "bundesliga/augsburgo.webp": [
+  "Augsburg"
+ ],
+ "bundesliga/bayerleverkusen.webp": [
+  "Leverkusen",
+  "Bayer Leverkusen"
+ ],
+ "bundesliga/bayernmunchen.webp": [
+  "Bayern Munich",
+  "Bayern Munchen",
+  "Bayern"
+ ],
+ "bundesliga/bmonchengladbach.webp": [
+  "M'gladbach",
+  "Borussia Monchengladbach",
+  "Monchengladbach"
+ ],
+ "bundesliga/borussiadortmund.webp": [
+  "Dortmund",
+  "Borussia Dortmund"
+ ],
+ "bundesliga/eintrachtfrankfurt.webp": [
+  "Ein Frankfurt",
+  "Eintracht Frankfurt"
+ ],
+ "bundesliga/elversberg.webp": [
+  "Elversberg"
+ ],
+ "bundesliga/freiburg.webp": [
+  "Freiburg"
+ ],
+ "bundesliga/hamburgo.webp": [
+  "Hamburg",
+  "Hamburger SV"
+ ],
+ "bundesliga/hoffenheim.webp": [
+  "Hoffenheim"
+ ],
+ "bundesliga/koln.webp": [
+  "FC Koln",
+  "Koln"
+ ],
+ "bundesliga/mainz05.webp": [
+  "Mainz",
+  "Mainz 05"
+ ],
+ "bundesliga/paderborn07.webp": [
+  "Paderborn"
+ ],
+ "bundesliga/rbleipzig.webp": [
+  "RB Leipzig"
+ ],
+ "bundesliga/schalke04.webp": [
+  "Schalke 04",
+  "Schalke"
+ ],
+ "bundesliga/stuttgart.webp": [
+  "Stuttgart"
+ ],
+ "bundesliga/unionberlin.webp": [
+  "Union Berlin"
+ ],
+ "bundesliga/werderbremen.webp": [
+  "Werder Bremen"
+ ],
+ "champions/ajax.webp": [
+  "Ajax"
+ ],
+ "champions/benfica.webp": [
+  "Benfica"
+ ],
+ "champions/bodo_glimt.webp": [
+  "Bodo Glimt",
+  "Bodo/Glimt"
+ ],
+ "champions/clubbrujas.webp": [
+  "Club Brugge",
+  "Brujas"
+ ],
+ "champions/fc_copenhague.webp": [
+  "FC Copenhagen",
+  "Copenhague"
+ ],
+ "champions/galatasaray.webp": [
+  "Galatasaray"
+ ],
+ "champions/kairat_almaty.webp": [
+  "Kairat",
+  "Kairat Almaty"
+ ],
+ "champions/olympiacos.webp": [
+  "Olympiacos"
+ ],
+ "champions/pafos.webp": [
+  "Pafos"
+ ],
+ "champions/psv.webp": [
+  "PSV",
+  "PSV Eindhoven"
+ ],
+ "champions/qarabag.webp": [
+  "Qarabag"
+ ],
+ "champions/slavia_praga.webp": [
+  "Slavia Prague",
+  "Slavia Praga"
+ ],
+ "champions/sporting.webp": [
+  "Sp Lisbon",
+  "Sporting CP",
+  "Sporting"
+ ],
+ "champions/union_saint_gilloise.webp": [
+  "Union Saint-Gilloise",
+  "Union SG"
+ ]
 }
