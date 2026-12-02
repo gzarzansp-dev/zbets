@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 */6 * * *'   # cada 6 horas (hora UTC)
   workflow_dispatch:          # botón "Run workflow" para lanzarlo a mano
+  push:                       # al subir previas o cambios de la app se publica al momento
+    branches: [main]
+    paths: ['previas/**', 'app/**', 'scripts/**']
 
 permissions:
   contents: write
@@ -45,7 +48,7 @@ jobs:
           git config user.email "zbets-bot@users.noreply.github.com"
           git add data
           git commit -m "Datos $(date -u +'%Y-%m-%d %H:%M') UTC" || echo "Sin cambios"
-          git push
+          git push || (git pull --rebase origin main && git push)
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

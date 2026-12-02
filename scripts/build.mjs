@@ -179,7 +179,10 @@ async function main() {
   }
 
   const upd = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
-  const RD = { today, upd, comps: Object.keys(LEAGUES).filter((k) => comps.includes(k)), teams: [...teams.values()], lt, fx, pl, inj, odds, mo, src: { fd: fdComps.size > 0, api: comps.some((k) => !fdComps.has(k)) } };
+  const pvRaw = await readJSON(path.join(ROOT, 'previas', 'previas.json'), []);
+  const pv = Array.isArray(pvRaw) ? pvRaw : pvRaw?.previas || [];
+  const pvAt = Array.isArray(pvRaw) ? '' : pvRaw?.contrastado || '';
+  const RD = { today, upd, pvAt, pv: Array.isArray(pv) ? pv.filter((x) => x && x.id && x.comp && x.h && x.a) : [], comps: Object.keys(LEAGUES).filter((k) => comps.includes(k)), teams: [...teams.values()], lt, fx, pl, inj, odds, mo, src: { fd: fdComps.size > 0, api: comps.some((k) => !fdComps.has(k)) } };
   const tpl = await fs.readFile(path.join(ROOT, 'app', 'index.html'), 'utf8');
   if (!tpl.includes('<!--ZB-DATA-->')) throw new Error('La plantilla app/index.html no tiene el marcador <!--ZB-DATA-->');
   const json = JSON.stringify(RD).replace(/</g, '\\u003c');
