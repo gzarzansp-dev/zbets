@@ -296,7 +296,7 @@ footer b{color:var(--ink)}
 <div class="top"><button class="btn" id="mb" data-act="menu" aria-label="Menú"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="seg" id="sports"></div><div class="srch"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar jugador o equipo…" autocomplete="off" aria-label="Buscar jugador o equipo"><div id="qr"></div></div></div>
 <div class="chips" id="chips"></div></header>
 <main id="main"><p class="mu">Cargando…</p></main>
-<footer><span><b>ZBets</b> · Estadísticas, props y patrones para fútbol, baloncesto y tenis.</span><span>+18 · Juega con responsabilidad · <a href="https://www.jugarbien.es">jugarbien.es</a> · Ayuda: 900 200 225</span></footer>
+<footer><span><b>ZBets</b> · Estadísticas, picks y patrones de fútbol.</span><span>+18 · Juega con responsabilidad · <a href="https://www.jugarbien.es">jugarbien.es</a> · Ayuda: 900 200 225</span></footer>
 </div>
 <!--ZB-DATA-->
 <script>
@@ -559,11 +559,11 @@ function potn(sp){let best=null,bs=-Infinity;for(const id of PL[sp]){const p=P[i
 
 /* ================= estado ================= */
 const LS={get(){try{return JSON.parse(localStorage.getItem('zbets')||'{}')}catch(e){return{}}},set(v){try{localStorage.setItem('zbets',JSON.stringify(v))}catch(e){}}};
-const S=Object.assign({sport:'futbol',cf:{},fp:[],ft:[],age:0},LS.get());S.cf=Object.assign({futbol:'all',nba:'all',euro:'all',tenis:'all'},S.cf);
+const S=Object.assign({sport:'futbol',cf:{},fp:[],ft:[],age:0},LS.get());S.cf=Object.assign({futbol:'all',nba:'all',euro:'all',tenis:'all'},S.cf);S.sport='futbol';
 const save=()=>LS.set(S);
 const U={pl:{},ht:'valor',rk:{futbol:['g',1],b:['pts',20],tenis:['ace',8]},pt:{v:'all',n:10},pr:{mk:'all',sort:'edge'},cs:{},day:null,jp:{pos:'all'},ri:{},pg:'all',pa:{v:'all',n:10,sort:'cor'},mt:'all',tm:{st:'cor',L:9.5}};
 function setPath(p,v){const a=p.split('.');let o=U;for(let i=0;i<a.length-1;i++)o=o[a[i]]=o[a[i]]||{};if(typeof v==='string'&&/^-?\d+(\.\d+)?$/.test(v))v=+v;o[a[a.length-1]]=v}
-function route(){const h=decodeURIComponent((location.hash||'').slice(1)),[sp,v,...r]=h.split('-');if(SP[sp]&&S.sport!==sp){S.sport=sp;save()}return{v:v||'inicio',arg:r.join('-')}}
+function route(){let h=decodeURIComponent((location.hash||'').slice(1));if(SP[h.split('-')[0]]&&h.split('-')[0]!=='futbol'){h='futbol-inicio';history.replaceState(null,'','#'+h)}const [sp,v,...r]=h.split('-');if(SP[sp]&&S.sport!==sp){S.sport=sp;save()}return{v:v||'inicio',arg:r.join('-')}}
 const cf=()=>S.cf[S.sport]||'all',hsp=()=>S.sport;
 
 /* ================= piezas visuales ================= */
@@ -665,7 +665,7 @@ return `<div><h1>Pronóstico del día</h1><p class="mu" style="margin:6px 0 0">S
 <div class="g2"><a class="pick" href="${pkHref(top)}" style="text-decoration:none"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="badge">${ic('target')} Pick del día</span>${ctag(top.m.comp)}<span>${rday(top.m.day)} · ${top.m.time}</span></div><h3>${esc(mname(top.m))}</h3><div class="pkm"><span>${esc(top.mk)}</span><b>${esc(top.sel)}</b></div><div class="rings">${ring(top.p,'modelo','lg','#7cf0ae')}${ring(1/top.o,'cuota','lg','#ffffff88')}<div class="pkn" style="flex:1"><div><small>Cuota</small><b>${f2(top.o)}</b></div><div><small>Valor</small><b>${sg(Math.round(top.ev*100))}%</b></div></div></div><p>${esc(whyOf(top))}</p><span class="btn" style="background:#fff;color:#0a3d27;border:0;justify-self:start">Ver análisis completo →</span></a>
 <div class="card sec"><h2>${ic('list')} Combinada del día</h2>${combo.length>1?`${combo.map(x=>`<a href="${pkHref(x)}" style="display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--ln);padding-bottom:8px;text-decoration:none"><div><b>${esc(x.sel)}</b> <small>${esc(x.mk)}</small><br><small>${esc(mname(x.m))} · ${rday(x.m.day)} ${x.m.time}</small></div><span class="odd">${f2(x.o)}</span></a>`).join('')}<div class="sbx"><div><small>Cuota total</small><b>${f2(cO)}</b></div><div><small>Prob. modelo</small><b>${pc(cP)}</b></div></div><small>Partidos distintos, probabilidad ≥ 58 % cada uno. En Winamax puedes hacerla como combinada; si eliges varias del mismo partido, eso es un MyMatch y la cuota no es el simple producto.</small>`:'<p class="mu">No hay suficientes selecciones con probabilidad alta.</p>'}</div></div>
 ${SP[sp].comps.length>1&&c==='all'?byLg(sp,all.slice(1),x=>x.m.comp).map(([cc,a])=>`<section class="sec lgsec" id="lg-${cc}">${lgHead(cc,`<small>${a.length} pick${a.length>1?'s':''}</small>`)}<div class="grid">${a.slice(0,6).map(x=>pickCard(x)).join('')}</div></section>`).join(''):`<section class="sec"><h2>${ic('chart')} Todos los picks con valor</h2><div class="grid">${all.slice(1,25).map(x=>pickCard(x)).join('')}</div></section>`}
-<p class="note">El modelo combina goles esperados (Poisson), medias de córners, tarjetas y faltas de los últimos 10 partidos, márgenes proyectados en baloncesto y simulación punto a punto en tenis. Ningún pronóstico garantiza resultados. +18 · Juega con responsabilidad.</p>`};
+<p class="note">El modelo combina goles esperados (Poisson), medias de córners, tarjetas y faltas de los últimos 10 partidos. Ningún pronóstico garantiza resultados. +18 · Juega con responsabilidad.</p>`};
 PG.pick=arg=>{const [mi,...r]=arg.split('-'),key=r.join('-'),m=MI[mi];if(!m)return empty('Pick no encontrado.');const x=mkts(m).find(y=>y.k===key);if(!x)return empty('Mercado no disponible.');const sp=C[m.comp].sp,H=TEAMS[m.home],A=TEAMS[m.away],c=x.ctx,fair=1/(x.p+x.push*0);
 let ev='';const tf=(t,st,Lv,s,lab)=>{const g=tgames(t,{n:10}).reverse();return `<div class="card sec"><h3>${esc(TEAMS[t].name)} · ${esc(lab)} en sus últimos ${g.length}</h3>${barsV(g.map(y=>({v:y[st],l:(y.h?'':'@')+TEAMS[y.opp].code,t:fday(y.m.day)})),Lv,v=>s==='o'?v>Lv:v<Lv,'sm')}<small>${erc(t,st,Lv,s)} ${s==='o'?'por encima':'por debajo'} de ${Lv} · media ${f1(avg(g,st))}</small></div>`};
 if(c.t==='tot'){const nm=stName(x);if(c.who==='b')ev+=`<div class="g2">${tf(m.home,c.st,c.L,c.s,nm+' totales')}${tf(m.away,c.st,c.L,c.s,nm+' totales')}</div>`;else{const t=c.who==='h'?m.home:m.away,o=c.who==='h'?m.away:m.home,ag={gf:'ga',cf:'ca',yf:'ya',ff:'fr',gw:'gl'}[c.st]||c.st;ev+=`<div class="g2">${tf(t,c.st,c.L,c.s,nm+' a favor')}${tf(o,ag,c.L,c.s,nm+' que concede')}</div>`}}
@@ -956,7 +956,7 @@ const CHIPV=['inicio','destacados','partidos','pronostico','lesiones','props','r
 let lastHash='';
 function render(){const {v,arg}=route(),sp=hsp(),NAV=navFor(sp);
 $('#side').innerHTML=`<a class="logo" href="#${sp}-inicio"><i>Z</i><b>Z<span>Bets</span></b></a><nav>${NAV.map(([g,a])=>`<h6>${g}</h6>${a.map(([k,l,i])=>`<a href="#${sp}-${k}" class="${v===k||v+'-'+arg===k?'on':''}">${i[0]==='#'?`<i class="dot" style="background:${i.slice(1)}"></i>`:ic(i)}${l}</a>`).join('')}`).join('')}</nav><div class="side-ft"><a class="btn" style="width:100%" href="#${sp}-datos">${ic('db')} Conectar datos reales</a></div>`;
-$('#sports').innerHTML=Object.entries(SP).map(([k,s])=>`<button data-act="sport" data-v="${k}" class="${sp===k?'on':''}">${s.n}</button>`).join('');
+$('#sports').innerHTML='';$('#sports').style.display='none';
 $('#chips').innerHTML=CHIPV.includes(v)&&SP[sp].comps.length>1?[['all','Todas',null],...SP[sp].comps.map(c=>[c,C[c].n,C[c].c])].map(([c,l,col])=>`<button data-act="chip" data-v="${c}" class="${cf()===c?'on':''}" ${col?`style="--c:${col}"`:''}>${col?'<i></i>':''}${esc(l)}</button>`).join(''):'';
 $('#chips').style.display=$('#chips').innerHTML?'':'none';
 let h;try{h=(PG[v]||PG.inicio)(arg)}catch(err){console.error(err);h=empty('Algo ha fallado al dibujar esta vista: '+esc(err.message))}$('#main').innerHTML=h;
@@ -972,14 +972,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('[d
 document.addEventListener('change',e=>{const el=e.target.closest('[data-set]');if(!el)return;let v=el.value;if(el.dataset.set==='pl.line'){v=Math.max(0,Math.round(+v*2)/2);if(Number.isNaN(v))return}setPath(el.dataset.set,v);if(el.dataset.set==='pl.mk')U.pl.line=null;render()});
 const IDX=[...Object.values(P).filter(p=>p.sp!=='tenis').map(p=>({t:'p',n:p.name,s:slug(p.name),sub:TEAMS[p.team].name+' · '+SP[p.sp].n,h:`#${p.sp}-jugador-${p.id}`,x:p})),...Object.values(TEAMS).filter(t=>(MT[t.id]||[]).length).map(t=>({t:'t',n:t.name,s:slug(t.name+' '+t.code),sub:tcomp(t.id)+' · '+SP[t.sport].n,h:tref(t.id),x:t}))];
 let qsel=0,qres=[];
-function search(inp){const q=slug(inp.value),box=$('#qr');if(q.length<2){box.style.display='none';return}qres=IDX.filter(x=>x.s.includes(q)).sort((a,b)=>(b.s.startsWith(q)-a.s.startsWith(q))||(a.t==='p'?-1:1)).slice(0,8);qsel=0;
+function search(inp){const q=slug(inp.value),box=$('#qr');if(q.length<2){box.style.display='none';return}qres=IDX.filter(x=>x.s.includes(q)&&((x.x&&(x.x.sport||x.x.sp))||'futbol')==='futbol').sort((a,b)=>(b.s.startsWith(q)-a.s.startsWith(q))||(a.t==='p'?-1:1)).slice(0,8);qsel=0;
 const r=inp.getBoundingClientRect();box.style.display=qres.length?'block':'none';box.innerHTML=qres.map((x,i)=>`<a href="${x.h}" class="${i===qsel?'sel':''}">${x.t==='p'?av(x.x,'','width:32px;height:32px;font-size:12px'):crest(x.x)}<span style="flex:1"><b>${esc(x.n)}</b><br><small>${esc(x.sub)}</small></span></a>`).join('');
 if(inp.id!=='q'){box.style.position='fixed';box.style.top=(r.bottom+4)+'px';box.style.left=r.left+'px';box.style.width=r.width+'px';box.style.right='auto'}else{box.style.position='';box.style.top='';box.style.left='';box.style.width='';box.style.right=''}}
 document.addEventListener('input',e=>{if(e.target.id==='q'||e.target.hasAttribute('data-search'))search(e.target)});
 document.addEventListener('keydown',e=>{const t=e.target;if(t.id!=='q'&&!t.hasAttribute('data-search'))return;if(e.key==='Enter'&&qres[qsel]){location.hash=qres[qsel].h;t.value='';$('#qr').style.display='none';t.blur()}else if(e.key==='Escape'){$('#qr').style.display='none'}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();qsel=(qsel+(e.key==='ArrowDown'?1:-1)+qres.length)%Math.max(1,qres.length);[...$('#qr').children].forEach((a,i)=>a.classList.toggle('sel',i===qsel))}});
 document.addEventListener('focusout',e=>{if(e.target.id==='q'||e.target.hasAttribute?.('data-search'))setTimeout(()=>{$('#qr').style.display='none'},180)});
 window.addEventListener('hashchange',render);
-if(RD){const b=document.querySelector('.demo span');b.textContent='';b.append('Fútbol con datos reales'+(RD.src&&RD.src.fd?' de football-data.co.uk':'')+(RD.src&&RD.src.api?' y API-Football':'')+' (actualizado '+String(RD.upd)+'). Cuotas de Winamax (Francia) o media del mercado cuando hay; el resto son estimaciones del modelo. Champions, Europa League, Conference y Liga Saudí: solo previas. Baloncesto y tenis siguen simulados.')}
+if(RD){const b=document.querySelector('.demo span');b.textContent='';b.append('Fútbol con datos reales'+(RD.src&&RD.src.fd?' de football-data.co.uk':'')+(RD.src&&RD.src.api?' y API-Football':'')+' (actualizado '+String(RD.upd)+'). Cuotas de Winamax (Francia) o media del mercado cuando hay; el resto son estimaciones del modelo. Champions, Europa League, Conference y Liga Saudí: solo previas.')}
 if(!S.age)$('#gate').hidden=false;
 if(!location.hash)history.replaceState(null,'','#'+S.sport+'-inicio');
 render();
