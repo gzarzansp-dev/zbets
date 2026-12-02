@@ -287,6 +287,19 @@ footer b{color:var(--ink)}
 @media(max-width:900px){body{grid-template-columns:minmax(0,1fr)}aside{position:fixed;left:0;top:0;width:270px;transform:translateX(-105%);transition:transform .2s;box-shadow:0 0 40px rgb(0 0 0/.3)}body.nav aside{transform:none}body.nav #scrim{display:block;position:fixed;inset:0;background:rgb(0 0 0/.4);z-index:25}#mb{display:inline-flex}.srch{order:3;max-width:none;flex-basis:100%}}
 @media(max-width:600px){table{font-size:13px}.ph{grid-template-columns:auto minmax(0,1fr)}.ph .star{grid-column:1/-1}.ou .o b,.ou .u b{font-size:40px}.pkn b{font-size:26px}.seg button{padding:0 9px}.cmp>div{grid-template-columns:40px minmax(0,1fr) 84px minmax(0,1fr) 40px}.ring.lg{width:96px;height:96px}.ring.lg>span{width:76px;height:76px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#sports{order:9;background:none;padding:0}
+.cmbb{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border-radius:11px;background:var(--ac);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 2px 8px color-mix(in srgb,var(--ac) 35%,transparent)}
+.cmbb .i{stroke:#fff}.cmbb.on{outline:3px solid color-mix(in srgb,var(--ac) 35%,transparent)}
+@media(max-width:700px){#sports{order:0;margin-left:auto}.cmbb{min-height:40px;padding:0 12px;font-size:14px}}
+.cmb{padding:0;overflow:hidden}.cmbh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 16px;border-bottom:1px solid var(--ln)}
+.cmbh h3{margin:0;font-size:19px}.cmbo{margin-left:auto;font:700 30px/1 'Barlow Condensed';white-space:nowrap}
+.rk{font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;background:var(--rk);color:#fff;white-space:nowrap}
+.rbar{height:6px;background:var(--pn2)}.rbar i{display:block;height:100%;background:var(--rk)}
+.cmbl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 16px;border-top:1px solid var(--ln);text-decoration:none;color:inherit}
+.cmbl:first-of-type{border-top:0}.cmbl:hover{background:var(--pn2)}
+.cmbl .mk{font-size:13px;color:var(--mu)}.cmbl .sl{font-weight:700}
+.cmbf{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 16px;background:var(--pn2);font-size:14px}
+.cmbf b{font-variant-numeric:tabular-nums}
 </style></head><body>
 <div id="gate" hidden><div class="card"><div class="logo" style="justify-content:center"><i>Z</i><b>Z<span>Bets</span></b></div><h2 style="justify-content:center">Verificación de edad</h2><p class="mu" style="margin:0">ZBets ofrece estadísticas y herramientas de análisis relacionadas con apuestas deportivas. Solo para mayores de 18 años.</p><b>¿Confirmas que eres mayor de 18 años?</b><button class="btn pri" data-act="age" data-v="1">Sí, soy mayor de 18 años</button><button class="btn" data-act="age" data-v="0">No, soy menor de 18 años</button><small id="gmsg">El juego puede crear adicción. Juega con responsabilidad.</small></div></div>
 <div id="scrim" data-act="menu"></div>
@@ -656,6 +669,29 @@ PG.partidos=()=>{const sp=hsp(),c=cf(),ms=M.filter(m=>C[m.comp].sp===sp&&(c==='a
 if(U.day==null||!days.includes(U.day))U.day=fut.length?fut[0]:days[days.length-1];const list=ms.filter(m=>m.day===U.day),g={};list.forEach(m=>{const k=sp==='tenis'?m.comp+'|'+m.tn:m.comp;(g[k]=g[k]||[]).push(m)});
 return `<div class="sech"><h1>Partidos</h1>${segb('mt',U.mt,[['all','Tarjetas'],['list','Lista']])}</div><div class="bt">${days.map(d=>`<button data-act="set" data-k="day" data-v="${d}" class="${U.day===d?'on':''}">${rday(d)}${Math.abs(d)>1?'':' · '+fday(d)} <small style="color:inherit;opacity:.7">(${ms.filter(m=>m.day===d).length})</small></button>`).join('')}</div>
 ${Object.keys(g).length?Object.entries(g).sort((x,y)=>lgOrder(sp).indexOf(x[0].split('|')[0])-lgOrder(sp).indexOf(y[0].split('|')[0])).map(([k,a])=>{const cc=k.split('|')[0];return `<section class="sec">${k.includes('|')?`<h2>${ctag(cc)} ${esc(k.split('|')[1])}</h2>`:lgHead(cc,`<small>${a.length} partido${a.length>1?'s':''}</small>`)}${U.mt==='list'?`<div class="mlist">${a.map(mrow).join('')}</div>`:`<div class="grid">${a.map(mcard).join('')}</div>`}</section>`}).join(''):empty('No hay partidos este día con el filtro elegido.')}`};
+function combos(){const up=M.filter(m=>!m.played&&C[m.comp].sp==='futbol'&&m.day>=0);if(!up.length)return{list:[]};
+const d0=Math.min(...up.map(m=>m.day));let span=0,pool=up.filter(m=>m.day===d0);while(pool.length<6&&span<2){span++;pool=up.filter(m=>m.day>=d0&&m.day<=d0+span)}
+const cand=[];for(const m of pool)for(const x0 of mkts(m)){const p=x0.real?.5*x0.p+.5/(x0.o*1.05):x0.p,x={...x0,p,ev:p*x0.o+(x0.push||0)-1};if(x.ev<=0||x.p<.25||x.o<1.15||x.o>6||x.g==='pl')continue;cand.push(x)}
+const list=[],seen=new Set();
+for(let k=0;k<10;k++){const r=k/9,target=1.6*Math.pow(1.75,k),sc=x=>x.ev+(1-r)*1.4*x.p+r*.35*Math.log(x.o)+(x.real?.03:0);
+let best=null;
+for(let att=0;att<8&&!best;att++){const minP=Math.max(.3,.78-.45*r-att*.05),hi=1.25+att*.15,ex=new Set(list.flatMap(c=>c.legs.slice(0,Math.min(att,c.legs.length)).map(x=>x.m.id+x.k)));
+const legs=[],used=new Set();let O=1,P=1;
+for(const x of cand.filter(x=>x.p>=minP&&!ex.has(x.m.id+x.k)).sort((a,b)=>sc(b)-sc(a))){if(used.has(x.m.id))continue;if(O*x.o>target*hi)continue;legs.push(x);used.add(x.m.id);O*=x.o;P*=x.p;if(O>=target*.85&&legs.length>=2)break}
+if(legs.length<2||O<target*.6)continue;const key=legs.map(x=>x.m.id+x.k).sort().join('|');if(seen.has(key))continue;seen.add(key);best={legs,O,P,ev:P*O-1}}
+if(best)list.push(best)}
+list.sort((a,b)=>a.O-b.O);return{d0,span,n:pool.length,list}}
+const RISK=[[0,'Muy bajo','#0f8a48'],[0,'Bajo','#3d9a3a'],[0,'Medio','#c99a06'],[0,'Alto','#e0701b'],[0,'Muy alto','#d12f2f']];
+PG.combinadas=()=>{const {d0,span,n,list}=combos();
+const head=`<h1>Combinadas de hoy</h1><p class="mu" style="max-width:75ch">Diez combinadas con los picks de más valor del modelo, ordenadas de menos a más riesgo: cada una suma selecciones y la cuota crece de forma exponencial. Todas las selecciones son de partidos distintos y con valor positivo. Cuando hay cuota real, la probabilidad mezcla al 50% la del modelo y la que marca el mercado, para no sobrestimar el valor.</p>`;
+if(!list.length)return head+empty('Hoy no hay suficientes partidos con picks de valor para montar combinadas.');
+const when=span?`Hoy hay pocos partidos, así que se incluyen los de ${d0+span===1?'mañana':'los próximos '+(span+1)+' días'}.`:d0>0?`Hoy no hay partidos: combinadas para ${rday(d0).toLowerCase()}.`:'';
+const card=(c,i)=>{const risk=RISK[Math.min(4,Math.floor(i/2))];
+const nr=c.legs.filter(x=>x.real).length;
+return `<div class="card cmb" style="--rk:${risk[2]}"><div class="cmbh"><h3>Combinada ${i+1}</h3><span class="rk">Riesgo ${risk[1].toLowerCase()}</span><span class="mu">${c.legs.length} selecciones</span><span class="cmbo">${f2(c.O)}</span></div><div class="rbar"><i style="width:${Math.min(100,Math.round((i+1)*10))}%"></i></div>
+${c.legs.map(x=>`<a class="cmbl" href="${pkHref(x)}"><div><div class="mk">${ctag(x.m.comp)} ${esc(mname(x.m))} · ${rday(x.m.day)} ${x.m.time}</div><div class="sl">${esc(x.sel)}</div><div class="mk">${esc(x.mk)} · prob. ${pc(x.p)}${x.real==='w'?' · cuota Winamax':x.real==='a'?' · cuota media del mercado':' · cuota estimada'}</div></div><span class="odd">${f2(x.o)}</span></a>`).join('')}
+<div class="cmbf"><span>Probabilidad de acierto <b>${pc(c.P)}</b></span><span>Valor esperado <b>${c.ev>=0?'+':''}${Math.round(c.ev*100)}%</b></span><span>${nr===c.legs.length?'Todas las cuotas son reales':nr?nr+' de '+c.legs.length+' cuotas reales; el resto estimadas':'Cuotas estimadas: comprueba en Winamax'}</span><span>10 € → <b>${f2(10*c.O)} €</b></span></div></div>`};
+return head+(when?`<p class="note">${when}</p>`:'')+`<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))">${list.map(card).join('')}</div><p class="note">La probabilidad de la combinada multiplica la de cada selección, así que baja muy rápido: una combinada de riesgo muy alto se pierde casi siempre aunque cada pick tenga valor. Las cuotas reales pueden cambiar; comprueba siempre en Winamax antes de apostar y no juegues más de lo que puedas perder. +18 · <a href="https://www.jugarbien.es">jugarbien.es</a></p>`};
 PG.pronostico=()=>{const sp=hsp(),c=cf(),g=grps(sp).some(x=>x[0]===U.pg)?U.pg:'all',all=allPicks(sp,c,g,6),top=all[0];
 const tabs=`<div class="tabs">${[['all','Todos'],...grps(sp)].map(([k,l])=>`<button data-act="set" data-k="pg" data-v="${k}" class="${g===k?'on':''}">${l}</button>`).join('')}</div>`;
 if(!top)return `<h1>Pronóstico del día</h1>${tabs}`+empty('No hay picks con valor para este filtro.');
@@ -956,7 +992,7 @@ const CHIPV=['inicio','destacados','partidos','pronostico','lesiones','props','r
 let lastHash='';
 function render(){const {v,arg}=route(),sp=hsp(),NAV=navFor(sp);
 $('#side').innerHTML=`<a class="logo" href="#${sp}-inicio"><i>Z</i><b>Z<span>Bets</span></b></a><nav>${NAV.map(([g,a])=>`<h6>${g}</h6>${a.map(([k,l,i])=>`<a href="#${sp}-${k}" class="${v===k||v+'-'+arg===k?'on':''}">${i[0]==='#'?`<i class="dot" style="background:${i.slice(1)}"></i>`:ic(i)}${l}</a>`).join('')}`).join('')}</nav><div class="side-ft"><a class="btn" style="width:100%" href="#${sp}-datos">${ic('db')} Conectar datos reales</a></div>`;
-$('#sports').innerHTML='';$('#sports').style.display='none';
+$('#sports').innerHTML=`<a class="cmbb${v==='combinadas'?' on':''}" href="#futbol-combinadas">${ic('flame')}Combinadas de hoy</a>`;
 $('#chips').innerHTML=CHIPV.includes(v)&&SP[sp].comps.length>1?[['all','Todas',null],...SP[sp].comps.map(c=>[c,C[c].n,C[c].c])].map(([c,l,col])=>`<button data-act="chip" data-v="${c}" class="${cf()===c?'on':''}" ${col?`style="--c:${col}"`:''}>${col?'<i></i>':''}${esc(l)}</button>`).join(''):'';
 $('#chips').style.display=$('#chips').innerHTML?'':'none';
 let h;try{h=(PG[v]||PG.inicio)(arg)}catch(err){console.error(err);h=empty('Algo ha fallado al dibujar esta vista: '+esc(err.message))}$('#main').innerHTML=h;
