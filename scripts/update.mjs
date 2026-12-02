@@ -1,8 +1,13 @@
-// Descarga datos reales de API-Football (y cuotas de Winamax vía The Odds API) a la carpeta data/.
+// Descarga datos reales a la carpeta data/:
+//   1. football-data.co.uk (gratis, sin clave): LaLiga, Segunda, Premier, Serie A, Ligue 1, Bundesliga,
+//      Süper Lig y Liga Portugal, con tiros, córners, faltas, tarjetas y cuotas medias.
+//   2. API-Football (opcional, sólo con plan de pago: el gratuito no da la temporada actual):
+//      añade Champions, Europa League, Conference, Liga Saudí, jugadores y lesiones.
+//   3. The Odds API (opcional): cuotas de Winamax Francia.
 // Todo queda en caché: cada ejecución sólo pide lo nuevo, para no gastar el cupo diario.
 //
 // Variables de entorno:
-//   APIFOOTBALL_KEY  clave de API-Football (obligatoria salvo en modo MOCK_DIR)
+//   APIFOOTBALL_KEY  clave de API-Football (opcional)
 //   ODDS_API_KEY     clave de The Odds API (opcional; sin ella no hay cuotas reales)
 //   SEASON           temporada (por defecto se calcula: 2026 para la 2026/27)
 //   MAX_REQ          máximo de peticiones a API-Football en esta ejecución (por defecto 95)
@@ -12,6 +17,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { LEAGUES, ODDS_SPORTS } from './config.mjs';
+import { downloadFD } from './fd.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DATA = path.join(ROOT, 'data');
@@ -33,6 +39,7 @@ const writeJSON = async (f, v) => { await fs.mkdir(path.dirname(f), { recursive:
 const ageH = (iso) => (iso ? (Date.now() - new Date(iso).getTime()) / 36e5 : Infinity);
 
 class Budget extends Error {}
+class NoSeason extends Error {}
 
 async function api(q) {
   if (MOCK) {
@@ -56,6 +63,7 @@ async function api(q) {
   const errs = j.errors && (Array.isArray(j.errors) ? j.errors.length : Object.keys(j.errors).length);
   if (errs) {
     const msg = JSON.stringify(j.errors);
+    if (/do not have access to this season/i.test(msg)) throw new NoSeason(msg);
     if (/limit|requests/i.test(msg)) throw new Budget(msg);
     throw new Error(msg);
   }
@@ -72,7 +80,7 @@ async function fixtureLists(state) {
       const j = await api(`fixtures?league=${id}&season=${SEASON}`);
       await writeJSON(f, { at: now.toISOString(), season: SEASON, response: j.response });
       log(`partidos ${key}: ${j.response.length}`);
-    } catch (e) { if (e instanceof Budget) throw e; log(`partidos ${key}: ERROR ${e.message}`); state.errors.push(`lista ${key}: ${e.message}`); }
+    } catch (e) { if (e instanceof Budget || e instanceof NoSeason) throw e; log(`partidos ${key}: ERROR ${e.message}`); state.errors.push(`lista ${key}: ${e.message}`); }
   }
 }
 
@@ -84,7 +92,7 @@ async function teams(state) {
     try {
       const j = await api(`teams?league=${id}&season=${SEASON}`);
       await writeJSON(f, { at: now.toISOString(), response: j.response.map((r) => ({ id: r.team.id, name: r.team.name, code: r.team.code, logo: r.team.logo })) });
-    } catch (e) { if (e instanceof Budget) throw e; state.errors.push(`equipos ${key}: ${e.message}`); }
+    } catch (e) { if (e instanceof Budget || e instanceof NoSeason) throw e; state.errors.push(`equipos ${key}: ${e.message}`); }
   }
 }
 
@@ -143,7 +151,7 @@ async function injuries(state) {
       const j = await api(`injuries?league=${id}&season=${SEASON}`);
       const recent = j.response.filter((x) => Date.now() - x.fixture.timestamp * 1000 < 10 * 864e5);
       await writeJSON(f, { at: now.toISOString(), response: recent.map((x) => ({ n: x.player.name, t: x.team.id, type: x.player.type, why: x.player.reason, fx: x.fixture.id, ts: x.fixture.timestamp })) });
-    } catch (e) { if (e instanceof Budget) throw e; state.errors.push(`lesiones ${key}: ${e.message}`); }
+    } catch (e) { if (e instanceof Budget || e instanceof NoSeason) throw e; state.errors.push(`lesiones ${key}: ${e.message}`); }
   }
 }
 
@@ -168,13 +176,16 @@ async function odds(state) {
 
 async function main() {
   const state = { at: now.toISOString(), season: SEASON, errors: [] };
-  try {
+  if (!MOCK) await downloadFD(DATA, SEASON, state, log);
+  if (!KEY && !MOCK) log('sin APIFOOTBALL_KEY: sólo football-data.co.uk');
+  else try {
     await fixtureLists(state);
     await teams(state);
     await details(state, 14);
     await injuries(state);
   } catch (e) {
     if (e instanceof Budget) { log('cupo agotado: ' + e.message); state.errors.push('cupo: ' + e.message); }
+    else if (e instanceof NoSeason) { log('API-Football: tu plan no incluye la temporada actual; se usa sólo football-data.co.uk'); state.apifootball = 'plan sin temporada actual'; }
     else throw e;
   }
   try { await odds(state); } catch (e) { state.errors.push('odds: ' + e.message); }

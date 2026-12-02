@@ -2,6 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { LEAGUES, CUPS, TZ, PLAYERS_PER_TEAM } from './config.mjs';
+import { FD_DIVS, parseCSV } from './fd.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DATA = path.join(ROOT, 'data');
@@ -23,7 +24,72 @@ async function main() {
   const today = ymd(now);
   const teams = new Map(); const lt = {}; const fx = []; const comps = [];
   const byId = new Map();
+  const mo = {}; // cuotas medias del mercado (football-data.co.uk)
+
+  // 1) football-data.co.uk: resultados y estadísticas de la temporada + próximos partidos.
+  const fdDir = path.join(DATA, 'fd');
+  const readCSV = async (f) => { try { return parseCSV(await fs.readFile(path.join(fdDir, f), 'utf8')); } catch { return []; } };
+  const slugT = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  // Fecha y hora de Reino Unido (como vienen en los ficheros) -> fecha y hora de Madrid.
+  const ukToDate = (dmy, t) => {
+    const [d, m, y] = dmy.split('/').map(Number); const Y = y < 100 ? 2000 + y : y;
+    const [hh, mm] = (t || '15:00').split(':').map(Number);
+    const guess = new Date(Date.UTC(Y, m - 1, d, hh, mm));
+    const ukH = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', hour12: false }).format(guess) % 24;
+    return new Date(guess.getTime() - (((ukH - hh) + 24) % 24) * 36e5);
+  };
+  const num = (v) => (v === '' || v == null || isNaN(+v) ? undefined : +v);
+  const fdComps = new Set();
+  const fdTeam = (key, name) => {
+    const id = key + '-' + slugT(name);
+    if (!teams.has(id)) teams.set(id, { id, name, logo: '', lg: key });
+    (lt[key] = lt[key] || []).includes(id) || lt[key].push(id);
+    return id;
+  };
+  const seenFx = new Set();
+  for (const [div, key] of Object.entries(FD_DIVS)) {
+    const rows = await readCSV(`${div}.csv`);
+    for (const r of rows) {
+      if (!r.HomeTeam || !r.Date) continue;
+      if (r.FTHG === '' || r.FTAG === '') continue;
+      fdComps.add(key);
+      const d = ukToDate(r.Date, r.Time);
+      const h = fdTeam(key, r.HomeTeam), a = fdTeam(key, r.AwayTeam);
+      const id = `${div}-${ymd(d)}-${h}-${a}`; seenFx.add(`${div}|${r.HomeTeam}|${r.AwayTeam}|${ymd(d)}`);
+      const pair = (x, y) => (num(x) == null || num(y) == null ? undefined : [num(x), num(y)]);
+      const e = { id, c: key, d: dayDiff(ymd(d), today), t: hm(d), h, a, p: 1, r: '', hg: +r.FTHG, ag: +r.FTAG, hh: num(r.HTHG), ah: num(r.HTAG),
+        s: pair(r.HS, r.AS), o: pair(r.HST, r.AST), k: pair(r.HC, r.AC), fl: pair(r.HF, r.AF),
+        y: pair(r.HY, r.AY) && [num(r.HY) + (num(r.HR) || 0), num(r.AY) + (num(r.AR) || 0)] };
+      fx.push(e); byId.set(e.id, e);
+    }
+  }
+  for (const r of await readCSV('fixtures.csv')) {
+    const key = FD_DIVS[r.Div]; if (!key || !r.HomeTeam) continue;
+    const d = ukToDate(r.Date, r.Time);
+    if (seenFx.has(`${r.Div}|${r.HomeTeam}|${r.AwayTeam}|${ymd(d)}`)) continue;
+    fdComps.add(key);
+    const h = fdTeam(key, r.HomeTeam), a = fdTeam(key, r.AwayTeam);
+    const e = { id: `${r.Div}-${ymd(d)}-${h}-${a}`, c: key, d: dayDiff(ymd(d), today), t: hm(d), h, a, p: 0, r: '' };
+    if (e.d < -1) continue;
+    fx.push(e); byId.set(e.id, e);
+    const o = {};
+    const pick = (...ks) => { for (const k of ks) { const v = num(r[k]); if (v > 1) return v; } };
+    const r1 = pick('AvgH', 'B365H'), rx = pick('AvgD', 'B365D'), r2 = pick('AvgA', 'B365A');
+    if (r1 && rx && r2) Object.assign(o, { r1, rx, r2 });
+    const ov = pick('Avg>2.5', 'B365>2.5'), un = pick('Avg<2.5', 'B365<2.5');
+    if (ov && un) Object.assign(o, { go25: ov, gu25: un });
+    const L = num(r.AHh), ahH = pick('AvgAHH', 'B365AHH'), ahA = pick('AvgAHA', 'B365AHA');
+    if (L != null && ahH && ahA && Math.round(L * 4) === L * 4) {
+      if (L === 0) Object.assign(o, { dnb1: ahH, dnb2: ahA });
+      else { o['ah' + (L < 0 ? 'm' : 'p') + lk(L) + 'h'] = ahH; o['ah' + (L < 0 ? 'm' : 'p') + lk(L) + 'a'] = ahA; }
+    }
+    if (Object.keys(o).length) mo[e.id] = o;
+  }
+  comps.push(...Object.values(FD_DIVS).filter((k) => fdComps.has(k)));
+
+  // 2) API-Football (sólo con plan de pago): competiciones que no cubre football-data.co.uk.
   for (const key of Object.keys(LEAGUES)) {
+    if (fdComps.has(key)) continue;
     const l = await readJSON(path.join(DATA, 'lists', `${key}.json`));
     if (!l?.response?.length) continue;
     comps.push(key);
@@ -113,12 +179,12 @@ async function main() {
   }
 
   const upd = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
-  const RD = { today, upd, comps, teams: [...teams.values()], lt, fx, pl, inj, odds };
+  const RD = { today, upd, comps: Object.keys(LEAGUES).filter((k) => comps.includes(k)), teams: [...teams.values()], lt, fx, pl, inj, odds, mo, src: { fd: fdComps.size > 0, api: comps.some((k) => !fdComps.has(k)) } };
   const tpl = await fs.readFile(path.join(ROOT, 'app', 'index.html'), 'utf8');
   if (!tpl.includes('<!--ZB-DATA-->')) throw new Error('La plantilla app/index.html no tiene el marcador <!--ZB-DATA-->');
   const json = JSON.stringify(RD).replace(/</g, '\\u003c');
   await fs.mkdir(path.join(ROOT, 'dist'), { recursive: true });
   await fs.writeFile(path.join(ROOT, 'dist', 'index.html'), tpl.replace('<!--ZB-DATA-->', `<script id="zb-data" type="application/json">${json}</script>`));
-  console.log(`[zbets] app generada: ${comps.length} competiciones, ${teams.size} equipos, ${fx.length} partidos, ${pl.length} jugadores, ${inj.length} bajas, ${Object.keys(odds).length} partidos con cuotas Winamax · ${(json.length / 1024).toFixed(0)} KB`);
+  console.log(`[zbets] app generada: ${comps.length} competiciones, ${teams.size} equipos, ${fx.length} partidos, ${pl.length} jugadores, ${inj.length} bajas, ${Object.keys(odds).length} partidos con cuotas Winamax, ${Object.keys(mo).length} con cuotas medias · ${(json.length / 1024).toFixed(0)} KB`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });

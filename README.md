@@ -2,23 +2,26 @@
 
 Este proyecto convierte ZBets en una app con datos reales de fútbol. Cada 6 horas, GitHub:
 
-1. descarga de **API-Football** los partidos, resultados, estadísticas (córners, faltas, tarjetas, remates), jugadores, lesiones y escudos de las 12 competiciones;
-2. descarga de **The Odds API** las cuotas de **Winamax** (opcional);
-3. genera la app con esos datos y la publica en **GitHub Pages**.
+1. descarga de **football-data.co.uk** (gratis, sin clave) los resultados de la temporada actual con tiros, córners, faltas y tarjetas, y los próximos partidos con cuotas medias del mercado, para LaLiga, Segunda, Premier, Serie A, Ligue 1, Bundesliga, Süper Lig y Liga Portugal;
+2. si tienes **API-Football de pago**, añade Champions, Europa League, Conference, Liga Saudí, jugadores, lesiones y escudos (el plan gratuito de API-Football **no** da la temporada actual, sólo 2022-2024);
+3. descarga de **The Odds API** las cuotas de **Winamax** (opcional);
+4. genera la app con esos datos y la publica en **GitHub Pages**.
 
-No necesitas servidor propio ni pagar hosting. Sólo dos cuentas gratuitas (GitHub y API-Football) y, si quieres cuotas reales, una tercera (The Odds API).
+No necesitas servidor propio ni pagar hosting.
 
 ## Qué es real y qué no
 
 | Parte | Origen |
 | --- | --- |
-| Equipos, escudos, calendario y resultados de las 12 competiciones | API-Football |
-| Córners, faltas, tarjetas, remates y estadísticas por jugador | API-Football |
-| Lesiones y sanciones de los próximos partidos | API-Football |
-| Cuotas de 1X2, total de goles y hándicap asiático | Winamax Francia (The Odds API), cuando están disponibles |
+| Calendario, resultados, córners, faltas, tarjetas y tiros de 8 ligas | football-data.co.uk (gratis) |
+| Champions, Europa League, Conference y Liga Saudí | Sólo previas reales; estadísticas con API-Football de pago |
+| Jugadores, lesiones y escudos | API-Football de pago; sin él, las bajas están en las previas |
+| Cuotas de 1X2, más/menos 2,5 y hándicap asiático | Winamax Francia (The Odds API) o, si no, media del mercado (football-data.co.uk) |
 | Resto de cuotas (córners, tarjetas, props…) | Estimadas por el modelo, marcadas como tal |
 | Previas reales con noticias | Escritas a mano (`PV` en `app/index.html`) |
-| Baloncesto y tenis | Siguen simulados (ver «Siguientes pasos») |
+| Baloncesto y tenis | Siguen simulados |
+
+**Sobre football-data.co.uk:** sus datos son gratuitos para uso particular y para pronosticar partidos; el sitio no permite usarlos en productos comerciales. Se actualizan al menos los domingos y miércoles por la noche, y los próximos partidos con cuotas aparecen los martes y viernes por la tarde.
 
 **Sobre Winamax:** The Odds API ofrece Winamax **Francia** (`winamax_fr`), no la web española. Las cuotas suelen ser parecidas pero no idénticas: compruébalas siempre en winamax.es antes de apostar.
 
