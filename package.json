@@ -1,0 +1,13 @@
+{
+  "name": "zbets-datos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZBets con datos reales: descarga diaria desde API-Football y cuotas de Winamax, y genera la app.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "actualizar": "node scripts/update.mjs",
+    "generar": "node scripts/build.mjs",
+    "todo": "node scripts/update.mjs && node scripts/build.mjs"
+  }
+}
