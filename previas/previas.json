@@ -1,12 +1,12 @@
 {
- "contrastado": "2 dic 2026, 20:30",
+ "contrastado": "3 dic 2026, 06:00",
  "previas": [
   {
    "id": "nas-qad",
    "comp": "saudi",
    "h": "saudi-nas",
    "a": "saudi-qad",
-   "d": 2,
+   "d": 1,
    "date": "vie 4 dic",
    "time": "18:30",
    "venue": "Al-Awwal Park (Riad) · Liga Saudí, jornada 14",
@@ -122,7 +122,7 @@
      "https://www.fancode.com/football/tour/roshn-saudi-league-20262027-19802831/video-highlights/r14-alnassr-fc-vs-alqadsiah-fc-preview-roshn-saudi-league-202627-230272"
     ]
    ],
-   "nb": "Bajas según una sola fuente (Telecomasia); sin parte oficial de los clubes. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Bajas según una sola fuente (Telecomasia); sin parte oficial de los clubes. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Al Nassr",
    "an": "Al Qadsiah"
   },
@@ -131,7 +131,7 @@
    "comp": "portugal",
    "h": "portugal-scl",
    "a": "portugal-fcp",
-   "d": 3,
+   "d": 2,
    "date": "sáb 5 dic",
    "time": "19:00",
    "venue": "Azores · Liga Portugal, jornada 13",
@@ -174,7 +174,7 @@
      "https://www.rtp.pt/noticias/futebol-nacional/i-liga-fc-porto-visita-santa-clara-em-05-de-dezembro_d1776413"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes. El calendario de ligaportugal.pt no mostraba partidos en la revisión de las 20:30; el horario (18:00 en Portugal, 19:00 en Madrid) es el que publicó RTP citando a la Liga.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes. El calendario de ligaportugal.pt no mostraba partidos en la revisión de las 20:30; el horario (18:00 en Portugal, 19:00 en Madrid) es el que publicó RTP citando a la Liga.",
    "hn": "Santa Clara",
    "an": "Porto"
   },
@@ -183,7 +183,7 @@
    "comp": "superlig",
    "h": "superlig-bas",
    "a": "superlig-fb",
-   "d": 3,
+   "d": 2,
    "date": "sáb 5 dic",
    "time": "17:00",
    "venue": "Başakşehir Fatih Terim · Süper Lig, jornada 14",
@@ -265,7 +265,7 @@
      "https://www.tff.org/Default.aspx?pageId=198"
     ]
    ],
-   "nb": "La lista de bajas de FotMob es ambigua sobre qué jugador es de cada equipo: confírmala antes del partido. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "La lista de bajas de FotMob es ambigua sobre qué jugador es de cada equipo: confírmala antes del partido. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Buyuksehyr|Basaksehir",
    "an": "Fenerbahce"
   },
@@ -274,7 +274,7 @@
    "comp": "premier",
    "h": "premier-tot",
    "a": "premier-ars",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "17:30",
    "venue": "Tottenham Hotspur Stadium · Premier League, jornada 14",
@@ -283,7 +283,7 @@
     "Derbi del norte de Londres. El último, en febrero de 2026, terminó 1-4 para el Arsenal en casa del Tottenham.",
     "Squawka subraya que el Arsenal ha ganado 9 de sus 12 partidos de liga esta temporada.",
     "Algunas webs lo situaban el sábado 5; la Premier League, FotMob y Squawka lo dan el domingo 6.",
-    "El Arsenal juega antes en Brentford a mitad de semana y viene de empatar 2-2 con el Manchester City (Yahoo Sports, 1 dic)."
+    "El Arsenal empató 1-1 en Brentford el 2 de diciembre (Eze adelantó y Ouattara igualó en el 88) y su ventaja sobre el City baja a cuatro puntos (Sports Mole). Antes había empatado 2-2 con el City."
    ],
    "form": [
     [
@@ -292,7 +292,7 @@
     ],
     [
      "Arsenal",
-     "Sólido fuera y en buena dinámica de resultados."
+     "Líder, pero encadena empates en liga."
     ]
    ],
    "bajas": {
@@ -337,7 +337,7 @@
      [
       "Declan Rice",
       "Duda",
-      "Golpe en el muslo; se perdió el 2-2 ante el City y es duda para Brentford"
+      "Golpe en el muslo; según NBC Sports estaba en condiciones de ir al banquillo en Brentford, no salió de titular"
      ],
      [
       "Noni Madueke",
@@ -383,9 +383,17 @@
     [
      "Yahoo Sports · Arteta sobre Rice y Saka (1 dic)",
      "https://sports.yahoo.com/articles/arsenal-mikel-arteta-reveals-declan-141334565.html"
+    ],
+    [
+     "Brentford 1-1 Arsenal (Sports Mole)",
+     "https://www.sportsmole.co.uk/football/arsenal/title-race/news/how-did-that-happen-watch-as-gunners-draw-with-bees-to-give-reds-and-city-hope_610367.html"
+    ],
+    [
+     "Brentford vs Arsenal en directo (NBC Sports)",
+     "https://www.nbcsports.com/soccer/live/brentford-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-2"
     ]
    ],
-   "nb": "Squawka situaba la vuelta de Saka a mediados de diciembre; Arteta (1 dic) habla de varias semanas más sin entrenar con el grupo. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Squawka situaba la vuelta de Saka a mediados de diciembre; Arteta (1 dic) habla de varias semanas más sin entrenar con el grupo. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes. No hemos encontrado el resultado del Tottenham a mitad de semana.",
    "hn": "Tottenham",
    "an": "Arsenal"
   },
@@ -394,16 +402,17 @@
    "comp": "laliga",
    "h": "laliga-ath",
    "a": "laliga-rma",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "16:15",
    "venue": "San Mamés · LaLiga, jornada 15",
    "tag": "Duelo de la zona alta",
    "ctx": [
-    "El Real Madrid de Mourinho llega obligado a ganar tras caer en casa ante el Alavés. Antes juega hoy, 2 de diciembre, en San Sebastián ante la Real Sociedad (jornada 23 adelantada).",
+    "El Real Madrid de Mourinho llega tras golear 0-4 en Anoeta a la Real Sociedad el 2 de diciembre (Camavinga, Rüdiger, Arda Güler y Vinícius; crónica del club), después de haber caído en casa ante el Alavés.",
     "El Athletic no está siendo tan fuerte en San Mamés como otros años: tres victorias en ocho partidos, según apuestasonline.net.",
     "En Champions, el Madrid es líder con pleno de cinco victorias (ESPN).",
-    "La hora más repetida es las 16:15; alguna web la daba a las 17:00."
+    "La hora más repetida es las 16:15; alguna web la daba a las 17:00.",
+    "Con ese triunfo el Madrid es segundo, a seis puntos del Barcelona (EFE vía Infobae)."
    ],
    "form": [
     [
@@ -412,7 +421,7 @@
     ],
     [
      "Real Madrid",
-     "Pleno en Europa, pero viene de perder en liga."
+     "Pleno en Europa y goleada en San Sebastián tras el tropiezo ante el Alavés."
     ]
    ],
    "bajas": {
@@ -534,9 +543,13 @@
     [
      "Comunio Magazine: alineaciones probables J15",
      "https://magazine.comunio.es/jornada-15-alineaciones-probables-del-athletic-real-madrid/"
+    ],
+    [
+     "Crónica Real Sociedad 0-4 Real Madrid (realmadrid.com)",
+     "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-real-sociedad-real-madrid-02-12-2026"
     ]
    ],
-   "nb": "Jornada Perfecta da a Vivian y Sannadi como dudas; otras fuentes de la revisión anterior los daban como baja. La Real Sociedad–Real Madrid se juega esta noche: revisaremos el resultado. Comunio (29 nov) da a Vivian como duda y a Sannadi como baja; Apuestasonline (30 nov) da a Vivian como baja. Trent: SI habla de gripe pendiente de evaluación, Apuestasonline lo da como baja. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Jornada Perfecta da a Vivian y Sannadi como dudas; otras fuentes de la revisión anterior los daban como baja. La crónica del club no menciona lesiones nuevas tras el 0-4 en Anoeta. Comunio (29 nov) da a Vivian como duda y a Sannadi como baja; Apuestasonline (30 nov) da a Vivian como baja. Trent: SI habla de gripe pendiente de evaluación, Apuestasonline lo da como baja. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Ath Bilbao",
    "an": "Real Madrid"
   },
@@ -545,21 +558,22 @@
    "comp": "laliga",
    "h": "laliga-atm",
    "a": "laliga-bet",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "21:00",
    "venue": "Riyadh Air Metropolitano · LaLiga, jornada 15",
    "tag": "Duelo de la zona alta",
    "ctx": [
-    "Jornada Perfecta lo presenta como el choque de dos de los equipos más en forma del campeonato.",
+    "El Atlético perdió 2-1 en el Camp Nou el 2 de diciembre (Raphinha de penalti y Lamine Yamal; Jonathan David recortó en el 88) y queda a ocho puntos del líder (EFE vía Infobae).",
     "El Atlético juega tres partidos en siete días (Barcelona el 2, Betis el 6 y PSV el 9): Simeone podría rotar.",
     "El Betis también encadena calendario: Copa en Extremadura el 1 de diciembre y Champions ante el Como el 9.",
-    "El Atlético viene de ganar 3-2 en Elche y el Betis es cuarto, según SI."
+    "El Atlético viene de ganar 3-2 en Elche y el Betis es cuarto, según SI.",
+    "Jornada Perfecta lo presentaba como el choque de dos de los equipos más en forma del campeonato."
    ],
    "form": [
     [
      "Atlético",
-     "En racha, pero con el partido en el Camp Nou de por medio."
+     "Venía en racha, pero cayó en el Camp Nou a mitad de semana."
     ],
     [
      "Betis",
@@ -623,9 +637,13 @@
     [
      "SI · calendario del Atlético",
      "https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-atletico-de-madrid-tras-vencer-3-2-al-elche"
+    ],
+    [
+     "Crónica FC Barcelona 2-1 Atlético (EFE en Infobae)",
+     "https://www.infobae.com/america/agencias/2026/12/02/cronica-del-fc-barcelona-atletico-de-madrid-2-1/"
     ]
    ],
-   "nb": "Bajas según Jornada Perfecta (30 nov), sin parte oficial de los clubes todavía. El Barcelona–Atlético se juega esta noche. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Bajas según Jornada Perfecta (30 nov), sin parte oficial de los clubes todavía. Marcador del Barça–Atlético: EFE (Infobae), beIN y ESPN dan 2-1; una web menor (Notiulti) publicó 2-0. Tomamos el 2-1. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Ath Madrid",
    "an": "Betis"
   },
@@ -634,7 +652,7 @@
    "comp": "seriea",
    "h": "seriea-laz",
    "a": "seriea-ata",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "15:00",
    "venue": "Estadio Olímpico · Serie A, jornada 14",
@@ -703,7 +721,7 @@
      "https://sport.sky.it/calcio/serie-a/calendario-serie-a-anticipi-posticipi-2026-2027-big-match-su-sky"
     ]
    ],
-   "nb": "Corregido respecto a la revisión anterior: el líder es la Lazio, no el Atalanta. Krstovic (Atalanta) jugaría con máscara. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Corregido respecto a la revisión anterior: el líder es la Lazio, no el Atalanta. Krstovic (Atalanta) jugaría con máscara. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Lazio",
    "an": "Atalanta"
   },
@@ -712,7 +730,7 @@
    "comp": "segunda",
    "h": "segunda-gir",
    "a": "segunda-vll",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "21:00",
    "venue": "Montilivi · Segunda División, jornada 17",
@@ -762,7 +780,7 @@
      "https://futboltotal.futbol/partido/girona-vs-valladolid-segunda-division-2026-12-06"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Girona",
    "an": "Valladolid"
   },
@@ -771,7 +789,7 @@
    "comp": "ligue1",
    "h": "ligue1-om",
    "a": "ligue1-ogcn",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "20:45",
    "venue": "Vélodrome · Ligue 1, jornada 13",
@@ -811,7 +829,7 @@
      "https://www.footballclubdemarseille.fr/om-actualites/om-nice-arbitre-rencontre-13e-journee-ligue-1-ruddy-buquet.html"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Marseille",
    "an": "Nice"
   },
@@ -820,7 +838,7 @@
    "comp": "bundesliga",
    "h": "bundesliga-s04",
    "a": "bundesliga-bvb",
-   "d": 4,
+   "d": 3,
    "date": "dom 6 dic",
    "time": "15:30",
    "venue": "Veltins-Arena · Bundesliga, jornada 12",
@@ -879,7 +897,7 @@
      "https://schalketotal.de/2026/12/02/schalke-comeback-im-derby-timo-becker-zurueck-auf-dem-trainingsplatz/"
     ]
    ],
-   "nb": "Bajas del Schalke según Schalketotal (2 dic); no hemos encontrado parte de bajas del Dortmund. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Bajas del Schalke según Schalketotal (2 dic); no hemos encontrado parte de bajas del Dortmund. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Schalke 04",
    "an": "Dortmund"
   },
@@ -888,7 +906,7 @@
    "comp": "ucl",
    "h": "laliga-bar",
    "a": "premier-mci",
-   "d": 6,
+   "d": 5,
    "date": "mar 8 dic",
    "time": "21:00",
    "venue": "Spotify Camp Nou · Champions League, jornada 6",
@@ -896,7 +914,8 @@
    "ctx": [
     "El Barcelona es cuarto con 12 puntos y viene de golear 1-4 en casa del Sabah; el City es octavo con 10 tras empatar 2-2 con el Napoli (dave.sport).",
     "Últimos cinco partidos: el Barça los ha ganado todos; el City suma una victoria, tres empates y una derrota.",
-    "Raphinha (4 goles) y Lamine Yamal (4 asistencias) frente a Haaland, máximo goleador del City en Champions con 5."
+    "Raphinha (4 goles) y Lamine Yamal (4 asistencias) frente a Haaland, máximo goleador del City en Champions con 5.",
+    "El Barça ganó 2-1 al Atlético el 2 de diciembre; Lamine Yamal marcó y se retiró en el 62 y Koundé salió con molestias tras un golpe (EFE vía Infobae)."
    ],
    "form": [
     [
@@ -929,6 +948,16 @@
       "Roony Bardghji",
       "Baja",
       "Lesión"
+     ],
+     [
+      "Lamine Yamal",
+      "Duda",
+      "Salió ante el Atlético; Flick dice que era cansancio y no lesión, pendiente de la valoración del jueves (beIN, 3 dic)"
+     ],
+     [
+      "Jules Koundé",
+      "Duda",
+      "Molestias tras un golpe ante el Atlético (EFE); sin parte médico"
      ]
     ],
     "a": [
@@ -996,9 +1025,17 @@
     [
      "FotMob · bajas",
      "https://www.fotmob.com/matches/manchester-city-vs-barcelona/2eydul"
+    ],
+    [
+     "Flick tranquiliza sobre Lamine Yamal (beIN Sports, 3 dic)",
+     "https://www.beinsports.com/es-us/football/la-liga/articles/flick-tranquiliza-al-barcelonismo-lamine-yamal-no-estar%C3%ADa-lesionado-2026-12-03"
+    ],
+    [
+     "Crónica FC Barcelona 2-1 Atlético (EFE en Infobae)",
+     "https://www.infobae.com/america/agencias/2026/12/02/cronica-del-fc-barcelona-atletico-de-madrid-2-1/"
     ]
    ],
-   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Barcelona",
    "an": "Man City"
   },
@@ -1007,7 +1044,7 @@
    "comp": "ucl",
    "h": "premier-ars",
    "a": "laliga-rma",
-   "d": 7,
+   "d": 6,
    "date": "mié 9 dic",
    "time": "21:00",
    "venue": "Emirates Stadium · Champions League, jornada 6",
@@ -1117,7 +1154,7 @@
      "https://www.si.com/es-us/lesionados-y-sancionados-del-real-madrid-para-enfrentarse-a-la-real-sociedad-2-12-2026"
     ]
    ],
-   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Arsenal",
    "an": "Real Madrid"
   },
@@ -1126,7 +1163,7 @@
    "comp": "ucl",
    "h": "bundesliga-bvb",
    "a": "seriea-int",
-   "d": 7,
+   "d": 6,
    "date": "mié 9 dic",
    "time": "21:00",
    "venue": "Signal Iduna Park · Champions League, jornada 6",
@@ -1214,7 +1251,7 @@
      "https://www.linterista.it/news/sky-sport-situazione-infortunati-casa-inter-bastoni-calhanoglu-bonny-205094"
     ]
    ],
-   "nb": "Las noticias de bajas de RotoWire son de finales de noviembre: confirma el parte de la semana del partido. Según Sky Sport (30 nov), Bastoni y Çalhanoğlu siguen entrenando aparte, sin fecha de vuelta. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "Las noticias de bajas de RotoWire son de finales de noviembre: confirma el parte de la semana del partido. Según Sky Sport (30 nov), Bastoni y Çalhanoğlu siguen entrenando aparte, sin fecha de vuelta. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Dortmund",
    "an": "Inter"
   },
@@ -1223,7 +1260,7 @@
    "comp": "uel",
    "h": "ligue1-om",
    "a": "laliga-cel",
-   "d": 8,
+   "d": 7,
    "date": "jue 10 dic",
    "time": "18:45",
    "venue": "Vélodrome · Europa League, jornada 6",
@@ -1258,7 +1295,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--europa-league-league-phase-fixtures-and-results-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Marseille",
    "an": "Celta"
   },
@@ -1267,7 +1304,7 @@
    "comp": "uel",
    "h": "bundesliga-b04",
    "a": "superlig-bjk",
-   "d": 8,
+   "d": 7,
    "date": "jue 10 dic",
    "time": "21:00",
    "venue": "BayArena · Europa League, jornada 6",
@@ -1301,7 +1338,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--2026-27-uefa-europa-league-league-phase-fixtures-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00 y las 20:30 (sin acceso a la página); datos contrastados con el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en las revisiones de las 18:00, las 20:30 y las 06:00 (sin acceso a la página); datos contrastados con el resto de fuentes.",
    "hn": "Leverkusen",
    "an": "Besiktas"
   },
@@ -1310,7 +1347,7 @@
    "comp": "uecl",
    "h": "laliga-get",
    "a": "uecl-esc",
-   "d": 8,
+   "d": 7,
    "date": "jue 10 dic",
    "time": "18:45",
    "venue": "Coliseum · Conference League, jornada 5",
@@ -1380,7 +1417,7 @@
      "https://global.espn.com/football/schedule/_/league/uefa.europa.conf"
     ]
    ],
-   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en la revisión de las 20:30 (sin acceso a la página).",
+   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 20:30 y las 06:00 (sin acceso a la página).",
    "hn": "Getafe",
    "an": "Inter Escaldes"
   }
