@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "3 dic 2026, 20:30",
+ "revisado": "4 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -1033,6 +1033,150 @@
    "local": "Gaziantep",
    "visitante": "Beşiktaş",
    "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-04",
+   "hora": "21:15",
+   "local": "Sporting CP",
+   "visitante": "Marítimo",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-05",
+   "hora": "16:30",
+   "local": "Nacional",
+   "visitante": "Benfica",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-05",
+   "hora": "19:00",
+   "local": "Santa Clara",
+   "visitante": "Porto",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-05",
+   "hora": "21:30",
+   "local": "Braga",
+   "visitante": "Arouca",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-06",
+   "hora": "16:30",
+   "local": "Estrela Amadora",
+   "visitante": "Gil Vicente",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-06",
+   "hora": "16:30",
+   "local": "Rio Ave",
+   "visitante": "Casa Pia",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-06",
+   "hora": "19:00",
+   "local": "Estoril",
+   "visitante": "Vitória SC",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-06",
+   "hora": "21:30",
+   "local": "Famalicão",
+   "visitante": "Académico de Viseu",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-07",
+   "hora": "21:15",
+   "local": "Alverca",
+   "visitante": "Moreirense",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-11",
+   "hora": "21:15",
+   "local": "Académico de Viseu",
+   "visitante": "Arouca",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-12",
+   "hora": "16:30",
+   "local": "Estoril",
+   "visitante": "Santa Clara",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-12",
+   "hora": "19:00",
+   "local": "Marítimo",
+   "visitante": "Rio Ave",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-12",
+   "hora": "21:30",
+   "local": "Gil Vicente",
+   "visitante": "Sporting CP",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-13",
+   "hora": "16:30",
+   "local": "Casa Pia",
+   "visitante": "Nacional",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-13",
+   "hora": "16:30",
+   "local": "Moreirense",
+   "visitante": "Famalicão",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-13",
+   "hora": "19:00",
+   "local": "Vitória SC",
+   "visitante": "Alverca",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-13",
+   "hora": "21:30",
+   "local": "Porto",
+   "visitante": "Estrela Amadora",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-14",
+   "hora": "21:15",
+   "local": "Benfica",
+   "visitante": "Braga",
+   "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
   }
  ]
 }
