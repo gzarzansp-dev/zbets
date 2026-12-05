@@ -1,85 +1,6 @@
 {
- "contrastado": "5 dic 2026, 18:00",
+ "contrastado": "5 dic 2026, 20:30",
  "previas": [
-  {
-   "id": "scl-fcp",
-   "comp": "portugal",
-   "h": "portugal-scl",
-   "a": "portugal-fcp",
-   "d": 0,
-   "date": "sáb 5 dic",
-   "time": "19:00",
-   "venue": "Estádio de São Miguel (Ponta Delgada) · Liga Portugal, jornada 13",
-   "tag": "Racha histórica",
-   "ctx": [
-    "El Oporto ha ganado sus doce primeros partidos de liga: con una victoria igualaría el récord de 13 triunfos seguidos para abrir una temporada, que dura desde 1938/39 y 1939/40 (A Bola, 4 dic).",
-    "Farioli rebaja la presión del récord: dice que solo piensa en el partido y que quiere ver al equipo jugar con la intensidad de una final de Champions (A Bola).",
-    "Horario confirmado por la Liga Portugal (canal VSPORTS): sábado 5 a las 18:00 en Portugal, 19:00 en España. Arbitra António Nobre (Bola na Rede).",
-    "El Oporto llega como líder; este curso fichó a Chris Smalling (Football Web Pages)."
-   ],
-   "form": [
-    [
-     "Santa Clara",
-     "Sin datos de forma contrastados."
-    ],
-    [
-     "Oporto",
-     "Líder con pleno de doce victorias en doce jornadas."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": [
-     [
-      "Vasco Sousa",
-      "Baja",
-      "Lesión grave de larga duración; ya hace trabajo condicionado (Bola na Rede)"
-     ],
-     [
-      "Chris Smalling",
-      "Baja",
-      "Recuperado de su lesión, pero fuera de la convocatoria de 24 (Bola na Rede)"
-     ]
-    ]
-   },
-   "datos": [
-    [
-     "Victorias en liga esta temporada",
-     "—",
-     "12 de 12"
-    ]
-   ],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Un líder con doce victorias seguidas, a domicilio y con viaje largo a las Azores: el hándicap asiático puede ofrecer mejor cuota que el 1X2 del Oporto.",
-    "Farioli tiene casi toda la plantilla (24 convocados, solo Vasco Sousa lesionado): poca excusa para rotaciones."
-   ],
-   "src": [
-    [
-     "Liga Portugal (VSPORTS) · horarios de las jornadas 13 y 14",
-     "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
-    ],
-    [
-     "A Bola · Farioli y el récord (4 dic)",
-     "https://www.abola.pt/noticias/farioli-recorde-espero-que-joguem-como-se-fosse-a-final-da-champions-2026120412141509331"
-    ],
-    [
-     "Bola na Rede · los 24 convocados del Oporto (4 dic)",
-     "https://bolanarede.pt/nacional/porto/fc-porto-em-busca-de-arranque-recorde-eis-os-24-convocados-para-a-visita-ao-santa-clara/"
-    ],
-    [
-     "Bola na Rede · parte médico del Oporto (3 dic)",
-     "https://bolanarede.pt/nacional/porto/fc-porto-continua-com-2-lesionados-no-boletim-clinico-e-prossegue-preparacao-do-jogo-contra-o-santa-clara/"
-    ],
-    [
-     "Football Web Pages · Liga Portugal en diciembre",
-     "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
-    ]
-   ],
-   "nb": "Bola na Rede titula «24 convocados» pero solo enumera 23 nombres; Prpic y Gabriel Mec tampoco viajan, sin motivo explicado. No hemos encontrado parte de bajas del Santa Clara. Flashscore no se pudo consultar para este partido en las revisiones anteriores; en la de las 20:30 del 4 dic no hemos encontrado su ficha. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes.",
-   "hn": "Santa Clara",
-   "an": "Porto"
-  },
   {
    "id": "bjk-sam",
    "comp": "superlig",
@@ -1508,6 +1429,101 @@
    "nb": "Partido a siete días: revisa bajas y alineaciones la semana del derbi. Los resultados de la jornada 14 salen de Dongqiudi y de una nota de YSScores; no los hemos contrastado en la ficha de Flashscore. La lista de bajas de FotMob no incluye a Ibañez ni a Abu Al-Shamat, que sí cita YSScores. El Al-Nassr–Al-Qadsiah de la revisión anterior ya se jugó; Dongqiudi da 1-0 para el Al-Nassr, sin confirmar en otra fuente. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes.",
    "hn": "Al Ittihad|Al-Ittihad",
    "an": "Al Ahli|Al-Ahli"
+  },
+  {
+   "id": "gil-scp",
+   "comp": "portugal",
+   "h": "portugal-gil",
+   "a": "portugal-scp",
+   "d": 7,
+   "date": "sáb 12 dic",
+   "time": "21:30",
+   "venue": "Estádio Cidade de Barcelos · Liga Portugal, jornada 14",
+   "tag": "Visita incómoda",
+   "ctx": [
+    "Horario oficial de la Liga Portugal: sábado 12 a las 20:30 en Portugal, 21:30 en España (VSPORTS; la ficha de FotMob da lo mismo, 20:30 UTC).",
+    "Antes de la jornada 13, el Gil Vicente era quinto con 21 puntos y el Sporting tercero con 24 (365Scores, datos tras la jornada 12). El Sporting ya sumó tres más el viernes ante el Marítimo; el Gil Vicente juega el domingo en Amadora.",
+    "Historial claramente a favor del Sporting: 19 victorias, 3 empates y 3 derrotas, y 15 partidos seguidos sin perder en Barcelos o en Alvalade (FotMob)."
+   ],
+   "form": [
+    [
+     "Gil Vicente",
+     "Llega en buena racha: 4-1 al Estoril en liga, 3-1 al Olhanense en Copa y 1-2 en Santa Clara; antes, 0-0 con el Vitória SC (VSPORTS y FotMob). Antes de cerrar la jornada 13 visita al Estrela Amadora el domingo 6."
+    ],
+    [
+     "Sporting CP",
+     "Ganó 3-2 al Marítimo el viernes 4; antes perdió 2-0 en Dragão y empató 2-2 con el Manchester United (FotMob)."
+    ]
+   ],
+   "bajas": {
+    "h": [
+     [
+      "Marvin Gilbert",
+      "Duda",
+      "Lesión, pendiente de evolución (FotMob)"
+     ],
+     [
+      "Arthur Tchaptchet",
+      "Duda",
+      "Lesión, pendiente de evolución (FotMob)"
+     ]
+    ],
+    "a": [
+     [
+      "Fotis Ioannidis",
+      "Baja",
+      "Lesión; FotMob prevé su vuelta a finales de diciembre"
+     ],
+     [
+      "Nuno Santos",
+      "Duda",
+      "Problema muscular (FotMob)"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Puntos tras la jornada 12",
+     "21 (5.º)",
+     "24 (3.º)"
+    ],
+    [
+     "Historial (victorias)",
+     "3",
+     "19"
+    ],
+    [
+     "Goles en sus últimos cinco partidos",
+     "10",
+     "10"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
+   "ang": [
+    "El Gil Vicente es de los equipos en forma de la liga, pero el Sporting no pierde con él desde hace 15 partidos: el empate o el hándicap del local pueden tener más valor que la victoria local a secas.",
+    "Los dos llegan con 10 goles en sus últimos cinco partidos: mirar la línea de goles antes que el 1X2."
+   ],
+   "src": [
+    [
+     "Liga Portugal (VSPORTS) · horarios de las jornadas 13 y 14",
+     "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+    ],
+    [
+     "VSPORTS · partidos del Gil Vicente",
+     "https://vsports.pt/vsports/equipa/gil-vicente/v12/jogos"
+    ],
+    [
+     "FotMob · Gil Vicente–Sporting CP",
+     "https://www.fotmob.com/matches/gil-vicente-vs-sporting-cp/35kuc6"
+    ],
+    [
+     "365Scores · clasificación de la Liga Portugal",
+     "https://www.365scores.com/football/league/liga-portugal-73/standings"
+    ]
+   ],
+   "nb": "Flashscore.es: no hemos encontrado la ficha de este partido en la revisión de las 20:30 del 5 dic. Bajas sacadas solo de FotMob; sin parte médico oficial de ninguno de los dos clubes todavía. La clasificación es la de 365Scores tras la jornada 12 (antes del Sporting–Marítimo).",
+   "hn": "Gil Vicente",
+   "an": "Sp Lisbon"
   }
  ]
 }

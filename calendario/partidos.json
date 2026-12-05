@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "4 dic 2026, 20:30",
+ "revisado": "5 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -252,11 +252,27 @@
   },
   {
    "comp": "segunda",
+   "fecha": "2026-12-09",
+   "hora": "21:00",
+   "local": "Castellón",
+   "visitante": "Eibar",
+   "fuente": "https://www.laliga.com/clubes/cd-castellon/proximos-partidos"
+  },
+  {
+   "comp": "segunda",
    "fecha": "2026-12-11",
    "hora": "20:30",
    "local": "Almería",
    "visitante": "Albacete",
    "fuente": "https://www.laliga.com/noticias/horarios-de-la-jornada-18-de-laliga-hypermotion-2026-27"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-12",
+   "hora": "14:00",
+   "local": "Leganés",
+   "visitante": "Ceuta",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-leganes-ad-ceuta-fc-18"
   },
   {
    "comp": "segunda",
@@ -268,11 +284,59 @@
   },
   {
    "comp": "segunda",
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "local": "Real Oviedo",
+   "visitante": "Real Sociedad B",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-real-oviedo-r-sociedad-b-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-12",
+   "hora": "21:00",
+   "local": "Las Palmas",
+   "visitante": "Celta B",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-ud-las-palmas-rc-celta-fortuna-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-13",
+   "hora": "14:00",
+   "local": "Eibar",
+   "visitante": "Sporting de Gijón",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-sd-eibar-real-sporting-18"
+  },
+  {
+   "comp": "segunda",
    "fecha": "2026-12-13",
    "hora": "16:15",
    "local": "Granada",
    "visitante": "Girona",
    "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-granada-cf-girona-fc-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-13",
+   "hora": "18:30",
+   "local": "Mallorca",
+   "visitante": "Burgos",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-rcd-mallorca-burgos-cf-18"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-13",
+   "hora": "18:30",
+   "local": "Córdoba",
+   "visitante": "Castellón",
+   "fuente": "https://www.laliga.com/clubes/cd-castellon/proximos-partidos"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-13",
+   "hora": "21:00",
+   "local": "Real Valladolid",
+   "visitante": "Tenerife",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-real-valladolid-cf-cd-tenerife-18"
   },
   {
    "comp": "segunda",
