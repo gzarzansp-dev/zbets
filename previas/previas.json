@@ -1,484 +1,6 @@
 {
- "contrastado": "6 dic 2026, 12:00",
+ "contrastado": "6 dic 2026, 18:00",
  "previas": [
-  {
-   "id": "bjk-sam",
-   "comp": "superlig",
-   "h": "superlig-bjk",
-   "a": "superlig-sam",
-   "hn": "Besiktas",
-   "an": "Samsunspor",
-   "d": 0,
-   "date": "dom 6 dic",
-   "time": "14:00",
-   "venue": "Tüpraş Stadyumu (Estambul) · Süper Lig, jornada 14",
-   "tag": "Favorito con maldición",
-   "ctx": [
-    "Se juega a las 16:00 de Turquía, las 14:00 en Madrid (AA vía GZT, Sabah y Sporx). Arbitra Cihan Aydın.",
-    "El Beşiktaş es tercero con 26 puntos (8 victorias, 2 empates y 3 derrotas en 13 jornadas), empatado a puntos con los equipos de su alrededor (AA vía GZT, Sabah).",
-    "El Samsunspor está en descenso: 16.º con 10 puntos (3 victorias, 1 empate y 9 derrotas), aunque viene de ganar 3-1 al Gençlerbirliği (Sporx).",
-    "Dato curioso que recuerda Sabah: el Beşiktaş no le gana al Samsunspor en Estambul desde la 2005-06 (3-2); en las cuatro últimas visitas, una derrota y tres empates, el último 1-1 la temporada pasada.",
-    "El Başakşehir–Fenerbahçe de esta jornada (sábado, 17:00 en Madrid) ya había empezado al hacer esta revisión, así que sale de la app."
-   ],
-   "form": [
-    [
-     "Beşiktaş",
-     "Tercero y con la plantilla al completo; no hemos encontrado el detalle de sus últimos resultados."
-    ],
-    [
-     "Samsunspor",
-     "En zona de descenso, pero llega con la victoria por 3-1 ante el Gençlerbirliği."
-    ]
-   ],
-   "bajas": {
-    "h": [],
-    "a": [
-     [
-      "Celil Yüksel",
-      "Baja",
-      "Lesión (Sporx, 5 dic)"
-     ]
-    ]
-   },
-   "datos": [
-    [
-     "Clasificación (antes de la jornada)",
-     "3.º · 26 pts",
-     "16.º · 10 pts"
-    ],
-    [
-     "Balance en 13 jornadas",
-     "8-2-3",
-     "3-1-9"
-    ]
-   ],
-   "mercado": "No hemos encontrado una línea de mercado contrastada; por clasificación, el Beşiktaş es claro favorito.",
-   "ang": [
-    "La diferencia en la tabla invita a pensar en el Beşiktaş, pero la racha histórica en Estambul aconseja prudencia con la victoria a cuota baja: un hándicap asiático corto o «Beşiktaş más de 1.5 goles» reparten mejor el riesgo.",
-    "Emirhan Topçu, Amir Murillo, Salih Özcan y Trossard están a una amarilla de perderse el partido ante el Gaziantep (Sabah): puede influir en cómo se emplean en las disputas."
-   ],
-   "src": [
-    [
-     "Evrensel · calendario de las jornadas 7 a 16 de la Süper Lig",
-     "https://www.evrensel.net/haber/6000652/super-lig-de-7-16-haftalarin-programi-aciklandi-derbi-maclari-hangi-haftalarda-hangi-gun-oynanacak"
-    ],
-    [
-     "GZT (AA) · el Beşiktaş, con la plantilla al completo (5 dic)",
-     "https://www.gzt.com/spor/besiktas-samsunspor-karsisina-tam-kadro-cikacak-4286359"
-    ],
-    [
-     "Sabah · previa Beşiktaş–Samsunspor (5 dic)",
-     "https://www.sabah.com.tr/spor/futbol/2026/12/05/besiktas-super-ligde-samsunsporu-agirlayacak"
-    ],
-    [
-     "Sporx · el Samsunspor viaja con una sola baja (5 dic)",
-     "https://www.sporx.com/samsunspor-tek-eksikle-besiktas-deplasmaninda-SXHBQ1185331SXQ"
-    ]
-   ],
-   "nb": "Partido nuevo en la revisión de las 18:00 del 5 dic, en sustitución del Başakşehir–Fenerbahçe, que ya se estaba jugando. Flashscore.es no se pudo consultar (la página no llegó a abrirse). La previa de TRT Spor no cargó. Sabah habla de Trossard en el Beşiktaş; no lo hemos contrastado con otra fuente. No hemos encontrado los últimos resultados concretos del Beşiktaş ni el entrenador de cada equipo. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página)."
-  },
-  {
-   "id": "tot-ars",
-   "comp": "premier",
-   "h": "premier-tot",
-   "a": "premier-ars",
-   "d": 0,
-   "date": "dom 6 dic",
-   "time": "17:30",
-   "venue": "Tottenham Hotspur Stadium · Premier League, jornada 14",
-   "tag": "Derbi del norte de Londres",
-   "ctx": [
-    "Derbi del norte de Londres. El último, en febrero de 2026, terminó 1-4 para el Arsenal en casa del Tottenham.",
-    "Squawka subraya que el Arsenal ha ganado 9 de sus 12 partidos de liga esta temporada.",
-    "Algunas webs lo situaban el sábado 5; la Premier League, FotMob y Squawka lo dan el domingo 6.",
-    "El Arsenal empató 1-1 en Brentford el 2 de diciembre (Eze adelantó y Ouattara igualó en el 88) y su ventaja sobre el City baja a cuatro puntos (Sports Mole). Antes había empatado 2-2 con el City.",
-    "El Tottenham ganó 0-2 en Sunderland el 29 de noviembre (doblete de Maddison) y el 3 de diciembre empató 1-1 en casa con el Fulham: marcó primero Rodrigo Muniz (21') y empató Bergvall (60') con un disparo desviado por Bassey. Es octavo con 19 puntos, a cuatro de la cuarta plaza (NBC Sports, DSN).",
-    "Novedad de las 18:00: Bergvall jugó y marcó ante el Fulham, así que sale de las dudas; Maddison sigue en el aire.",
-    "Arteta dijo el viernes que toda la plantilla pudo entrenar y que no hay lesiones nuevas (AFTV, 4 dic).",
-    "Novedad de las 12:00: De Zerbi dice que Maddison «se encuentra bien» y puede jugar; Gallagher, Porro y Van Hecke, cambiados al descanso ante el Fulham, también están bien (Dave.Sport, 5 dic).",
-    "Flashscore recuerda que el Arsenal ha ganado 8 de los últimos 10 derbis y que el Tottenham ha perdido los cuatro últimos en casa; el Arsenal llega con tres empates seguidos en liga.",
-    "Novedad de las 18:00: el Evening Standard confirma que Solanke está disponible (fue suplente ante el Fulham por decisión técnica) y que Van de Ven no llegó a la quinta amarilla."
-   ],
-   "form": [
-    [
-     "Tottenham",
-     "Un triunfo y un empate en la última semana (0-2 en Sunderland, 1-1 ante el Fulham); según Flashscore, solo una derrota en sus últimos ocho partidos. Maddison vuelve a estar disponible."
-    ],
-    [
-     "Arsenal",
-     "Líder con cuatro puntos sobre el City, pero con tres empates seguidos en liga."
-    ]
-   ],
-   "bajas": {
-    "h": [
-     [
-      "Xavi Simons",
-      "Baja",
-      "Rotura de ligamento cruzado"
-     ],
-     [
-      "Wilson Odobert",
-      "Baja",
-      "Ligamento cruzado"
-     ],
-     [
-      "Savio",
-      "Baja",
-      "Lesión muscular"
-     ],
-     [
-      "Mykhailo Mudryk",
-      "Baja",
-      "Tobillo; De Zerbi espera tenerlo «en un par de semanas»"
-     ],
-     [
-      "Mathys Tel",
-      "Baja",
-      "Tobillo; el Evening Standard (vía Yahoo, 4 dic) y Dave.Sport lo descartan y apuntan a su vuelta ante el Hull en unos diez días"
-     ],
-     [
-      "Richarlison",
-      "Baja",
-      "No elegible según Last Word on Sports (6 dic); no hemos visto el motivo confirmado en otra fuente"
-     ]
-    ],
-    "a": [
-     [
-      "Bukayo Saka",
-      "Baja",
-      "Cuádriceps; The False 9 sitúa su vuelta hacia el 20 de diciembre"
-     ],
-     [
-      "Noni Madueke",
-      "Duda",
-      "Tobillo; Last Word on Sports (6 dic) no menciona molestias y lo pone en el once probable"
-     ],
-     [
-      "Declan Rice",
-      "Duda",
-      "Muy probablemente disponible: Last Word on Sports (6 dic) y Dave.Sport lo dan apto"
-     ],
-     [
-      "Riccardo Calafiori",
-      "Duda",
-      "Golpe; Headtopics (4 dic) espera que vuelva tras perderse el partido de Brentford, igual que Timber"
-     ],
-     [
-      "Martín Zubimendi",
-      "Baja",
-      "Isquiotibiales; Arteta (4 dic) cree que podría volver la semana que viene"
-     ]
-    ]
-   },
-   "datos": [
-    [
-     "Probabilidad de victoria según el mercado (Squawka)",
-     "28 %",
-     "49 %"
-    ]
-   ],
-   "mercado": "Squawka apunta a una victoria corta del Arsenal (0-1) y a que no marquen ambos, por la cantidad de bajas ofensivas del Tottenham.",
-   "ang": [
-    "Con cinco atacantes del Tottenham fuera, los mercados de «Ambos marcan: no» y «Goles del Tottenham menos de 1.5» tienen fundamento.",
-    "Sin Saka, el peso ofensivo del Arsenal recae en otros jugadores: revisa sus props antes que los de Saka."
-   ],
-   "src": [
-    [
-     "Squawka · previa Tottenham–Arsenal",
-     "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-arsenal-06-12-26-premier-league/"
-    ],
-    [
-     "FotMob · Tottenham–Arsenal",
-     "https://www.fotmob.com/matches/tottenham-hotspur-vs-arsenal/2sx06r"
-    ],
-    [
-     "Premier League · previa oficial",
-     "https://www.premierleague.com/es/match/2645334/tottenham-hotspur-vs-arsenal/overview"
-    ],
-    [
-     "Wikipedia · North London derby",
-     "https://en.wikipedia.org/wiki/North_London_derby"
-    ],
-    [
-     "Yahoo Sports · Arteta sobre Rice y Saka (1 dic)",
-     "https://sports.yahoo.com/articles/arsenal-mikel-arteta-reveals-declan-141334565.html"
-    ],
-    [
-     "Brentford 1-1 Arsenal (Sports Mole)",
-     "https://www.sportsmole.co.uk/football/arsenal/title-race/news/how-did-that-happen-watch-as-gunners-draw-with-bees-to-give-reds-and-city-hope_610367.html"
-    ],
-    [
-     "Brentford vs Arsenal en directo (NBC Sports)",
-     "https://www.nbcsports.com/soccer/live/brentford-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-2"
-    ],
-    [
-     "Irish Examiner: Sunderland 0-2 Tottenham",
-     "https://www.irishexaminer.com/sport/soccer/arid-41943969.html"
-    ],
-    [
-     "SportPesa: previa Tottenham-Fulham",
-     "https://blog.ke.sportpesa.com/2026/12/03/tottenham-vs-fulham/"
-    ],
-    [
-     "NBC Sports: Tottenham 1-1 Fulham",
-     "https://www.nbcsports.com/soccer/live/tottenham-hotspur-vs-fulham-live-updates-score-goals-highlights-stats-2026-december-3"
-    ],
-    [
-     "DSN: Tottenham 1-1 Fulham y clasificación",
-     "https://dsn.pe/tottenham-1-1-fulham-los-spurs-frenan-su-recuperacion-y-asi-queda-la-tabla-de-posiciones-de-la-premier-league/"
-    ],
-    [
-     "To The Lane And Back · Tottenham–Arsenal, horario y bajas (4 dic)",
-     "https://tothelaneandback.com/2026/12/04/tottenham-vs-arsenal-how-to-watch-kick-off-tv-team-news/"
-    ],
-    [
-     "AFTV – Arteta da el parte de lesionados antes del derbi (4 dic)",
-     "https://aftv.co.uk/latest-arsenal-news/mikel-arteta-delivers-arsenal-injury-update-ahead-of-tottenham-derby-as-declan-rice-waits-on-fitness-test/"
-    ],
-    [
-     "Headtopics – Declan Rice y dos bajas del Arsenal para el derbi (4 dic)",
-     "https://uk.headtopics.com/news/declan-rice-injury-update-with-two-arsenal-stars-to-miss-90452058"
-    ],
-    [
-     "Sports Mole – Arteta sobre la lesión de Rice (1 dic)",
-     "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/a-really-big-one-arteta-gives-new-info-on-rice-injury_610285.html"
-    ],
-    [
-     "Flashscore · ficha Tottenham–Arsenal",
-     "https://www.flashscore.es/partido/futbol/arsenal-hA1Zm19f/tottenham-UDg08Ohm/"
-    ],
-    [
-     "Flashscore · Fútbol Weekender 6 (previas del domingo)",
-     "https://www.flashscore.es/noticias/futbol-serie-a-futbol-weekender-6-la-catedral-recibe-al-madrid-derbis-en-londres-y-en-el-ruhr/tpgvCX6T/"
-    ],
-    [
-     "Dave.Sport · bajas Tottenham–Arsenal (5 dic)",
-     "https://dave.sport/news/tottenham-arsenal-team-news/"
-    ],
-    [
-     "The False 9 · alineaciones probables (5 dic)",
-     "https://thefalse9.com/2026/12/tottenham-vs-arsenal-predicted-lineup-team-news-6-december.html"
-    ],
-    [
-     "Yahoo Sports (Evening Standard) · bajas del Tottenham ante el Arsenal (4 dic)",
-     "https://uk.sports.yahoo.com/news/tottenham-xi-vs-arsenal-confirmed-120022633.html"
-    ],
-    [
-     "Sports Mole · bajas y alineaciones probables Tottenham–Arsenal (5 dic)",
-     "https://www.sportsmole.co.uk/football/arsenal/north-london-derby/team-news/tottenham-vs-arsenal-injury-suspension-list-predicted-xis_610547.html"
-    ],
-    [
-     "Last Word on Sports: Tottenham vs Arsenal predicted lineups (6 dic)",
-     "https://lastwordonsports.com/football/2026/12/06/tottenham-vs-arsenal-predicted-lineups/"
-    ]
-   ],
-   "nb": "Squawka situaba la vuelta de Saka a mediados de diciembre; Arteta (1 dic) habla de varias semanas más sin entrenar con el grupo. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 06:00 del 4 dic: incorporado el 1-1 ante el Fulham; ninguna de las dos crónicas habla de lesiones nuevas. Van de Ven estaba a una amarilla de sanción y no consta que la viera. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Arteta compareció el viernes a las 13:30, pero no hemos podido leer el contenido de esa rueda de prensa: las bajas del Arsenal siguen siendo las de revisiones anteriores (actualizado en la revisión del 5 dic). Contradicción sobre Rice: Headtopics dice que está disponible; según AFTV, Arteta aún no lo confirmó. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); actualizadas las bajas del Arsenal tras la rueda de prensa de Arteta del viernes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). Maddison deja de ser duda. Rival del 2-2 previo del Arsenal: la ficha de Flashscore lo sitúa en Newcastle; en revisiones anteriores lo atribuimos al City. No lo hemos podido aclarar: compruébalo. Sobre Tel, Dave.Sport y The False 9 no coinciden. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse). Tel pasa de duda a baja: dos fuentes (Evening Standard y Dave.Sport) lo descartan frente a The False 9. No hemos podido abrir la transcripción de la rueda de prensa de Arteta en arsenal.com. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Sports Mole (5 dic) solo da como bajas del Arsenal a Saka y Zubimendi y no cita dudas: no menciona a Madueke ni a Calafiori, que mantenemos como dudas según otras fuentes. En el Tottenham coincide con nuestras cinco bajas, Tel incluido. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Last Word on Sports (6 dic) da a Maddison disponible con minutos dosificados y dice que el Tottenham no tiene nuevos lesionados tras el empate con el Fulham.",
-   "hn": "Tottenham",
-   "an": "Arsenal"
-  },
-  {
-   "id": "ath-rma",
-   "comp": "laliga",
-   "h": "laliga-ath",
-   "a": "laliga-rma",
-   "d": 0,
-   "date": "dom 6 dic",
-   "time": "16:15",
-   "venue": "San Mamés · LaLiga, jornada 15",
-   "tag": "Duelo de la zona alta",
-   "ctx": [
-    "El Real Madrid de Mourinho llega tras golear 0-4 en Anoeta a la Real Sociedad el 2 de diciembre (Camavinga, Rüdiger, Arda Güler y Vinícius; crónica del club), después de haber caído en casa ante el Alavés.",
-    "El Athletic no está siendo tan fuerte en San Mamés como otros años: tres victorias en ocho partidos, según apuestasonline.net.",
-    "En Champions, el Madrid es líder con pleno de cinco victorias (ESPN).",
-    "La hora más repetida es las 16:15; alguna web la daba a las 17:00.",
-    "Con ese triunfo el Madrid es segundo, a seis puntos del Barcelona (EFE vía Infobae).",
-    "Bellingham ya cumplió en Anoeta su partido de sanción por la expulsión ante el Alavés: Apelación mantuvo un solo partido (Comuniate, SI), así que puede jugar en San Mamés.",
-    "Novedad de las 12:00: Yuri Berchiche ya entrena tras las molestias en Málaga y entra en el once probable de FútbolFantasy; Konaté pasa de duda a baja.",
-    "Novedad de las 18:00: Vivian pasa de duda a baja según la ficha de FútbolFantasy; la convocatoria oficial aún no se ha publicado.",
-    "Flashscore: el Athletic solo ha ganado 2 de los últimos 10 duelos ante el Madrid, y el Madrid ha marcado en 11 partidos seguidos.",
-    "Novedad de las 18:00: según EFE (Infobae, 5 dic), el Athletic de Terzic es octavo y llega con dos victorias seguidas (3-4 en Málaga y 0-2 al Numancia en Copa); Yeray está disponible, aunque acabó con molestias en Málaga.",
-    "Novedad de las 18:00: Herqles (5 dic) prevé a Vinícius en el banquillo, con Bellingham y Bernardo Silva en el once; EFE, en cambio, mete a Vinícius en su once probable."
-   ],
-   "form": [
-    [
-     "Athletic",
-     "Irregular en casa y con muchas bajas en ataque."
-    ],
-    [
-     "Real Madrid",
-     "Pleno en Europa y goleada en San Sebastián tras el tropiezo ante el Alavés."
-    ]
-   ],
-   "bajas": {
-    "h": [
-     [
-      "Iñigo Ruiz de Galarreta",
-      "Baja",
-      "Sanción por acumulación de amarillas (FútbolFantasy)"
-     ],
-     [
-      "Gorka Guruzeta",
-      "Baja",
-      "Rodilla"
-     ],
-     [
-      "Unai Egiluz",
-      "Baja",
-      "Lesión"
-     ],
-     [
-      "Dani Vivian",
-      "Baja",
-      "Sóleo; FútbolFantasy ya lo da como baja confirmada (4 dic)"
-     ],
-     [
-      "Maroan Sannadi",
-      "Baja",
-      "Isquiotibiales; EFE (5 dic) lo da como lesionado, FútbolFantasy (4 dic) aún lo tenía en duda"
-     ],
-     [
-      "Yeray Álvarez",
-      "Duda",
-      "Terminó con molestias en Málaga; EFE lo da disponible"
-     ]
-    ],
-    "a": [
-     [
-      "Ibrahima Konaté",
-      "Baja",
-      "Sóleo; no entra en la convocatoria oficial del club (5 dic)"
-     ],
-     [
-      "Rodrygo",
-      "Baja",
-      "Ligamento cruzado, en la fase final de la recuperación"
-     ],
-     [
-      "Raúl Asencio",
-      "Baja",
-      "Lesión"
-     ]
-    ]
-   },
-   "datos": [
-    [
-     "Goles esperados según liver64",
-     "0,9",
-     "1,9"
-    ],
-    [
-     "Probabilidad de victoria según liver64",
-     "17 %",
-     "61 %"
-    ]
-   ],
-   "mercado": "apuestasonline.net recomienda la victoria del Madrid a cuota 1,69. El modelo de liver64 ve como marcadores más probables 0-1, 0-2 y 1-1.",
-   "ang": [
-    "Sin Guruzeta ni Sannadi, el Athletic pierde gol: «Goles del Athletic menos de 1.5» es coherente con los goles esperados (0,9).",
-    "Si Konaté no juega, la defensa del Madrid pierde un titular: vigila la alineación antes de apostar a portería a cero."
-   ],
-   "src": [
-    [
-     "Yahoo Sports · Konaté, duda para San Mamés (1 dic)",
-     "https://sports.yahoo.com/soccer/articles/real-madrid-defender-doubt-face-171900126.html"
-    ],
-    [
-     "Jornada Perfecta · lesionados de la jornada 15 (30 nov)",
-     "https://www.jornadaperfecta.com/blog/lesionados-j15-26-27/"
-    ],
-    [
-     "El Desmarque · lesión de Konaté (1 dic)",
-     "https://www.eldesmarque.com/futbol/liga-1a-division/20261201/lesion-sorpresa-real-madrid-baja-ultima-hora-confirmada_18_020866011.html"
-    ],
-    [
-     "apuestasonline.net · previa Athletic–Real Madrid",
-     "https://apuestasonline.net/pronosticos/athletic-real-madrid-061226/"
-    ],
-    [
-     "noticias-realmadrid.es · bajas",
-     "https://noticias-realmadrid.es/partido/la-liga/athletic-club-real-madrid/06-12-2026"
-    ],
-    [
-     "liver64 · modelo del partido",
-     "https://liver64.com/es/partidos/m-b7eac4f0-athletic-club-real-madrid"
-    ],
-    [
-     "ESPN Deportes · Arsenal–Real Madrid",
-     "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17585686/arsenal-vs-real-madrid-una-final-anticipada-en-la-fase-liga-de-la-champions"
-    ],
-    [
-     "SI: lesionados y sancionados del Real Madrid (2 dic)",
-     "https://www.si.com/es-us/lesionados-y-sancionados-del-real-madrid-para-enfrentarse-a-la-real-sociedad-2-12-2026"
-    ],
-    [
-     "Comunio Magazine: alineaciones probables J15",
-     "https://magazine.comunio.es/jornada-15-alineaciones-probables-del-athletic-real-madrid/"
-    ],
-    [
-     "Crónica Real Sociedad 0-4 Real Madrid (realmadrid.com)",
-     "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-real-sociedad-real-madrid-02-12-2026"
-    ],
-    [
-     "Comuniate · ficha Athletic–Real Madrid, J15",
-     "https://www.comuniate.com/partido/26/1/15/athletic-club-real-madrid"
-    ],
-    [
-     "LaLiga · ficha oficial Athletic–Real Madrid, J15",
-     "https://www.laliga.com/es-CA/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15"
-    ],
-    [
-     "Comuniate: el Comité de Apelación responde en el caso Bellingham",
-     "https://www.comuniate.com/noticias/39456/el-comite-de-apelacion-responde-en-el-caso-bellingham"
-    ],
-    [
-     "SI: decisión de Apelación sobre Bellingham",
-     "https://www.si.com/es-us/el-comite-de-apelacion-toma-una-decision-sobre-la-sancion-a-bellingham-podra-jugar-en-san-sebastian"
-    ],
-    [
-     "FútbolFantasy: convocatoria del Real Madrid ante la Real Sociedad",
-     "https://www.futbolfantasy.com/laliga/noticias/156050-bellingham-y-alexander-arnold-en-la-convocatoria-del-real-madrid-sin-konate"
-    ],
-    [
-     "FútbolFantasy · posibles alineaciones Athletic–Real Madrid",
-     "https://www.futbolfantasy.com/laliga/noticias/156179-posibles-alineaciones-y-previa-fantasy-del-athletic-real-madrid"
-    ],
-    [
-     "FútbolFantasy · ficha Athletic–Real Madrid",
-     "https://www.futbolfantasy.com/partidos/22590-athletic-real-madrid"
-    ],
-    [
-     "Flashscore · Fútbol Weekender 6 (previas del domingo)",
-     "https://www.flashscore.es/noticias/futbol-serie-a-futbol-weekender-6-la-catedral-recibe-al-madrid-derbis-en-londres-y-en-el-ruhr/tpgvCX6T/"
-    ],
-    [
-     "VAVEL · previa Athletic–Real Madrid (5 dic)",
-     "https://www.vavel.com/es/futbol/2026/12/05/real-madrid/1282245-san-mames-pone-a-prueba-al-real-madrid-de-mourinho.html"
-    ],
-    [
-     "EFE en Infobae · Terzic y el Real Madrid se reencuentran en San Mamés (5 dic)",
-     "https://www.infobae.com/espana/agencias/2026/12/05/edin-terzic-y-el-real-madrid-se-reencuentran-en-san-mames/"
-    ],
-    [
-     "Herqles · alineación probable del Real Madrid (5 dic)",
-     "https://herqles.com/2026/12/05/alineacion-real-madrid-athletic-bellingham-vinicius/"
-    ],
-    [
-     "Real Madrid · convocatoria oficial ante el Athletic (5 dic)",
-     "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026"
-    ],
-    [
-     "Sports Mole · bajas del Real Madrid ante el Athletic (3 dic)",
-     "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/endrick-rodrygo-konate-updates-real-madrid-injury-suspension-news-vs-athletic_610441.html"
-    ],
-    [
-     "Madridista Hoy: previa Athletic-Real Madrid (6 dic)",
-     "https://madridistahoy.com/2026/12/06/athletic-real-madrid-previa-liga/"
-    ]
-   ],
-   "nb": "Jornada Perfecta daba a Vivian y Sannadi como dudas; FútbolFantasy ya da a Vivian como baja (4 dic) y mantiene la duda de Sannadi. Konaté: FútbolFantasy lo descarta para este partido; el club apunta al Arsenal. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). VAVEL (5 dic) repite las mismas bajas y dudas (Vivian casi descartado, Sannadi en duda, Berchiche de vuelta); la convocatoria oficial aún no ha salido. Ojo: esa previa tiene erratas (habla de jornada 23 y da un 3-4 al Málaga sin aclarar el ganador). Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse). Sannadi pasa a baja (EFE) y Yeray entra como duda. Endrick: Herqles lo mete en la lista y EFE lo da casi recuperado; no hemos encontrado aún la convocatoria oficial del club. Konaté: EFE lo mantiene como duda frente a la baja que dan FútbolFantasy y Herqles. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). La convocatoria oficial del Real Madrid (24 jugadores) incluye a Endrick, Bellingham, Trent y Mendy, y deja fuera a Konaté, Rodrygo y Asencio: Konaté queda confirmado como baja y Endrick y Trent salen de la lista de dudas. Sports Mole (3 dic) aún daba a Endrick como baja; manda la lista del club. No hemos encontrado la convocatoria oficial del Athletic. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Madridista Hoy (6 dic) repite las bajas de Galarreta y Vivian en el Athletic y la de Konaté en el Madrid, y confirma 16:15 en San Mamés con García Verdura de árbitro. Sigue sin aparecer la convocatoria oficial del Athletic.",
-   "hn": "Ath Bilbao",
-   "an": "Real Madrid"
-  },
   {
    "id": "atm-bet",
    "comp": "laliga",
@@ -588,121 +110,9 @@
      "https://www.infobae.com/espana/agencias/2026/12/05/cuti-romero-volvera-a-la-convocatoria-ante-el-betis/"
     ]
    ],
-   "nb": "Bajas según Jornada Perfecta (30 nov), sin parte oficial de los clubes todavía. Marcador del Barça–Atlético: EFE (Infobae), beIN y ESPN dan 2-1; una web menor (Notiulti) publicó 2-0. Tomamos el 2-1. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Del Betis no hay parte nuevo: Ceballos y Lo Celso siguen como dudas según Jornada Perfecta. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). No hemos encontrado parte nuevo del Betis. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse). Del Betis seguimos sin parte nuevo. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Bajas según Jornada Perfecta (30 nov), sin parte oficial de los clubes todavía. Marcador del Barça–Atlético: EFE (Infobae), beIN y ESPN dan 2-1; una web menor (Notiulti) publicó 2-0. Tomamos el 2-1. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Del Betis no hay parte nuevo: Ceballos y Lo Celso siguen como dudas según Jornada Perfecta. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). No hemos encontrado parte nuevo del Betis. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse). Del Betis seguimos sin parte nuevo. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Ath Madrid",
    "an": "Betis"
-  },
-  {
-   "id": "laz-ata",
-   "comp": "seriea",
-   "h": "seriea-laz",
-   "a": "seriea-ata",
-   "d": 0,
-   "date": "dom 6 dic",
-   "time": "15:00",
-   "venue": "Estadio Olímpico · Serie A, jornada 14",
-   "tag": "El líder recibe",
-   "ctx": [
-    "La Lazio de Gattuso es líder con 35 puntos tras 13 jornadas; el Atalanta de Sarri es décimo con 18 (11contro11, Lazionews).",
-    "La Lazio viene de ganar 1-2 en Turín, 3-0 al Lecce y empatar 1-1 en Nápoles.",
-    "DAZN presentaba al Atalanta como líder invicto; la clasificación actual no lo confirma.",
-    "Flashscore: la Lazio sigue invicta y, si no pierde, sumará 14 jornadas sin derrota desde el inicio, algo inédito para el club en Serie A; el Atalanta solo ha perdido una de sus últimas nueve visitas ligueras a la Lazio.",
-    "Arbitra Sacchi, con Paterna en el VAR (Tuttosport). TMW y Tuttosport dan a Krstovic como titular en punta del Atalanta y a Sportiello en la portería."
-   ],
-   "form": [
-    [
-     "Lazio",
-     "Líder, con dos victorias seguidas."
-    ],
-    [
-     "Atalanta",
-     "Décimo, por debajo de lo habitual en los últimos años."
-    ],
-    [
-     "Atalanta",
-     "Tuttosport destaca la remontada hasta el 4-4 con el Inter y dos triunfos seguidos fuera (1-0 en Monza y 2-1 en Lecce)."
-    ]
-   ],
-   "bajas": {
-    "h": [
-     [
-      "Adam Marušić",
-      "Baja",
-      "Lesión"
-     ],
-     [
-      "Nuno Tavares",
-      "Duda",
-      "Lesión; improbable que llegue"
-     ],
-     [
-      "Josip Šutalo",
-      "Duda",
-      "Lesión; improbable que llegue"
-     ],
-     [
-      "Taylor",
-      "Baja",
-      "Tuttosport (6 dic) lo da indisponible y TMW dice que no se le arriesgará"
-     ]
-    ],
-    "a": [
-     [
-      "Marco Carnesecchi",
-      "Baja",
-      "Indisponible según Tuttosport (6 dic)"
-     ],
-     [
-      "Isak Hien",
-      "Baja",
-      "Indisponible según Tuttosport (6 dic)"
-     ],
-     [
-      "Giacomo Raspadori",
-      "Baja",
-      "Indisponible según Tuttosport (6 dic)"
-     ]
-    ]
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "La Lazio llega líder y en casa frente a un Atalanta irregular: el 1X2 local o el «local o empate» tienen respaldo en la tabla.",
-    "Zaccagni superó la prueba ante el Torino y podría volver al once: revisa sus props cuando salgan las alineaciones."
-   ],
-   "src": [
-    [
-     "Lazionews · probables Lazio–Atalanta (1 dic)",
-     "https://www.lazionews.eu/notizie/probabili-formazioni-lazio-atalanta/"
-    ],
-    [
-     "11contro11 · clasificación tras 13 jornadas",
-     "https://11contro11.it/serie-a-2026-2027-la-classifica-a-confronto-dopo-13-giornate/"
-    ],
-    [
-     "DAZN · próxima jornada de Serie A",
-     "https://www.dazn.com/it-IT/news/calcio/prossimo-turno-serie-a-partite-orari-dove-vederle-e-calendario/1x1e1ktvfzys91la5bxz4an5s4"
-    ],
-    [
-     "Sky Sport · anticipos y posticipos",
-     "https://sport.sky.it/calcio/serie-a/calendario-serie-a-anticipi-posticipi-2026-2027-big-match-su-sky"
-    ],
-    [
-     "Flashscore · Fútbol Weekender 6 (previas del domingo)",
-     "https://www.flashscore.es/noticias/futbol-serie-a-futbol-weekender-6-la-catedral-recibe-al-madrid-derbis-en-londres-y-en-el-ruhr/tpgvCX6T/"
-    ],
-    [
-     "Fantacalcio.it · ficha Lazio–Atalanta (hora, árbitro y tabla)",
-     "https://www.fantacalcio.it/serie-a/calendario/14/2026-27/lazio-atalanta/18090"
-    ],
-    [
-     "Tuttosport: Lazio-Atalanta, probabili formazioni (6 dic)",
-     "https://www.tuttosport.com/news/calcio/serie-a/2026/12/06-153026684/lazio-atalanta_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming"
-    ]
-   ],
-   "nb": "Corregido respecto a la revisión anterior: el líder es la Lazio, no el Atalanta. Krstovic (Atalanta) jugaría con máscara. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse). Fantacalcio.it confirma las 15:00, el árbitro (Sacchi) y la tabla (Lazio 1.ª con 35, Atalanta 10.º con 18); no hemos encontrado parte nuevo de bajas. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Bajas del Atalanta añadidas a partir de Tuttosport (6 dic); no las hemos visto confirmadas por el club. Tuttosport cita a Tavares y Taylor a la vez como indisponibles y en la lista de suplentes: en la ficha los mantenemos como duda (Tavares) y baja (Taylor, que TMW también descarta).",
-   "hn": "Lazio",
-   "an": "Atalanta"
   },
   {
    "id": "gir-vll",
@@ -759,7 +169,7 @@
      "https://futboltotal.futbol/partido/girona-vs-valladolid-segunda-division-2026-12-06"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Girona",
    "an": "Valladolid"
   },
@@ -808,117 +218,9 @@
      "https://www.footballclubdemarseille.fr/om-actualites/om-nice-arbitre-rencontre-13e-journee-ligue-1-ruddy-buquet.html"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Marseille",
    "an": "Nice"
-  },
-  {
-   "id": "s04-bvb",
-   "comp": "bundesliga",
-   "h": "bundesliga-s04",
-   "a": "bundesliga-bvb",
-   "d": 0,
-   "date": "dom 6 dic",
-   "time": "15:30",
-   "venue": "Veltins-Arena · Bundesliga, jornada 12",
-   "tag": "Derbi del Ruhr",
-   "ctx": [
-    "Vuelve el derbi del Ruhr: es el primero en Bundesliga desde 2023, con hasta 62.271 espectadores en la Veltins-Arena (anstosszeiten.de).",
-    "Después llega la Champions: el Dortmund recibe al Inter el miércoles 9.",
-    "En la misma jornada, el Bayern abre el viernes ante el Paderborn.",
-    "Según absolutfussball (2 dic), el Dortmund suma 24 puntos con 18:9 en goles, aunque acaba de perder su primer partido de la temporada ante el Leverkusen.",
-    "El Dortmund llega con dos derrotas seguidas: 1-2 ante el Leverkusen en liga y 2-5 ante el Eintracht en la Copa (web del BVB). Sabitzer, recuperado del gemelo, vuelve a la convocatoria.",
-    "El Schalke solo ha ganado un partido de liga (3-1 al Union en la jornada 3) y encajó un 8-1 en Paderborn el 28 nov (ZDF).",
-    "Flashscore: el Schalke lleva ocho jornadas sin ganar (la peor racha activa de la Bundesliga) y solo ha marcado seis goles en liga.",
-    "Novedad de las 18:00: Flashscore.de sitúa al Schalke de Muslic 16.º con 7 puntos en 11 partidos y al Dortmund en lo alto de la tabla; el Schalke no gana un derbi desde el 4-2 de abril de 2019 y solo ha ganado 2 de los últimos 15 en Bundesliga."
-   ],
-   "form": [
-    [
-     "Schalke",
-     "Recién ascendido, 16.º con siete puntos y ocho partidos oficiales sin ganar; viene de caer 1-8 en Paderborn (absolutfussball, 2 dic)."
-    ],
-    [
-     "Dortmund",
-     "Con el Inter en Champions tres días después."
-    ]
-   ],
-   "bajas": {
-    "h": [
-     [
-      "Junior Dina Ebimbe",
-      "Baja",
-      "Muslo; se retiró a los 20 minutos ante el Paderborn"
-     ],
-     [
-      "Timo Becker",
-      "Duda",
-      "Pie; volvió a entrenar con el grupo el miércoles (Flashscore.de, Schalketotal); absolutfussball dudaba que llegara"
-     ]
-    ],
-    "a": [
-     [
-      "Konstantinos Karetsas",
-      "Baja",
-      "Tobillo (BVB, 4 dic)"
-     ],
-     [
-      "Emre Can",
-      "Baja",
-      "Rodilla, vuelta prevista en enero"
-     ]
-    ]
-   },
-   "datos": [],
-   "mercado": "Sin una línea de mercado contrastada en las fuentes consultadas.",
-   "ang": [
-    "Los derbis suelen traer más faltas y tarjetas: compara la línea de tarjetas con las medias de ambos equipos antes de apostar.",
-    "El Inter en Champions el miércoles puede llevar a rotaciones en el Dortmund."
-   ],
-   "src": [
-    [
-     "anstosszeiten.de · jornada 12",
-     "https://anstosszeiten.de/bundesliga/spieltag-12/"
-    ],
-    [
-     "Football Web Pages · Bundesliga en diciembre",
-     "https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"
-    ],
-    [
-     "FC Bayern · calendario hasta la jornada 18",
-     "https://fcbayern.com/de/news/2026/11/bundesliga-partien-des-fc-bayern-bis-spieltag-18-angesetzt"
-    ],
-    [
-     "Schalketotal: Becker vuelve a entrenar (2 dic)",
-     "https://schalketotal.de/2026/12/02/schalke-comeback-im-derby-timo-becker-zurueck-auf-dem-trainingsplatz/"
-    ],
-    [
-     "absolutfussball · Karaman antes del derbi (2 dic)",
-     "https://www.absolutfussball.com/deutschland/fc-schalke-04/schalke-gegen-bvb-karaman-nach-debakel-fokussiert-auf-revierderby-94619451.html"
-    ],
-    [
-     "90min · Schalke pierde a Dina Ebimbe (2 dic)",
-     "https://www.90min.de/vor-dem-revierderby-schalke-gibt-bitteren-ausfall-bekannt"
-    ],
-    [
-     "BVB · previa oficial del derbi (4 dic)",
-     "https://www.bvb.de/de/en/news/news-overview/news.html/2026/12/4/Local-Derby-at-Schalke-Everyone-Will-Be-Motivated-to-the-Tips-of-Their-Fingers.html"
-    ],
-    [
-     "ZDF · Paderborn 8-1 Schalke",
-     "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-sc-paderborn-schalke-04-ergebnis-tore-100.html"
-    ],
-    [
-     "Flashscore · Fútbol Weekender 6 (previas del domingo)",
-     "https://www.flashscore.es/noticias/futbol-serie-a-futbol-weekender-6-la-catedral-recibe-al-madrid-derbis-en-londres-y-en-el-ruhr/tpgvCX6T/"
-    ],
-    [
-     "Flashscore.de · Schalke ante el derbi del Ruhr",
-     "https://www.flashscore.de/news/schalke-vor-dem-gro-en-revierderby-gegen-dortmund-wende-oder-absturz/n7TPVFdT/"
-    ]
-   ],
-   "nb": "Timo Becker: Schalketotal (2 dic) lo da de vuelta en los entrenamientos y absolutfussball (2 dic) cree que no llega al domingo. absolutfussball sitúa al Dortmund primero con 24 puntos; no lo hemos podido contrastar con la tabla oficial. No hemos encontrado parte de bajas del Dortmund. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). La web del BVB cita también un 0-0 del Schalke ante el Bayern que no hemos podido situar en el calendario. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore sí cargó, aunque de forma parcial (portada y fichas sin marcadores en directo). Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sí se pudo leer la previa de Flashscore.de, que confirma la vuelta de Becker a los entrenamientos y el liderato del Dortmund. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
-   "hn": "Schalke 04",
-   "an": "Dortmund"
   },
   {
    "id": "bar-mci",
@@ -1073,7 +375,7 @@
      "https://www.365scores.com/es/news/lesion-lamine-yamal-partidos-se-pierde/"
     ]
    ],
-   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Lamine Yamal pasa de duda a baja; la versión de cansancio de Flick (beIN) quedó desmentida por las pruebas médicas que comunicó el club. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Lamine Yamal: el titular de Comuniate dice «hasta enero» y el texto «hasta final de año»; en ambos casos se pierde este partido. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Lamine Yamal pasa de duda a baja; la versión de cansancio de Flick (beIN) quedó desmentida por las pruebas médicas que comunicó el club. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Lamine Yamal: el titular de Comuniate dice «hasta enero» y el texto «hasta final de año»; en ambos casos se pierde este partido. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). El City empató 1-1 en Brentford el 5 dic (penalti de Haaland, empate de Igor Thiago en el 88', según ESPN) y llega segundo con 27 puntos.",
    "hn": "Barcelona",
    "an": "Man City"
   },
@@ -1190,7 +492,7 @@
      "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026"
     ]
    ],
-   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Trent volvió a la convocatoria del Madrid en Anoeta tras la gripe (FútbolFantasy). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Endrick y Trent entran en la convocatoria del Madrid para San Mamés, así que dejan de figurar como baja o duda; Konaté no viaja a Bilbao y sigue en duda para el miércoles. Revisa el resultado de San Mamés y la lista para Londres. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Trent volvió a la convocatoria del Madrid en Anoeta tras la gripe (FútbolFantasy). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Endrick y Trent entran en la convocatoria del Madrid para San Mamés, así que dejan de figurar como baja o duda; Konaté no viaja a Bilbao y sigue en duda para el miércoles. Revisa el resultado de San Mamés y la lista para Londres. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). A la hora de esta revisión el Athletic–Real Madrid (16:15) y el Tottenham–Arsenal (17:30) aún se estaban jugando: revisa sus resultados, posibles lesiones y tarjetas en la próxima revisión. VAVEL (6 dic, antes del partido) mantenía como bajas del Madrid a Konaté, Asencio, Endrick y Rodrygo; Endrick contradice la convocatoria oficial del club, que sí lo incluía.",
    "hn": "Arsenal",
    "an": "Real Madrid"
   },
@@ -1234,7 +536,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--europa-league-league-phase-fixtures-and-results-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Marseille",
    "an": "Celta"
   },
@@ -1277,7 +579,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--2026-27-uefa-europa-league-league-phase-fixtures-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Leverkusen",
    "an": "Besiktas"
   },
@@ -1356,7 +658,7 @@
      "https://global.espn.com/football/schedule/_/league/uefa.europa.conf"
     ]
    ],
-   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 20:30, las 06:00, las 12:00 y las 18:00 del 3 dic, y en la de las 06:00 del 4 dic (sin acceso a la página). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 20:30, las 06:00, las 12:00 y las 18:00 del 3 dic, y en la de las 06:00 del 4 dic (sin acceso a la página). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Getafe",
    "an": "Inter Escaldes"
   },
@@ -1460,9 +762,78 @@
      "https://m.dongqiudi.com/en/season/27850"
     ]
    ],
-   "nb": "Partido a siete días: revisa bajas y alineaciones la semana del derbi. Los resultados de la jornada 14 salen de Dongqiudi y de una nota de YSScores; no los hemos contrastado en la ficha de Flashscore. La lista de bajas de FotMob no incluye a Ibañez ni a Abu Al-Shamat, que sí cita YSScores. El Al-Nassr–Al-Qadsiah de la revisión anterior ya se jugó; Dongqiudi da 1-0 para el Al-Nassr, sin confirmar en otra fuente. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Partido a siete días: revisa bajas y alineaciones la semana del derbi. Los resultados de la jornada 14 salen de Dongqiudi y de una nota de YSScores; no los hemos contrastado en la ficha de Flashscore. La lista de bajas de FotMob no incluye a Ibañez ni a Abu Al-Shamat, que sí cita YSScores. El Al-Nassr–Al-Qadsiah de la revisión anterior ya se jugó; Dongqiudi da 1-0 para el Al-Nassr, sin confirmar en otra fuente. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Al Ittihad|Al-Ittihad",
    "an": "Al Ahli|Al-Ahli"
+  },
+  {
+   "id": "mci-che",
+   "comp": "premier",
+   "h": "premier-mci",
+   "a": "premier-che",
+   "hn": "Man City",
+   "an": "Chelsea",
+   "d": 6,
+   "date": "sáb 12 dic",
+   "time": "18:30",
+   "venue": "Etihad Stadium (Mánchester) · Premier League, jornada 15",
+   "tag": "Duelo de aspirantes",
+   "ctx": [
+    "Partido de la jornada 15 fijado el sábado 12 a las 18:30 (hora de Madrid) según el calendario oficial de la Premier League.",
+    "El City es segundo con 27 puntos en 14 partidos, a tres del líder Arsenal antes de que este jugara en el campo del Tottenham; el Chelsea es sexto con 22, empatado con el Bournemouth (clasificación de ESPN tras la jornada 14).",
+    "El City juega entre semana en Barcelona (Champions, martes 8); el Chelsea llega lanzado tras golear 3-0 al Liverpool."
+   ],
+   "form": [
+    [
+     "Man City",
+     "Empate 1-1 en Brentford (5 dic) con gol de Haaland de penalti y empate local en el 88'; antes, 2-0 al Leeds y 2-2 en el campo del Arsenal."
+    ],
+    [
+     "Chelsea",
+     "3-0 al Liverpool en Stamford Bridge (5 dic; goles de Caicedo, Emegha y Estêvão, con el Liverpool en diez desde el 60'); antes, 2-1 al Crystal Palace y derrotas ante Leeds y Nottingham Forest."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [
+    [
+     "Puntos (14 PJ, ESPN)",
+     "27",
+     "22"
+    ],
+    [
+     "Posición",
+     "2.º",
+     "6.º"
+    ],
+    [
+     "Último resultado",
+     "1-1 en Brentford",
+     "3-0 al Liverpool"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada todavía: el partido es a seis días y antes juega el City en Champions.",
+   "ang": [
+    "El City viene de dejarse puntos al final ante el Brentford y tiene Champions el martes: ojo a las rotaciones.",
+    "El Chelsea alterna resultados (dos derrotas y dos victorias en sus últimos cuatro), así que la racha del 3-0 al Liverpool no garantiza continuidad."
+   ],
+   "src": [
+    [
+     "ESPN · Brentford 1-1 Man City (5 dic)",
+     "https://www.espn.com/soccer/report/_/gameId/401879214"
+    ],
+    [
+     "ESPN · Chelsea 3-0 Liverpool (5 dic)",
+     "https://www.espn.com/soccer/report/_/gameId/401879213"
+    ],
+    [
+     "Sports Mole · bajas del City ante el Brentford (4 dic)",
+     "https://www.sportsmole.co.uk/football/brentford/injury-news/team-news/brentford-vs-man-city-injury-suspension-list-predicted-xis_610386.html"
+    ]
+   ],
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Sports Mole (4 dic) no daba bajas en el City; del Chelsea no hemos encontrado parte de lesionados de esta semana: algunas webs que salen en la búsqueda hablan de Badiashile y Acheampong, pero son de una temporada anterior y no las tenemos en cuenta. Revisa los partes del jueves y viernes."
   },
   {
    "id": "gil-scp",
@@ -1555,9 +926,281 @@
      "https://www.365scores.com/football/league/liga-portugal-73/standings"
     ]
    ],
-   "nb": "Flashscore.es: no hemos encontrado la ficha de este partido en la revisión de las 20:30 del 5 dic. Bajas sacadas solo de FotMob; sin parte médico oficial de ninguno de los dos clubes todavía. La clasificación es la de 365Scores tras la jornada 12 (antes del Sporting–Marítimo). Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página).",
+   "nb": "Flashscore.es: no hemos encontrado la ficha de este partido en la revisión de las 20:30 del 5 dic. Bajas sacadas solo de FotMob; sin parte médico oficial de ninguno de los dos clubes todavía. La clasificación es la de 365Scores tras la jornada 12 (antes del Sporting–Marítimo). Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes.",
    "hn": "Gil Vicente",
    "an": "Sp Lisbon"
+  },
+  {
+   "id": "laz-rom",
+   "comp": "seriea",
+   "h": "seriea-laz",
+   "a": "seriea-rom",
+   "hn": "Lazio",
+   "an": "Roma",
+   "d": 7,
+   "date": "dom 13 dic",
+   "time": "12:30",
+   "venue": "Estadio Olímpico (Roma) · Serie A, jornada 15",
+   "tag": "Derbi de Roma por el liderato",
+   "ctx": [
+    "Derbi entre los dos primeros: hora (12:30) según el calendario de anticipos y aplazados de la Lega Serie A.",
+    "La Lazio de Gattuso empató 2-2 ante el Atalanta de Sarri este domingo tras ir perdiendo 0-2 (Mussolini y Zaccagni remontaron; el Atalanta acabó con diez por la roja a Dele-Bashiru, según Tuttosport). Con ese punto llega a 36.",
+    "La Roma de Gasperini perdió su primer partido de liga el viernes, 1-0 en Bologna (gol de Pobega y penalti fallado por Malen, según TMW), y se queda en 33, a tres de la Lazio.",
+    "La Roma recibe al Sporting en Champions el martes 8; Wesley se perderá ese partido y el derbi."
+   ],
+   "form": [
+    [
+     "Lazio",
+     "Invicta en sus seis últimas de liga: 2-2 ante el Atalanta y antes victorias ante Torino, Lecce, Cagliari y Sassuolo y empate en Nápoles."
+    ],
+    [
+     "Roma",
+     "Cinco victorias seguidas de liga con muchos goles (4-0 al Monza, 5-1 en Parma) hasta el 1-0 encajado en Bologna."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": [
+     [
+      "Wesley",
+      "Baja",
+      "Lesión de grado intermedio en el aductor largo izquierdo; unos 40 días de baja (comunicado del club, vía Tuttosport)"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Puntos (14 PJ)",
+     "36",
+     "33"
+    ],
+    [
+     "Posición",
+     "1.º",
+     "2.º"
+    ],
+    [
+     "Goles a favor / en contra tras la jornada 13 (football-data)",
+     "30 / 10",
+     "40 / 11"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada todavía; el partido es a siete días.",
+   "ang": [
+    "Los dos encajan poco (10 y 11 goles en 13 jornadas): el menos de 2,5 goles merece mirarse si la cuota acompaña.",
+    "La Roma juega Champions el martes y llega con la baja de Wesley por el carril; la Lazio no tiene partido europeo constatado en nuestras fuentes."
+   ],
+   "src": [
+    [
+     "Tuttosport · Lazio 2-2 Atalanta (6 dic)",
+     "https://www.tuttosport.com/news/calcio/serie-a/2026/12/06-153097174/l_atalanta_di_sarri_ferma_la_lazio_in_10_all_olimpico_solo_2-2"
+    ],
+    [
+     "TMW · Bologna 1-0 Roma (4 dic)",
+     "https://www.tuttomercatoweb.com/serie-a/pobega-segna-malen-sbaglia-rigore-ko-roma-gode-bologna-1-0-2300521"
+    ],
+    [
+     "Tuttosport · lesión de Wesley (6 dic)",
+     "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/06-153084547/infortunio_wesley_salta_lazio-roma_e_la_juve_c_lesione_il_comunicato_e_i_tempi_di_recupero"
+    ],
+    [
+     "Juventus.com · anticipos y aplazados de las jornadas 13 a 19",
+     "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+    ]
+   ],
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Ojo: el titular de Tuttosport habla de «la Lazio en 10», pero el propio texto dice que el expulsado fue Dele-Bashiru, del Atalanta; tomamos el texto. Los puntos (Lazio 36, Roma 33) los calculamos con los resultados de la jornada 14; no los hemos visto en una tabla oficial. La hora de las 12:30 sale del calendario de la Lega publicado por Juventus.com; no hay parte de bajas de la Lazio."
+  },
+  {
+   "id": "hof-bay",
+   "comp": "bundesliga",
+   "h": "bundesliga-hof",
+   "a": "bundesliga-bay",
+   "hn": "Hoffenheim",
+   "an": "Bayern Munich",
+   "d": 7,
+   "date": "dom 13 dic",
+   "time": "17:30",
+   "venue": "PreZero Arena (Sinsheim) · Bundesliga, jornada 13",
+   "tag": "Bayern en cuadro",
+   "ctx": [
+    "Domingo 13 a las 17:30 (hora de Madrid), según el calendario de la Bundesliga.",
+    "El Bayern ganó 1-0 al Paderborn el viernes 4 (gol de Olise en el 11' y gran partido de Ulreich) y se puso líder provisional; el Dortmund jugaba este domingo en Schalke.",
+    "El Hoffenheim empató 1-1 en Friburgo el sábado 5 (Grifo y Daghim) y está en la zona baja: 13 puntos en 12 partidos.",
+    "El Bayern llega con muchas bajas: diez ausentes ante el Paderborn, según Bulinews y SSBCrack."
+   ],
+   "form": [
+    [
+     "Hoffenheim",
+     "Dos derrotas seguidas (en Fráncfort y 0-4 ante el Augsburgo) antes del 1-1 en Friburgo."
+    ],
+    [
+     "Bayern Munich",
+     "Sin perder en liga en sus seis últimas, pero con tres empates (Dortmund, Colonia y Hamburgo) antes del 1-0 al Paderborn."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": [
+     [
+      "Joshua Kimmich",
+      "Baja",
+      "Sanción de tres partidos por la roja en Hamburgo; aunque se rebajara a dos el 10 dic, seguiría fuera (Yahoo Nachrichten)"
+     ],
+     [
+      "Manuel Neuer",
+      "Baja",
+      "Rotura parcial de tendón en el pie derecho, vuelta hacia enero (Yahoo Nachrichten)"
+     ],
+     [
+      "Harry Kane",
+      "Baja",
+      "Lesión de sindesmosis operada, vuelta hacia febrero o marzo (Yahoo Nachrichten)"
+     ],
+     [
+      "Jamal Musiala",
+      "Baja",
+      "Lesión muscular en el muslo, vuelta hacia enero (Yahoo Nachrichten)"
+     ],
+     [
+      "Konrad Laimer",
+      "Baja",
+      "Luxación de tendón del tobillo operada (Yahoo Nachrichten, Bulinews)"
+     ],
+     [
+      "Ismael Saibari",
+      "Baja",
+      "Rotura de sindesmosis operada (Yahoo Nachrichten)"
+     ],
+     [
+      "Alphonso Davies",
+      "Duda",
+      "Rotura de fibras; podría volver a mediados de diciembre (Yahoo Nachrichten)"
+     ],
+     [
+      "Serge Gnabry",
+      "Duda",
+      "Rotura de fibras; podría volver a mediados de diciembre (Yahoo Nachrichten)"
+     ],
+     [
+      "Dayot Upamecano",
+      "Duda",
+      "Molestias en la rodilla (Yahoo Nachrichten)"
+     ],
+     [
+      "Jonas Urbig",
+      "Duda",
+      "Contusión en la cabeza; podría estar disponible (Yahoo Nachrichten)"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Puntos (12 PJ)",
+     "13",
+     "26"
+    ],
+    [
+     "Último resultado",
+     "1-1 en Friburgo",
+     "1-0 al Paderborn"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada todavía; el partido es a siete días.",
+   "ang": [
+    "El Bayern llega muy mermado (sin Kane, Musiala, Neuer ni Kimmich) y ha empatado tres de sus últimos cinco de liga: el hándicap amplio del favorito es arriesgado.",
+    "El Hoffenheim encaja mucho (22 goles en 11 partidos antes de Friburgo): ambos marcan es una opción a vigilar."
+   ],
+   "src": [
+    [
+     "Bulinews · Bayern 1-0 Paderborn",
+     "https://bulinews.com/bayern-reclaim-top-spot-after-olise-early-strike-and-ulreich-heroics-against-paderborn"
+    ],
+    [
+     "ZDFheute · Friburgo 1-1 Hoffenheim (5 dic)",
+     "https://www.zdfheute.de/sport/Bundesliga-26-27/12194044"
+    ],
+    [
+     "Yahoo Nachrichten · sanción de Kimmich y bajas del Bayern (3 dic)",
+     "https://de.nachrichten.yahoo.com/kimmich-sperre-lazarett-sorgen-bayern-133611190.html"
+    ],
+    [
+     "SSBCrack · las diez bajas del Bayern (4 dic)",
+     "https://news.ssbcrack.com/bayern-gehen-mit-nur-13-profis-und-zehn-ausfallen-ins-spiel-gegen-paderborn/"
+    ]
+   ],
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Bajas del Bayern según Yahoo Nachrichten (3 dic), sin parte oficial del club: el estado de Davies, Gnabry, Upamecano y Urbig puede cambiar tras la Champions del martes 8. El recurso por la sanción de Kimmich se resuelve el 10 dic. No hemos encontrado parte de bajas del Hoffenheim. Los puntos salen de football-data (hasta la jornada 11) más los resultados de la jornada 12; el resultado del Schalke–Dortmund de hoy está pendiente."
+  },
+  {
+   "id": "fen-trb",
+   "comp": "superlig",
+   "h": "superlig-fen",
+   "a": "superlig-trb",
+   "hn": "Fenerbahce",
+   "an": "Trabzonspor",
+   "d": 7,
+   "date": "dom 13 dic",
+   "time": "17:00",
+   "venue": "Estadio Şükrü Saracoğlu (Kadıköy, Estambul) · Süper Lig, jornada 15",
+   "tag": "Clásico turco",
+   "ctx": [
+    "Domingo 13 a las 17:00 (hora de Madrid), según el calendario de la federación turca (TFF). El comité de seguridad de Estambul ha autorizado la entrada de aficionados visitantes (Yeni Bakış, 3 dic).",
+    "El Fenerbahçe empató 2-2 en el campo del Başakşehir (gol de Nene en el 87' y penalti fallado por Muriqi) y es quinto con 24 puntos, a 11 del líder Galatasaray.",
+    "El Trabzonspor es segundo con 31 puntos y jugaba este domingo ante el Çorum: en la última actualización que pudimos leer ganaba 2-0 (Salah y Ali Habeşoğlu)."
+   ],
+   "form": [
+    [
+     "Fenerbahce",
+     "Irregular: derrotas ante Galatasaray y Göztepe, 5-0 en Çorum, 2-2 en Kocaeli, 3-0 al Erzurumspor y 2-2 en el campo del Başakşehir."
+    ],
+    [
+     "Trabzonspor",
+     "Cinco victorias seguidas en liga hasta la jornada 13, cuatro de ellas sin encajar (1-0 en Göztepe, 1-0 al Eyüpspor, 2-0 en Alanya, 2-0 al Gaziantep)."
+    ]
+   ],
+   "bajas": {
+    "h": [],
+    "a": []
+   },
+   "datos": [
+    [
+     "Puntos (antes del Trabzonspor–Çorum)",
+     "24 (14 PJ)",
+     "31 (13 PJ)"
+    ],
+    [
+     "Goles a favor / en contra tras la jornada 13 (football-data)",
+     "34 / 12",
+     "28 / 8"
+    ]
+   ],
+   "mercado": "Sin una línea de mercado contrastada todavía; el partido es a siete días.",
+   "ang": [
+    "El Trabzonspor apenas encaja (8 goles en 13 jornadas) y el Fenerbahçe ha cedido puntos en casa: el empate o el Trabzonspor con hándicap positivo tienen sentido si la cuota es buena.",
+    "El Fenerbahçe marca mucho (34 goles en 13 jornadas): un gol de cada equipo es un escenario razonable."
+   ],
+   "src": [
+    [
+     "Hürriyet · Başakşehir 2-2 Fenerbahçe (5 dic)",
+     "https://www.hurriyet.com.tr/sporarena/basaksehir-2-2-fenerbahce-super-lig-maci-ozeti-43402590"
+    ],
+    [
+     "Yeni Kıroba · clasificación de la Süper Lig (6 dic)",
+     "https://www.yenikiroba.com/fenerbahce-liderle-arasindaki-puan-farki-kac-oldu-6-aralik-2026-guncel-super-lig-puan-durumu"
+    ],
+    [
+     "Cumhuriyet · Trabzonspor–Çorum en directo (6 dic)",
+     "https://www.cumhuriyet.com.tr/spor/canli-anlatim-trabzonspor-corum-fk-super-lig-14-hafta-mucadelesi-2562499"
+    ],
+    [
+     "Yeni Bakış · afición visitante en el Fenerbahçe–Trabzonspor (3 dic)",
+     "https://www.yenibakishaber.com/fenerbahce-trabzonspor-derbisinde-deplasman-karari"
+    ],
+    [
+     "TFF · calendario de la jornada 15",
+     "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+    ]
+   ],
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). La hora (17:00 en Madrid) sale del calendario oficial de la TFF que ya usa la app; la nota de Yeni Bakış no da hora. El Trabzonspor–Çorum seguía en juego cuando lo consultamos: revisa el resultado final. No hemos encontrado partes de bajas de ninguno de los dos."
   }
  ]
 }
