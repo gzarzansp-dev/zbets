@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "6 dic 2026, 20:30",
+ "revisado": "7 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -257,6 +257,22 @@
    "local": "Castellón",
    "visitante": "Eibar",
    "fuente": "https://www.laliga.com/clubes/cd-castellon/proximos-partidos"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-09",
+   "hora": "21:00",
+   "local": "Granada",
+   "visitante": "Tenerife",
+   "fuente": "https://www.laliga.com/es-EG/clubes/granada-cf/proximos-partidos"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-09",
+   "hora": "21:00",
+   "local": "Andorra",
+   "visitante": "Mallorca",
+   "fuente": "https://www.laliga.com/clubes/fc-andorra/proximos-partidos"
   },
   {
    "comp": "segunda",
