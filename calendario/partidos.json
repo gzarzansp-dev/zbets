@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "7 dic 2026, 20:30",
+ "revisado": "8 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -683,6 +683,22 @@
    "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía fantacalcio.it)"
   },
   {
+   "comp": "seriea",
+   "fecha": "2026-12-18",
+   "hora": "18:30",
+   "local": "Frosinone",
+   "visitante": "Lazio",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía calciodangolo.com y tuttomercatoweb.com)"
+  },
+  {
+   "comp": "seriea",
+   "fecha": "2026-12-18",
+   "hora": "20:45",
+   "local": "Lecce",
+   "visitante": "Inter",
+   "fuente": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove (comunicado de la Lega Serie A; partidos completos vía calciodangolo.com y tuttomercatoweb.com)"
+  },
+  {
    "comp": "bundesliga",
    "fecha": "2026-12-04",
    "hora": "20:30",
@@ -825,6 +841,14 @@
    "local": "Werder Bremen",
    "visitante": "Bayer Leverkusen",
    "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-18",
+   "hora": "20:30",
+   "local": "Bayern Múnich",
+   "visitante": "Werder Bremen",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
   },
   {
    "comp": "ligue1",
@@ -1113,6 +1137,22 @@
    "local": "Gaziantep",
    "visitante": "Beşiktaş",
    "fuente": "https://www.tff.org/Default.aspx?hafta=15&pageId=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-18",
+   "hora": "18:00",
+   "local": "Kasımpaşa",
+   "visitante": "Fenerbahçe",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-18",
+   "hora": "18:00",
+   "local": "Amedspor",
+   "visitante": "Göztepe",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
   },
   {
    "comp": "portugal",
