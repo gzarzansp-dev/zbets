@@ -1,6 +1,6 @@
 {
  "_info": "Calendario oficial de los próximos partidos (hora de Madrid). Se suma a los partidos de football-data.co.uk; si un partido ya está allí, no se duplica.",
- "revisado": "8 dic 2026, 20:30",
+ "revisado": "9 dic 2026, 20:30",
  "partidos": [
   {
    "comp": "laliga",
@@ -161,6 +161,14 @@
    "local": "Espanyol",
    "visitante": "Celta",
    "fuente": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16"
+  },
+  {
+   "comp": "laliga",
+   "fecha": "2026-12-19",
+   "hora": "21:00",
+   "local": "Barcelona",
+   "visitante": "Real Sociedad",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17"
   },
   {
    "comp": "segunda",
@@ -363,6 +371,30 @@
    "fuente": "https://www.laliga.com/noticias/horarios-de-la-jornada-18-de-laliga-hypermotion-2026-27"
   },
   {
+   "comp": "segunda",
+   "fecha": "2026-12-19",
+   "hora": "14:00",
+   "local": "Sabadell",
+   "visitante": "Las Palmas",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-ce-sabadell-ud-las-palmas-19"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-19",
+   "hora": "18:30",
+   "local": "Burgos",
+   "visitante": "Girona",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-burgos-cf-girona-fc-19"
+  },
+  {
+   "comp": "segunda",
+   "fecha": "2026-12-19",
+   "hora": "21:00",
+   "local": "Almería",
+   "visitante": "Real Valladolid",
+   "fuente": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-ud-almeria-real-valladolid-cf-19"
+  },
+  {
    "comp": "premier",
    "fecha": "2026-12-05",
    "hora": "13:30",
@@ -519,6 +551,22 @@
    "fecha": "2026-12-14",
    "hora": "21:00",
    "local": "Hull City",
+   "visitante": "Tottenham",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-19",
+   "hora": "13:30",
+   "local": "Brentford",
+   "visitante": "Newcastle",
+   "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+  },
+  {
+   "comp": "premier",
+   "fecha": "2026-12-19",
+   "hora": "18:30",
+   "local": "Liverpool",
    "visitante": "Tottenham",
    "fuente": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
   },
@@ -851,6 +899,46 @@
    "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
   },
   {
+   "comp": "bundesliga",
+   "fecha": "2026-12-19",
+   "hora": "15:30",
+   "local": "Elversberg",
+   "visitante": "Hamburgo",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-19",
+   "hora": "15:30",
+   "local": "Mainz",
+   "visitante": "Colonia",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-19",
+   "hora": "15:30",
+   "local": "Augsburgo",
+   "visitante": "Paderborn",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-19",
+   "hora": "15:30",
+   "local": "Bayer Leverkusen",
+   "visitante": "Eintracht Frankfurt",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+  },
+  {
+   "comp": "bundesliga",
+   "fecha": "2026-12-19",
+   "hora": "18:30",
+   "local": "RB Leipzig",
+   "visitante": "Borussia Dortmund",
+   "fuente": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+  },
+  {
    "comp": "ligue1",
    "fecha": "2026-12-04",
    "hora": "20:45",
@@ -1155,6 +1243,30 @@
    "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
   },
   {
+   "comp": "superlig",
+   "fecha": "2026-12-19",
+   "hora": "11:30",
+   "local": "Konyaspor",
+   "visitante": "Eyüpspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-19",
+   "hora": "14:00",
+   "local": "Başakşehir",
+   "visitante": "Erzurumspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
+  },
+  {
+   "comp": "superlig",
+   "fecha": "2026-12-19",
+   "hora": "17:00",
+   "local": "Galatasaray",
+   "visitante": "Alanyaspor",
+   "fuente": "https://www.tff.org/Default.aspx?hafta=16&pageID=198"
+  },
+  {
    "comp": "portugal",
    "fecha": "2026-12-04",
    "hora": "21:15",
@@ -1297,6 +1409,22 @@
    "local": "Benfica",
    "visitante": "Braga",
    "fuente": "https://vsports.pt/noticia/liga-betclic-ja-ha-datas-e-horarios-para-as-jornadas-13-e-14"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-19",
+   "hora": "19:00",
+   "local": "Alverca",
+   "visitante": "Gil Vicente",
+   "fuente": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-sporting-joga-se-a-29-de-dezembro/Gbw1sTpA/ (anuncio de la Liga Portugal)"
+  },
+  {
+   "comp": "portugal",
+   "fecha": "2026-12-19",
+   "hora": "21:30",
+   "local": "Arouca",
+   "visitante": "Casa Pia",
+   "fuente": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-sporting-joga-se-a-29-de-dezembro/Gbw1sTpA/ (anuncio de la Liga Portugal)"
   }
  ]
 }
