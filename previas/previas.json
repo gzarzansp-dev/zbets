@@ -1,301 +1,12 @@
 {
- "contrastado": "8 dic 2026, 20:30",
+ "contrastado": "9 dic 2026, 06:00",
  "previas": [
-  {
-   "id": "bar-mci",
-   "comp": "ucl",
-   "h": "laliga-bar",
-   "a": "premier-mci",
-   "d": 0,
-   "date": "mar 8 dic",
-   "time": "21:00",
-   "venue": "Spotify Camp Nou · Champions League, jornada 6",
-   "tag": "Noche europea",
-   "ctx": [
-    "El Barcelona es cuarto con 12 puntos y viene de golear 1-4 en casa del Sabah; el City es octavo con 10 tras empatar 2-2 con el Napoli (dave.sport).",
-    "Últimos cinco partidos: el Barça los ha ganado todos; el City suma una victoria, tres empates y una derrota.",
-    "Raphinha (4 goles) y Lamine Yamal (4 asistencias, pero lesionado) frente a Haaland, máximo goleador del City en Champions con 5.",
-    "El Barça ganó 2-1 al Atlético el 2 de diciembre; Lamine Yamal marcó y se retiró en el 62 y Koundé salió con molestias tras un golpe (EFE vía Infobae).",
-    "Giro del 3 de diciembre: las pruebas confirmaron que Lamine Yamal tiene una lesión en el isquiotibial derecho y se pierde lo que queda de 2026, incluido este partido (RPP, CityXtra). Flick había hablado antes de simple cansancio.",
-    "Rueda de prensa de Flick (4 dic): Christensen sigue fuera, Bernal apunta al City y Pedri está bien pero con minutos dosificados. El Barça recibe antes al Celta el sábado 5 a las 21:00.",
-    "El Barça ganó 4-1 al Celta el 5 dic (Gavi, Gordon y doblete de Raphinha; Swedberg para el Celta, según VAVEL), con Pedri, Raphinha y Olmo saliendo desde el banquillo. Suma seis victorias seguidas en todas las competiciones (Sports Mole).",
-    "El parte del club tras el Celta (6 dic) confirma una lesión leve en el aductor derecho de Pedri: se pierde el City, el Málaga y el Zaragoza (El Español). Cancelo también queda fuera tras un golpe en ese partido (AS vía Barca Universal, El Español).",
-    "Con Pedri, De Jong y Lamine Yamal fuera, el Barça pierde a tres de sus piezas creativas; Koundé fue titular ante el Atlético y el Celta y dice estar en buena forma (GOAL vía Yahoo).",
-    "En el City, Kovacic es la única duda por un posible problema en el cuádriceps y Semenyo ya ha vuelto de su lesión (Sports Mole, Racing Post).",
-    "Horario: martes 8 de diciembre a las 21:00 en Madrid, según la web oficial del FC Barcelona y el calendario de SI (15:00 ET).",
-    "Lunes 7 dic: GOAL da siete bajas en el Barça (De Jong, Christensen, Espart, Abdelkarim, Bardghji, Lamine Yamal y Pedri) y da por recuperados a Cancelo y Bernal, que podrían entrar en la convocatoria. Kovacic viaja con el City (RotoWire).",
-    "Once probable según El Nacional (8 dic): Joan Garcia; Koundé, Eric Garcia, Cubarsí, Gerard Martín; Gavi y Olmo en el medio, con Fermín como alternativa; Adeyemi, Raphinha y Gordon arriba. Cancelo y Balde, en el banquillo; Bernal llega sin rodaje.",
-    "Convocatoria del Barça (8 dic, 23 jugadores según FútbolFantasy y VAVEL): vuelven Bernal y Cancelo y entra el central del filial Guillem Víctor; se quedan fuera Pedri, Lamine Yamal, De Jong, Christensen, Espart y Bardghji.",
-    "En el City, Cherki tiene un virus y se entrenó aparte el lunes, aunque viaja en la lista de 24 (The False 9). Kovacic también viaja, pero no participó en la sesión abierta del lunes y CityXtra ve poco probable que tenga un papel importante.",
-    "Onces oficiales (8 dic, hacia las 19:50, según DAZN y fichajes.com): Barça con Joan Garcia; Koundé, Cubarsí, Eric Garcia, Gerard Martín; Olmo, Fermín y un mediocentro que DAZN llama «Rodrigo» y fichajes.com «Rodri»; Adeyemi, Raphinha y Gordon. City de Maresca con Donnarumma; Nunes, Khusanov, Guéhi, Gvardiol; Bouaddi, Anderson, Enzo Fernández; Ndiaye, Doku y Haaland. Ni Kovacic ni Cherki salen de inicio."
-   ],
-   "form": [
-    [
-     "Barcelona",
-     "Seis victorias seguidas (la última, 4-1 al Celta), pero llega sin Pedri, De Jong, Lamine Yamal ni Cancelo."
-    ],
-    [
-     "Man City",
-     "Cinco partidos sin perder pero solo una victoria en los últimos seis; empató 1-1 en Brentford el 5 dic."
-    ]
-   ],
-   "bajas": {
-    "h": [
-     [
-      "Lamine Yamal",
-      "Baja",
-      "Isquiotibial derecho; se pierde lo que queda de 2026 (club, 3 dic; Sports Mole)"
-     ],
-     [
-      "Pedri",
-      "Baja",
-      "Lesión leve en el aductor derecho; entre 10 y 15 días de baja (GOAL, 7 dic; parte del club del 6 dic según El Español)"
-     ],
-     [
-      "Frenkie de Jong",
-      "Baja",
-      "Gemelo; fuera hasta 2027 (El Español, Sports Mole)"
-     ],
-     [
-      "Andreas Christensen",
-      "Baja",
-      "No entrena con el grupo y queda descartado (GOAL, 7 dic); antes madrid-barcelona.com y The False 9 lo dejaban en duda"
-     ],
-     [
-      "Roony Bardghji",
-      "Baja",
-      "Ligamento cruzado (Sports Mole)"
-     ],
-     [
-      "Xavi Espart",
-      "Baja",
-      "Tobillo (Sports Mole, El Español)"
-     ],
-     [
-      "Hamza Abdelkarim",
-      "Baja",
-      "Muslo (Sports Mole, Racing Post); no figura en la convocatoria del 8 dic"
-     ]
-    ],
-    "a": [
-     [
-      "Mateo Kovacic",
-      "Duda",
-      "Se retiró en Brentford con molestias; viaja con la expedición a Barcelona, pero no está claro que pueda jugar (RotoWire, 7 dic)"
-     ],
-     [
-      "Rayan Cherki",
-      "Duda",
-      "Virus; se entrenó aparte el 7 dic, pero está en la lista de 24 (The False 9)"
-     ]
-    ]
-   },
-   "datos": [
-    [
-     "Goles por partido en Champions (FOX)",
-     "3,6",
-     "2,8"
-    ],
-    [
-     "Goles encajados por partido (FOX)",
-     "1,4",
-     "1,8"
-    ],
-    [
-     "Córners por partido en sus encuentros (OddAlerts)",
-     "11,3",
-     "9,5"
-    ],
-    [
-     "Tarjetas por partido en sus encuentros (OddAlerts)",
-     "4,1",
-     "4,8"
-    ],
-    [
-     "Ambos marcan en sus últimos 10 (OddAlerts)",
-     "7/10",
-     "5/10"
-    ]
-   ],
-   "mercado": "Racing Post (6 dic) recoge en Paddy Power 19/20 al Barça (unos 1,95), 100/30 el empate y 2/1 al City: alrededor de un 51 % implícito para el local, por debajo del 57 % que daba Squawka antes de las bajas de Pedri y Cancelo. Squawka pronosticaba 3-1 y Sports Mole 3-2 para el Barça.",
-   "ang": [
-    "Los dos equipos marcan y encajan mucho: «Ambos marcan: sí» y «Más de 2.5 goles» siguen teniendo respaldo; Sports Mole pronostica 3-2 y Racing Post incluye más de 3.5 goles en su combinada.",
-    "Los partidos del Barça promedian más de 11 córners: el total de córners por encima de 9.5 tiene respaldo.",
-    "Sin Pedri, De Jong ni Lamine Yamal, el Barça pierde control y desequilibrio: la doble oportunidad «City o empate» (a 2/1 el City en Paddy Power) o el City con hándicap +1 ganan interés si la cuota no ha bajado.",
-    "Raphinha llega en racha (doblete ante el Celta) y es la referencia ofensiva sin Lamine Yamal: «Raphinha marca» aparece en la combinada de Racing Post."
-   ],
-   "src": [
-    [
-     "dave.sport · Barcelona–Man City",
-     "https://dave.sport/news/how-to-watch-barcelona-vs-man-city/"
-    ],
-    [
-     "FOX Sports · estadísticas del partido",
-     "https://www.foxsports.com/soccer/champions-league-barcelona-vs-man-city-dec-08-2026-game-boxscore-1003416"
-    ],
-    [
-     "OddAlerts · estadísticas",
-     "https://www.oddalerts.com/livescores/fc-barcelona-vs-manchester-city/10963-10660"
-    ],
-    [
-     "Squawka · previa",
-     "https://www.squawka.com/us/news/champions-league/match-preview-barcelona-vs-manchester-city-08-12-26-champions-league/"
-    ],
-    [
-     "FotMob · bajas",
-     "https://www.fotmob.com/matches/manchester-city-vs-barcelona/2eydul"
-    ],
-    [
-     "Flick tranquiliza sobre Lamine Yamal (beIN Sports, 3 dic)",
-     "https://www.beinsports.com/es-us/football/la-liga/articles/flick-tranquiliza-al-barcelonismo-lamine-yamal-no-estar%C3%ADa-lesionado-2026-12-03"
-    ],
-    [
-     "Crónica FC Barcelona 2-1 Atlético (EFE en Infobae)",
-     "https://www.infobae.com/america/agencias/2026/12/02/cronica-del-fc-barcelona-atletico-de-madrid-2-1/"
-    ],
-    [
-     "RPP: Lamine Yamal, baja ante el Manchester City",
-     "https://rpp.pe/futbol/futbol-mundial/fc-barcelona-lamine-yamal-no-juega-ante-manchester-city-en-champions-league-baja-hasta-despues-del-paron-invernal-por-lesion-en-muslo-noticia-1721050"
-    ],
-    [
-     "CityXtra: Lamine Yamal se pierde el partido ante el City",
-     "https://cityxtra.co.uk/news/barcelona-star-to-miss-champions-league-clash-against-manchester-city-with-hamstring-injury"
-    ],
-    [
-     "Comuniate · rueda de prensa de Flick (4 dic)",
-     "https://www.comuniate.com/noticias/39498/flick-confirma-la-baja-de-lamine-yamal-hasta-enero-retrasa-el-regreso-de-bernal-y-avisa-de-rotaciones-ante-el-celta"
-    ],
-    [
-     "365Scores · partidos que se pierde Lamine Yamal",
-     "https://www.365scores.com/es/news/lesion-lamine-yamal-partidos-se-pierde/"
-    ],
-    [
-     "El Español: Pedri se lesiona y se une a las bajas ante el City (6 dic)",
-     "https://www.elespanol.com/deportes/futbol/20261206/pedri-sufre-lesion-muscular-une-bajas-lamine-jong-cancelo-manchester-city/1003744485715_0.html"
-    ],
-    [
-     "Yahoo/Barca Universal: Cancelo, baja ante el City (6 dic)",
-     "https://sports.yahoo.com/soccer/articles/just-barcelona-defender-joao-cancelo-130900415.html"
-    ],
-    [
-     "Yahoo: Pedri y Cancelo, en duda tras el Celta (6 dic)",
-     "https://sports.yahoo.com/soccer/articles/barcelona-suffer-double-injury-scare-070000905.html"
-    ],
-    [
-     "Yahoo: Bernal vuelve a entrenar (6 dic)",
-     "https://sports.yahoo.com/soccer/articles/barcelona-youngster-resumes-group-training-133600323.html"
-    ],
-    [
-     "GOAL vía Yahoo: Koundé avisa al City (6 dic)",
-     "https://sports.yahoo.com/soccer/articles/luxury-him-jules-kounde-raves-070256510.html"
-    ],
-    [
-     "VAVEL: Barcelona 4-1 Celta",
-     "https://www.vavel.com/es/futbol/2026/12/06/fc-barcelona/1282424-el-fc-barcelona-no-falla-y-gana-por-4-1-al-celta-de-vigo.html"
-    ],
-    [
-     "El Gol Digital: Christensen apunta al City (4 dic)",
-     "https://www.elgoldigital.com/futbol/fc-barcelona/christensen-baja-celta-cuando-vuelve-manchester-city/"
-    ],
-    [
-     "Sports Mole · previa Barcelona–Man City (6 dic)",
-     "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
-    ],
-    [
-     "Racing Post · previa y cuotas (6 dic)",
-     "https://www.racingpost.com/sport/football-tips/champions-league/barcelona-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-a2sCE0W9Y0qM/"
-    ],
-    [
-     "FC Barcelona · ficha oficial del partido",
-     "https://www.fcbarcelona.es/es/partidos/141538/fc-barcelona-man-city-liga-de-campeones-2026-2027"
-    ],
-    [
-     "SI · calendario y horarios de la fase liga 2026-27",
-     "https://www.si.com/soccer/2026-27-champions-league-dates-kickoff-times-all-league-phase-fixtures"
-    ],
-    [
-     "El Nacional · Flick y las bajas ante el City (7 dic)",
-     "https://www.elnacional.cat/es/deportes/hansi-flick-confirma-dos-bajas-dos-novedades-barca-recibir-manchester-city-en-champions_1736697_102.html"
-    ],
-    [
-     "madrid-barcelona.com · once probable del Barça (7 dic)",
-     "https://www.madrid-barcelona.com/articulo/champions-fc-barcelona/alineacion-probable-lamine-yamal-ni-pedri-fc-barcelona-manchester-city-champions-league/20261207090000038589.html"
-    ],
-    [
-     "The False 9 · alineaciones probables y bajas (7 dic)",
-     "https://thefalse9.com/2026/12/barcelona-vs-man-city-predicted-lineup-team-news-8-december.html"
-    ],
-    [
-     "Yahoo Sports · el City viaja con 24 jugadores (7 dic)",
-     "https://sports.yahoo.com/soccer/articles/manchester-city-confirm-24-man-091400671.html"
-    ],
-    [
-     "ESPN · Pedri, baja ante el City",
-     "https://www.espn.co.uk/football/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game"
-    ],
-    [
-     "GOAL · siete bajas y dos recuperados en el Barça (7 dic)",
-     "https://www.goal.com/es-mx/noticias/siete-bajas-confirmadas-flick-recupera-a-dos-jugadores-del-barcelona-antes-del-duelo-ante-el-manchester-city/blt05482fc72cc17dd5"
-    ],
-    [
-     "RotoWire · Kovacic, en la lista de viaje (7 dic)",
-     "https://www.rotowire.com/soccer/headlines/mateo-kovacic-injury-included-in-traveling-squad-551880"
-    ],
-    [
-     "El Nacional · Flick y Rodri antes del City",
-     "https://www.elnacional.cat/es/deportes/flick-deja-caer-sobre-haaland-respuesta-ilusiona-rodri-abre-corazon-city_1736913_102.html"
-    ],
-    [
-     "El Nacional · posible alineación ante el City (8 dic)",
-     "https://www.elnacional.cat/es/deportes/posible-alineacion-barca-contra-manchester-city-dudas-centro-campo_1737192_102.html"
-    ],
-    [
-     "FútbolFantasy · Cancelo y Bernal entrenan con el grupo (7 dic)",
-     "https://www.futbolfantasy.com/champions/noticias/156700-cancelo-se-suma-al-grupo-y-bernal-repite-antes-de-recibir-al-city"
-    ],
-    [
-     "Sports Mole · bajas del Barcelona (5 dic)",
-     "https://sportsmole.co.uk/football/barcelona/champions-league/injuries-and-suspensions/yamal-de-jong-updates-barcelona-injury-suspension-list-vs-man-city_610604.html"
-    ],
-    [
-     "Sports Mole · bajas del City (6 dic)",
-     "https://www.sportsmole.co.uk/football/man-city/champions-league/injuries-and-suspensions/kovacic-latest-man-city-injury-suspension-list-vs-barcelona_610614.html"
-    ],
-    [
-     "FútbolFantasy · convocatoria del Barça ante el City (8 dic)",
-     "https://www.futbolfantasy.com/champions/noticias/156788-marc-bernal-vuelve-a-la-lista-del-barca-ante-el-city-con-cancelo-y-sin-pedri"
-    ],
-    [
-     "VAVEL · los convocados de Flick (8 dic)",
-     "https://www.vavel.com/es/futbol/2026/12/08/fc-barcelona/1282635-hansi-flick-elige-su-grupo-para-enfrentarse-al-man-city.html"
-    ],
-    [
-     "The False 9 · bajas y alineaciones: Cherki y Kovacic (7 dic)",
-     "https://thefalse9.com/2026/12/barcelona-vs-man-city-lineups-team-news-cherki-kovacic-8-december.html"
-    ],
-    [
-     "CityXtra · Kovacic no entrena en Barcelona (7 dic)",
-     "https://cityxtra.co.uk/news/manchester-city-midfielder-misses-open-training-in-barcelona-after-suspected-brentford-injury"
-    ],
-    [
-     "DAZN: alineaciones Barcelona-Manchester City",
-     "https://www.dazn.com/es-ES/news/futbol/alineaciones-fc-barcelona-vs-manchester-city-hoy-once-inicial-banquillo-suplentes-hansi-flick-enzo-maresca-champions-league-202627/2ss08oqcwb871jwlfe7uto4f1"
-    ],
-    [
-     "fichajes.com: alineaciones oficiales",
-     "https://www.fichajes.com/a715963727866532690-las-alineaciones-de-fc-barcelona-y-manchester-city"
-    ]
-   ],
-   "nb": "Otras webs dicen que el City no tiene bajas: confirma el parte oficial el día antes. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Lamine Yamal pasa de duda a baja; la versión de cansancio de Flick (beIN) quedó desmentida por las pruebas médicas que comunicó el club. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Lamine Yamal: el titular de Comuniate dice «hasta enero» y el texto «hasta final de año»; en ambos casos se pierde este partido. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). El City empató 1-1 en Brentford el 5 dic (penalti de Haaland, empate de Igor Thiago en el 88', según ESPN) y llega segundo con 27 puntos. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); Pedri (aductor) y Cancelo (golpe) pasan a baja tras el Celta; Koundé deja de figurar como duda (titular ante Atlético y Celta); Bernal sigue en duda tras volver a entrenar; se añaden Espart y Abdelkarim. En el City, Semenyo ya está recuperado, Cherki no figura como duda en Sports Mole ni Racing Post y Kovacic pasa a duda. Christensen: El Español y Barca Universal lo dan fuera; Sports Mole, pendiente de revisión. Corrección: el motivo de la baja de Lamine Yamal decía «2-3 semanas»; las fuentes posteriores coinciden en que se pierde el resto de 2026. Convocatorias aún no publicadas a la hora de esta revisión. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). El Nacional y madrid-barcelona.com prevén a Fermín de mediapunta, Olmo retrasado al sitio de Pedri y Adeyemi en la derecha. Fuentes en desacuerdo: madrid-barcelona.com pone en duda a Koundé, Cancelo y Christensen; El Español y AS daban a Cancelo y Christensen fuera; The False 9 solo cita a Christensen como duda. Kovacic sigue en duda y The False 9 no recoge lesión de Matheus Nunes. El City anunció una lista de 24 viajeros sin que hayamos podido ver los nombres. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Cancelo y Bernal salen de la lista de bajas/dudas: GOAL los da por recuperados tras el entrenamiento del lunes, aunque la convocatoria oficial aún no se había publicado; si alguno no aparece en la lista, volvería a ser baja. Christensen queda descartado (no entrena con el grupo), lo que resuelve el desacuerdo anterior. Kovacic sigue en duda aunque viaja. Revisión 20:30 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Rueda de prensa de Flick (7 dic, El Nacional): confirma que Pedri y Lamine Yamal no estarán y apunta a Olmo para ocupar el sitio de Pedri; sin otras novedades ni convocatoria publicada a esta hora. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin convocatoria oficial del Barça publicada a esta hora. Fuentes en desacuerdo sobre Kovacic: Sports Mole (6 dic) lo da como baja; RotoWire (7 dic) dice que viaja y lo mantenemos en duda. Abdelkarim no aparece en la lista de Sports Mole ni en la de FútbolFantasy. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). El Barça publicó la convocatoria: Bernal y Cancelo entran, como adelantaba GOAL; Christensen se queda fuera. VAVEL habla de seis lesionados pero solo nombra a cinco; Abdelkarim tampoco está en la lista. Cherki entra como duda por un virus. Kovacic sigue en duda: viaja, pero no se entrenó en la sesión abierta.",
-   "hn": "Barcelona",
-   "an": "Man City"
-  },
   {
    "id": "ars-rma",
    "comp": "ucl",
    "h": "premier-ars",
    "a": "laliga-rma",
-   "d": 1,
+   "d": 0,
    "date": "mié 9 dic",
    "time": "21:00",
    "venue": "Emirates Stadium · Champions League, jornada 6",
@@ -311,7 +22,9 @@
     "Lunes 7 dic: Mbappé no entrenó con el grupo y será evaluado de nuevo el martes; Konaté y Endrick sí se entrenaron con normalidad, y Rodrygo y Asencio siguen en recuperación (VAVEL, FútbolFantasy).",
     "Martes 8 dic: Mbappé se entrenó con el grupo antes de que el equipo viaje a Londres por la tarde (OKDiario, madridistaReal); Konaté también vuelve. Mendy no está inscrito en la Champions (OKDiario).",
     "Convocatoria oficial del Madrid (8 dic, 24 jugadores según Defensa Central): entran Mbappé y Konaté. El texto del club solo cita a Rodrygo como baja, aunque Asencio tampoco aparece en la lista.",
-    "Arteta (8 dic): Zubimendi ya hizo parte del entrenamiento, pero no está para jugar; Saka sigue fuera (The False 9, Sports Mole)."
+    "Arteta (8 dic): Zubimendi ya hizo parte del entrenamiento, pero no está para jugar; Saka sigue fuera (The False 9, Sports Mole).",
+    "Previa de SI (8 dic): Ødegaard figura en el once probable del Arsenal y Saliba podría volver a la titularidad tras ser suplente en el derbi; SI sitúa la posible vuelta de Zubimendi el domingo ante el Bournemouth.",
+    "Flashscore.es: el Arsenal no pierde en casa desde abril (10 victorias y 3 empates) y nunca ha perdido con el Madrid (3 victorias y 1 empate); Mourinho solo ha perdido 3 de sus 23 partidos ante el Arsenal."
    ],
    "form": [
     [
@@ -338,7 +51,7 @@
      [
       "Martin Ødegaard",
       "Duda",
-      "Arrastra una gripe; salió en el 62 del derbi y Yahoo Sports (7 dic) lo apunta a volver ante el Madrid"
+      "Arrastraba una gripe; SI (8 dic) lo incluye en el once probable, sin confirmación del club"
      ]
     ],
     "a": [
@@ -515,18 +228,137 @@
     [
      "Sports Mole · Zubimendi vuelve a entrenar (8 dic)",
      "https://www.sportsmole.co.uk/football/arsenal/champions-league/news/watch-arsenal-training-video-reveals-injury-boost-before-real-madrid_610762.html"
+    ],
+    [
+     "SI · previa, predicciones y alineaciones (8 dic)",
+     "https://www.si.com/es-us/arsenal-vs-real-madrid-previa-predicciones-y-alineaciones-09-12-2026"
+    ],
+    [
+     "Flashscore.es · convocatoria del Madrid para el Arsenal",
+     "https://www.flashscore.es/noticias/futbol-champions-league-arsenal-real-madrid-convocatoria-mbappe-disponible/fkOiIDXH/"
+    ],
+    [
+     "Flashscore.es · Arteta en la previa (8 dic)",
+     "https://www.flashscore.es/noticias/futbol-champions-league-arteta-en-la-previa-ante-el-madrid-si-hay-un-dia-para-cambiar-esta-dinamica-es-este/2yuHzKb6/"
+    ],
+    [
+     "Flashscore.es · previa de la jornada 6 para los españoles",
+     "https://www.flashscore.es/noticias/futbol-champions-league-26-27-previa-jornada-6-real-madrid-barcelona/8nXamYvJ/"
     ]
    ],
-   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Trent volvió a la convocatoria del Madrid en Anoeta tras la gripe (FútbolFantasy). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Endrick y Trent entran en la convocatoria del Madrid para San Mamés, así que dejan de figurar como baja o duda; Konaté no viaja a Bilbao y sigue en duda para el miércoles. Revisa el resultado de San Mamés y la lista para Londres. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). A la hora de esta revisión el Athletic–Real Madrid (16:15) y el Tottenham–Arsenal (17:30) aún se estaban jugando: revisa sus resultados, posibles lesiones y tarjetas en la próxima revisión. VAVEL (6 dic, antes del partido) mantenía como bajas del Madrid a Konaté, Asencio, Endrick y Rodrygo; Endrick contradice la convocatoria oficial del club, que sí lo incluía. Revisión 20:30 del 6 dic: Flashscore.com sí cargó la ficha del Tottenham–Arsenal (1-1, sin más detalle). Resultados contrastados con Sky Sports, Khel Now y La FM; ninguna de estas fuentes informa de lesiones nuevas en el Arsenal ni en el Madrid. Konaté sigue en duda a falta de la lista para Londres. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); Tchouaméni (roja en el 33 en San Mamés) solo tiene sanción de liga. Mbappé pasa a duda por molestias en la pierna izquierda, pendiente de prueba de imagen. Zubimendi (isquiotibial) entra como baja del Arsenal; Rice deja de figurar como duda (jugó el derbi y dio la asistencia del 1-1; ninguna fuente lo cita como baja para el miércoles). Konaté: tres webs en inglés lo dan como baja, sin confirmación del club; sigue en duda hasta la lista para Londres. Corrección menor: el gol de Laporte fue en el 50, según la crónica del club (antes ponía 51). Convocatorias aún no publicadas; la ficha oficial de UEFA no mostraba la hora de inicio, que se toma de las fuentes citadas. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mourinho dijo tras el 1-1 en Bilbao que no puede garantizar a Mbappé y que las pruebas aún no estaban hechas (ESPN); se añade Endrick como duda. Sin novedades del Arsenal ni de Konaté. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Endrick deja de figurar como duda (entrenó con normalidad según VAVEL). Konaté sigue en duda hasta la convocatoria, aunque ya entrena con el grupo. Mbappé, decisión el martes. Se añade a Ødegaard como duda por gripe. Fuentes en desacuerdo sobre la lesión de Saka (cuádriceps según ByteWire y SoccerNews; isquiotibiales según Yahoo Sports) y sobre la vuelta de Zubimendi (13 dic frente a finales de diciembre). Revisión 20:30 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Flashscore.com.ar (7 dic) confirma que Mbappé se entrenó aparte el lunes y que Rodrygo y Asencio tampoco se entrenaron; sin cambios en la lista de bajas. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mbappé se entrenó con el grupo el martes por la mañana (OKDiario, madridistaReal); sigue como duda hasta que el club publique la convocatoria. Mundiario, publicado de madrugada, aún lo situaba pendiente de una segunda prueba. Sin novedades del Arsenal. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mbappé y Konaté entran en la convocatoria: Konaté deja de figurar como duda; Mbappé sigue como duda para la titularidad. Defensa Central lista 24 jugadores, pero su texto habla de 23 disponibles y no menciona al canterano C. Espí. Arteta descarta a Zubimendi pese a que ya se entrena. Sin noticias de Ødegaard en las fuentes de hoy.",
+   "nb": "Una web antigua daba a Mbappé y Valverde como bajas; las fuentes más recientes no lo confirman. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00: Trent volvió a la convocatoria del Madrid en Anoeta tras la gripe (FútbolFantasy). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Endrick y Trent entran en la convocatoria del Madrid para San Mamés, así que dejan de figurar como baja o duda; Konaté no viaja a Bilbao y sigue en duda para el miércoles. Revisa el resultado de San Mamés y la lista para Londres. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). A la hora de esta revisión el Athletic–Real Madrid (16:15) y el Tottenham–Arsenal (17:30) aún se estaban jugando: revisa sus resultados, posibles lesiones y tarjetas en la próxima revisión. VAVEL (6 dic, antes del partido) mantenía como bajas del Madrid a Konaté, Asencio, Endrick y Rodrygo; Endrick contradice la convocatoria oficial del club, que sí lo incluía. Revisión 20:30 del 6 dic: Flashscore.com sí cargó la ficha del Tottenham–Arsenal (1-1, sin más detalle). Resultados contrastados con Sky Sports, Khel Now y La FM; ninguna de estas fuentes informa de lesiones nuevas en el Arsenal ni en el Madrid. Konaté sigue en duda a falta de la lista para Londres. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); Tchouaméni (roja en el 33 en San Mamés) solo tiene sanción de liga. Mbappé pasa a duda por molestias en la pierna izquierda, pendiente de prueba de imagen. Zubimendi (isquiotibial) entra como baja del Arsenal; Rice deja de figurar como duda (jugó el derbi y dio la asistencia del 1-1; ninguna fuente lo cita como baja para el miércoles). Konaté: tres webs en inglés lo dan como baja, sin confirmación del club; sigue en duda hasta la lista para Londres. Corrección menor: el gol de Laporte fue en el 50, según la crónica del club (antes ponía 51). Convocatorias aún no publicadas; la ficha oficial de UEFA no mostraba la hora de inicio, que se toma de las fuentes citadas. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mourinho dijo tras el 1-1 en Bilbao que no puede garantizar a Mbappé y que las pruebas aún no estaban hechas (ESPN); se añade Endrick como duda. Sin novedades del Arsenal ni de Konaté. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Endrick deja de figurar como duda (entrenó con normalidad según VAVEL). Konaté sigue en duda hasta la convocatoria, aunque ya entrena con el grupo. Mbappé, decisión el martes. Se añade a Ødegaard como duda por gripe. Fuentes en desacuerdo sobre la lesión de Saka (cuádriceps según ByteWire y SoccerNews; isquiotibiales según Yahoo Sports) y sobre la vuelta de Zubimendi (13 dic frente a finales de diciembre). Revisión 20:30 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Flashscore.com.ar (7 dic) confirma que Mbappé se entrenó aparte el lunes y que Rodrygo y Asencio tampoco se entrenaron; sin cambios en la lista de bajas. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mbappé se entrenó con el grupo el martes por la mañana (OKDiario, madridistaReal); sigue como duda hasta que el club publique la convocatoria. Mundiario, publicado de madrugada, aún lo situaba pendiente de una segunda prueba. Sin novedades del Arsenal. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Mbappé y Konaté entran en la convocatoria: Konaté deja de figurar como duda; Mbappé sigue como duda para la titularidad. Defensa Central lista 24 jugadores, pero su texto habla de 23 disponibles y no menciona al canterano C. Espí. Arteta descarta a Zubimendi pese a que ya se entrena. Sin noticias de Ødegaard en las fuentes de hoy. Revisión 06:00 del 9 dic: Flashscore.es cargó sus noticias (convocatoria del Madrid, rueda de prensa de Arteta y previa de la jornada), aunque no la ficha del partido. Árbitro en conflicto: la ficha de UEFA consultada en revisiones anteriores daba a Irfan Peljto y SI (8 dic) da a Sven Jablonski; no se pudo volver a abrir la web de UEFA para confirmarlo. SI también da como bajas del Madrid a Konaté y Endrick, pero ambos están en la convocatoria oficial (Flashscore.es, Defensa Central): se mantiene la convocatoria del club. Ødegaard, en el once probable de SI.",
    "hn": "Arsenal",
    "an": "Real Madrid"
+  },
+  {
+   "id": "psv-atm",
+   "comp": "ucl",
+   "h": "ucl-psv",
+   "a": "laliga-atm",
+   "d": 0,
+   "date": "mié 9 dic",
+   "time": "21:00",
+   "venue": "Philips Stadion (Eindhoven) · Champions League, jornada 6",
+   "tag": "Obligados a ganar",
+   "ctx": [
+    "Según EFE (vía Infobae), el Atlético es 18.º en la fase liga con 7 puntos y el PSV, 30.º con 4: los dos necesitan ganar, el Atlético para seguir mirando al top 8 y el PSV para no quedarse fuera.",
+    "El Atlético llega de dos derrotas en Liga: 2-1 en el campo del Barça y 5-6 ante el Betis en el Metropolitano; antes había ganado a Elche, Viking (2-0 en Champions) y Getafe (Flashscore.es, EFE).",
+    "El PSV encadena cinco victorias en la Eredivisie con 22 goles, pero perdió 5-1 en el Bernabéu en la jornada 5; en casa solo ha caído ante el Brujas (EFE).",
+    "Historial favorable al Atlético: nunca ha perdido con el PSV (seis victorias y un empate) y ganó en Eindhoven la temporada pasada (Flashscore.es; EFE habla de un 2-3).",
+    "Árbitro: Halil Umut Meler (Turquía), según EFE. Horario: 21:00 en Madrid (EFE, Flashscore.es)."
+   ],
+   "form": [
+    [
+     "PSV Eindhoven",
+     "Cinco victorias seguidas en la Eredivisie (22 goles); en casa, 27 goles a favor y 8 en contra en nueve partidos (EFE)."
+    ],
+    [
+     "Ath Madrid",
+     "Dos derrotas seguidas y ocho goles encajados en ellas; solo ha ganado uno de sus últimos siete partidos de Champions a domicilio (EFE)."
+    ]
+   ],
+   "bajas": {
+    "h": [
+     [
+      "Sami Ouaissa",
+      "Baja",
+      "Sin motivo detallado (EFE vía Infobae)"
+     ],
+     [
+      "Alassane Pléa",
+      "Baja",
+      "Sin motivo detallado (EFE vía Infobae)"
+     ],
+     [
+      "Mauro Júnior",
+      "Baja",
+      "Sin motivo detallado (EFE vía Infobae)"
+     ]
+    ],
+    "a": [
+     [
+      "Cristian Romero",
+      "Baja",
+      "No viaja por motivos personales, con permiso del club (El Desmarque)"
+     ],
+     [
+      "Alexander Sørloth",
+      "Baja",
+      "Lesión muscular; cuatro partidos fuera (El Desmarque)"
+     ],
+     [
+      "Ademola Lookman",
+      "Baja",
+      "Esguince de rodilla de alto grado (El Desmarque)"
+     ]
+    ]
+   },
+   "datos": [
+    [
+     "Puntos en la fase liga (EFE)",
+     "4",
+     "7"
+    ],
+    [
+     "Puesto en la fase liga (EFE)",
+     "30.º",
+     "18.º"
+    ]
+   ],
+   "mercado": "No hemos encontrado cuotas contrastadas en las fuentes leídas.",
+   "ang": [
+    "El Atlético encaja mucho últimamente (ocho goles en dos partidos) y el PSV marca mucho en casa: «Ambos marcan: sí» tiene sentido.",
+    "El historial favorece al Atlético, pero su mal momento defensivo invita a prudencia con el 1X2; la doble oportunidad X2 es la opción conservadora.",
+    "Julián Álvarez fue suplente ante el Betis: espera al once antes de apostar a sus goles."
+   ],
+   "src": [
+    [
+     "EFE vía Infobae · previa del PSV–Atlético (8 dic)",
+     "https://www.infobae.com/america/agencias/2026/12/08/previa-del-psv-atletico-de-madrid/"
+    ],
+    [
+     "El Desmarque · bajas del Atlético ante el PSV (8 dic)",
+     "https://www.eldesmarque.com/futbol/champions-league/20261208/altas-bajas-atletico-madrid-psv-champions_18_020914098.html"
+    ],
+    [
+     "Flashscore.es · previa de la jornada 6 para los españoles",
+     "https://www.flashscore.es/noticias/futbol-champions-league-26-27-previa-jornada-6-real-madrid-barcelona/8nXamYvJ/"
+    ],
+    [
+     "Sport-flash · partidos de Champions del 9 dic",
+     "https://www.sport-flash.com/sports/football/es/calendar/2026-12-09/liga-de-campeones-de-la-uefa-2026-2027"
+    ]
+   ],
+   "nb": "Partido nuevo en la revisión de las 06:00 del 9 dic. Flashscore.es cargó la previa de la jornada, pero no la ficha del partido. La alineación probable del Atlético que publica EFE no cuadra (incluye cinco centrocampistas y a Giuliano Simeone), así que no la reproducimos. EFE no explica los motivos de las bajas del PSV. Las alineaciones oficiales salen una hora antes del partido.",
+   "hn": "PSV Eindhoven",
+   "an": "Ath Madrid"
   },
   {
    "id": "om-cel",
    "comp": "uel",
    "h": "ligue1-om",
    "a": "laliga-cel",
-   "d": 2,
+   "d": 1,
    "date": "jue 10 dic",
    "time": "18:45",
    "venue": "Vélodrome · Europa League, jornada 6",
@@ -671,7 +503,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--europa-league-league-phase-fixtures-and-results-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: OM 1-0 Niza (6 dic), Barcelona 4-1 Celta (5 dic) y Arosa 1-0 Celta en Copa (2 dic); el partido será a puerta cerrada por sanción provisional de la UEFA (no hemos encontrado si el club recurrió); hora 18:45 confirmada por la previa oficial de la UEFA. Las bajas del Celta son de antes de su vuelta a los entrenamientos del lunes 7 dic. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: OM 1-0 Niza (6 dic), Barcelona 4-1 Celta (5 dic) y Arosa 1-0 Celta en Copa (2 dic); el partido será a puerta cerrada por sanción provisional de la UEFA (no hemos encontrado si el club recurrió); hora 18:45 confirmada por la previa oficial de la UEFA. Las bajas del Celta son de antes de su vuelta a los entrenamientos del lunes 7 dic. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión.",
    "hn": "Marseille",
    "an": "Celta"
   },
@@ -680,7 +512,7 @@
    "comp": "uel",
    "h": "bundesliga-b04",
    "a": "superlig-bjk",
-   "d": 2,
+   "d": 1,
    "date": "jue 10 dic",
    "time": "21:00",
    "venue": "BayArena · Europa League, jornada 6",
@@ -778,7 +610,7 @@
      "https://www.uefa.com/uefaeuropaleague/news/02a8-2177782493b9-69ba3288701d-1000--2026-27-uefa-europa-league-league-phase-fixtures-by-team/"
     ]
    ],
-   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: Leverkusen 3-1 Gladbach (5 dic) y Beşiktaş 6-2 Samsunspor (6 dic); hora 21:00 confirmada por la UEFA. Medina (Leverkusen) tiene seis partidos de sanción de la DFB, pero según el DFB cubren Bundesliga y Copa, no se menciona Europa: no lo ponemos como baja. t-online dice que el Leverkusen es 2.º en Bundesliga y su propia tabla lo pone 3.º con 25 puntos. En la tabla de ESPN el orden local/visitante del Hapoel-Beşiktaş del 26 nov no cuadra con la clasificación (el Hapoel tiene 1 punto), así que no usamos ese resultado. Trossard (Beşiktaş) está sancionado solo para la liga turca. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes.",
+   "nb": "No hemos encontrado partes de bajas fiables para este partido. Flashscore no se pudo consultar en ninguna revisión desde la de las 18:00 del 2 dic, incluida la de las 12:00 del 4 dic (sin acceso a la página); datos contrastados con el resto de fuentes. Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: Leverkusen 3-1 Gladbach (5 dic) y Beşiktaş 6-2 Samsunspor (6 dic); hora 21:00 confirmada por la UEFA. Medina (Leverkusen) tiene seis partidos de sanción de la DFB, pero según el DFB cubren Bundesliga y Copa, no se menciona Europa: no lo ponemos como baja. t-online dice que el Leverkusen es 2.º en Bundesliga y su propia tabla lo pone 3.º con 25 puntos. En la tabla de ESPN el orden local/visitante del Hapoel-Beşiktaş del 26 nov no cuadra con la clasificación (el Hapoel tiene 1 punto), así que no usamos ese resultado. Trossard (Beşiktaş) está sancionado solo para la liga turca. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión.",
    "hn": "Leverkusen",
    "an": "Besiktas"
   },
@@ -787,7 +619,7 @@
    "comp": "uecl",
    "h": "laliga-get",
    "a": "uecl-esc",
-   "d": 2,
+   "d": 1,
    "date": "jue 10 dic",
    "time": "18:45",
    "venue": "Coliseum · Conference League, jornada 5",
@@ -910,7 +742,7 @@
      "https://global.espn.com/football/schedule/_/league/uefa.europa.conf"
     ]
    ],
-   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 20:30, las 06:00, las 12:00 y las 18:00 del 3 dic, y en la de las 06:00 del 4 dic (sin acceso a la página). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: Getafe 0-3 Valencia (6 dic) con siete bajas, cinco en defensa; la hora de las 18:45 ya está confirmada por la previa oficial de la UEFA (la nota anterior decía que no pudimos abrir la ficha oficial; la ficha de partidos del Getafe en uefa.com sigue sin abrirse). No hay parte del Getafe posterior al partido del domingo, así que las bajas del 6 dic quedan como duda. La expulsión de Boselli es de LaLiga y no afecta a la Conference. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes.",
+   "nb": "Hora tomada de Sky Sport Alemania (18:45, misma hora que Madrid); no hemos podido abrir la ficha oficial de la UEFA con la hora. No hemos encontrado partes de bajas fiables. Flashscore no se pudo consultar en las revisiones de las 20:30, las 06:00, las 12:00 y las 18:00 del 3 dic, y en la de las 06:00 del 4 dic (sin acceso a la página). Revisión 18:00 del 4 dic: Flashscore tampoco se pudo consultar (la página no llegó a cargar). Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); novedades: Getafe 0-3 Valencia (6 dic) con siete bajas, cinco en defensa; la hora de las 18:45 ya está confirmada por la previa oficial de la UEFA (la nota anterior decía que no pudimos abrir la ficha oficial; la ficha de partidos del Getafe en uefa.com sigue sin abrirse). No hay parte del Getafe posterior al partido del domingo, así que las bajas del 6 dic quedan como duda. La expulsión de Boselli es de LaLiga y no afecta a la Conference. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión.",
    "hn": "Getafe",
    "an": "Inter Escaldes"
   },
@@ -919,7 +751,7 @@
    "comp": "saudi",
    "h": "saudi-itt",
    "a": "saudi-ahl",
-   "d": 3,
+   "d": 2,
    "date": "vie 11 dic",
    "time": "18:30",
    "venue": "Alinma Bank Stadium, King Abdullah Sports City (Yeda) · Liga Saudí, jornada 15",
@@ -1067,7 +899,7 @@
      "https://m.dongqiudi.com/en/season/27850"
     ]
    ],
-   "nb": "Partido a siete días: revisa bajas y alineaciones la semana del derbi. Los resultados de la jornada 14 salen de Dongqiudi y de una nota de YSScores; no los hemos contrastado en la ficha de Flashscore. La lista de bajas de FotMob no incluye a Ibañez ni a Abu Al-Shamat, que sí cita YSScores. El Al-Nassr–Al-Qadsiah de la revisión anterior ya se jugó; Dongqiudi da 1-0 para el Al-Nassr, sin confirmar en otra fuente. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); clasificación actualizada tras la jornada 14 (YSScores) y semana de Champions asiática para los dos. Conflicto de horario: la mayoría de fuentes (365Scores, Tikevent, FotMob) da las 18:30 en España, pero Al Jazeera da las 17:30; la web oficial de la Saudi Pro League no muestra el calendario. Hay cuatro apercibidos (Lopy, Atangana, Al-Johani y Balobaid) y no hemos confirmado si alguno vio la cuarta amarilla en la jornada 14. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes.",
+   "nb": "Partido a siete días: revisa bajas y alineaciones la semana del derbi. Los resultados de la jornada 14 salen de Dongqiudi y de una nota de YSScores; no los hemos contrastado en la ficha de Flashscore. La lista de bajas de FotMob no incluye a Ibañez ni a Abu Al-Shamat, que sí cita YSScores. El Al-Nassr–Al-Qadsiah de la revisión anterior ya se jugó; Dongqiudi da 1-0 para el Al-Nassr, sin confirmar en otra fuente. Revisión 06:00 del 5 dic: Flashscore no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 5 dic: Flashscore cargó de forma parcial y no aportó datos nuevos de este partido; sin novedades en el resto de fuentes. Revisión 18:00 del 5 dic: Flashscore.es no se pudo consultar (la página no llegó a abrirse); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); clasificación actualizada tras la jornada 14 (YSScores) y semana de Champions asiática para los dos. Conflicto de horario: la mayoría de fuentes (365Scores, Tikevent, FotMob) da las 18:30 en España, pero Al Jazeera da las 17:30; la web oficial de la Saudi Pro League no muestra el calendario. Hay cuatro apercibidos (Lopy, Atangana, Al-Johani y Balobaid) y no hemos confirmado si alguno vio la cuarta amarilla en la jornada 14. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión.",
    "hn": "Al Ittihad|Al-Ittihad",
    "an": "Al Ahli|Al-Ahli"
   },
@@ -1078,7 +910,7 @@
    "a": "laliga-bar",
    "hn": "Malaga",
    "an": "Barcelona",
-   "d": 4,
+   "d": 3,
    "date": "sáb 12 dic",
    "time": "18:30",
    "venue": "La Rosaleda · LaLiga, jornada 16",
@@ -1091,7 +923,8 @@
     "Pedri salió tocado ante el Celta: lesión leve en el aductor derecho y, según El Gol Digital, se pierde City, Málaga y Zaragoza; Fox Deportes solo da por segura su baja ante el City.",
     "En su último partido en La Rosaleda el Málaga perdió 3-4 con el Athletic tras ir 1-4 al descanso, con doblete de Adrián Niño (28 nov). Entre semana ganó 0-2 en Coria en Copa.",
     "El club destituyó al director deportivo Loren Juarros el 25 de noviembre; Juanfran Funes sigue en el banquillo pero, según Comuniate, con el crédito muy justo.",
-    "Últimos duelos en Liga (temporada 2017-18): dos victorias del Barça por 2-0, una en cada campo (Comuniate)."
+    "Últimos duelos en Liga (temporada 2017-18): dos victorias del Barça por 2-0, una en cada campo (Comuniate).",
+    "El Barça ganó 2-1 al Manchester City el martes 8 (Fermín en la primera parte, Haaland empató y Raphinha marcó el definitivo minutos después), sin lesiones nuevas según la web del club y VAVEL."
    ],
    "form": [
     [
@@ -1100,7 +933,7 @@
     ],
     [
      "Barcelona",
-     "15 victorias y 1 derrota en 16 jornadas; ha ganado sus 7 partidos fuera (29-7), pero llega con muchas bajas y tras jugar ante el City."
+     "15 victorias y 1 derrota en 16 jornadas de Liga; ha ganado sus 7 partidos fuera (29-7). Llega de ganar 2-1 al City en Champions, pero con muchas bajas."
     ]
    ],
    "bajas": {
@@ -1283,16 +1116,24 @@
     [
      "GidStats · Sevilla 6-1 Málaga (7 dic)",
      "https://gidstats.com/es/futbol/la-liga/2026-12-07-1570481-sevilla-malaga/"
+    ],
+    [
+     "FC Barcelona · Barça–Man City (8 dic)",
+     "https://www.fcbarcelona.es/es/partidos/141538/fc-barcelona-man-city-liga-de-campeones-2026-2027"
+    ],
+    [
+     "VAVEL · el Barça supera las lesiones y vence al City (9 dic)",
+     "https://www.vavel.com/es/futbol/2026/12/09/fc-barcelona/1282839-a-pesar-de-las-lesiones-la-maquina-del-flick-no-se-detiene.html"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Pendiente: el Sevilla–Málaga de esta noche (21:00) y el parte del Barça tras el City; actualizar bajas y clasificación. Pedri: El Gol Digital lo da baja aquí y Fox Deportes solo confirma el City. Crónica Global solo citaba a Lamine Yamal y Christensen como bajas ante el Celta, mientras beIN y Goal añaden a De Jong, Espart, Bardghji y Bernal. GidStats fecha el partido el dom 13 a las 16:00 UTC; LaLiga, eldesmarque y Comuniate dicen sáb 12 a las 18:30, que es lo que damos por bueno. No hemos encontrado cuotas. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Según La Grada, el Sevilla–Málaga se juega hoy lunes 7 a las 21:00 (cierra la jornada 15); el Málaga es colista con 5 puntos y un partido menos. The False 9 confirma que Pedri también se pierde este partido. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Se añade el Sevilla 6-1 Málaga del lunes 7 y se actualizan datos y forma del Málaga; el resultado y los goleadores salen solo de GidStats, sin contrastar todavía con LaLiga ni con prensa. Sin parte nuevo de Dotor ni Juani. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Pendiente: el Sevilla–Málaga de esta noche (21:00) y el parte del Barça tras el City; actualizar bajas y clasificación. Pedri: El Gol Digital lo da baja aquí y Fox Deportes solo confirma el City. Crónica Global solo citaba a Lamine Yamal y Christensen como bajas ante el Celta, mientras beIN y Goal añaden a De Jong, Espart, Bardghji y Bernal. GidStats fecha el partido el dom 13 a las 16:00 UTC; LaLiga, eldesmarque y Comuniate dicen sáb 12 a las 18:30, que es lo que damos por bueno. No hemos encontrado cuotas. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Según La Grada, el Sevilla–Málaga se juega hoy lunes 7 a las 21:00 (cierra la jornada 15); el Málaga es colista con 5 puntos y un partido menos. The False 9 confirma que Pedri también se pierde este partido. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Se añade el Sevilla 6-1 Málaga del lunes 7 y se actualizan datos y forma del Málaga; el resultado y los goleadores salen solo de GidStats, sin contrastar todavía con LaLiga ni con prensa. Sin parte nuevo de Dotor ni Juani. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido. Se añade el 2-1 al City; la web del club atribuye el primer gol a «López» y su texto a Fermín (se entiende que es Fermín López). Sin novedades de Dotor ni Juani."
   },
   {
    "id": "gil-scp",
    "comp": "portugal",
    "h": "portugal-gil",
    "a": "portugal-scp",
-   "d": 4,
+   "d": 3,
    "date": "sáb 12 dic",
    "time": "21:30",
    "venue": "Estádio Cidade de Barcelos · Liga Portugal, jornada 14",
@@ -1396,7 +1237,7 @@
      "https://www.fotmob.com/matches/gil-vicente-vs-sporting-cp/35kuc6"
     ]
    ],
-   "nb": "Flashscore.es: no hemos encontrado la ficha de este partido en la revisión de las 20:30 del 5 dic. Bajas sacadas solo de FotMob; sin parte médico oficial de ninguno de los dos clubes todavía. La clasificación es la de 365Scores tras la jornada 12 (antes del Sporting–Marítimo). Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); el Gil Vicente perdió 1-0 en Amadora y baja al sexto puesto; Nuno Santos pasa a baja y Ioannidis está cerca de volver (Dia de Jogo), lo que adelanta lo que daba FotMob. Esta vez no pudimos abrir FotMob ni la web de partidos de VSPORTS: las dudas del Gil Vicente son las de la revisión anterior, sin confirmar. Corrección: el historial de 19-3-3 que citábamos de FotMob no coincide con el de Sportschau desde 1990 (36-10-7 para el Sporting); ahora usamos el de Sportschau. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes.",
+   "nb": "Flashscore.es: no hemos encontrado la ficha de este partido en la revisión de las 20:30 del 5 dic. Bajas sacadas solo de FotMob; sin parte médico oficial de ninguno de los dos clubes todavía. La clasificación es la de 365Scores tras la jornada 12 (antes del Sporting–Marítimo). Revisión 06:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página); sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 6 dic: Flashscore.es no se pudo consultar (no hubo acceso a la página). Revisión 18:00 del 6 dic: Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); el Gil Vicente perdió 1-0 en Amadora y baja al sexto puesto; Nuno Santos pasa a baja y Ioannidis está cerca de volver (Dia de Jogo), lo que adelanta lo que daba FotMob. Esta vez no pudimos abrir FotMob ni la web de partidos de VSPORTS: las dudas del Gil Vicente son las de la revisión anterior, sin confirmar. Corrección: el historial de 19-3-3 que citábamos de FotMob no coincide con el de Sportschau desde 1990 (36-10-7 para el Sporting); ahora usamos el de Sportschau. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión.",
    "hn": "Gil Vicente",
    "an": "Sp Lisbon"
   },
@@ -1407,7 +1248,7 @@
    "a": "premier-che",
    "hn": "Man City",
    "an": "Chelsea",
-   "d": 4,
+   "d": 3,
    "date": "sáb 12 dic",
    "time": "18:30",
    "venue": "Etihad Stadium (Mánchester) · Premier League, jornada 15",
@@ -1420,7 +1261,7 @@
    "form": [
     [
      "Man City",
-     "Empate 1-1 en Brentford (5 dic) con gol de Haaland de penalti y empate local en el 88'; antes, 2-0 al Leeds y 2-2 en el campo del Arsenal."
+     "Perdió 2-1 en el campo del Barça en Champions (8 dic; gol de Haaland); antes, 1-1 en Brentford (5 dic), 2-0 al Leeds y 2-2 en el campo del Arsenal."
     ],
     [
      "Chelsea",
@@ -1520,9 +1361,13 @@
     [
      "The Independent vía Newswav · João Pedro y el viaje a Mánchester (5 dic)",
      "https://newswav.com/article/joao-pedro-in-contention-to-return-from-injury-for-chelsea-s-trip-to-man-ci-A2612_4aHpE9"
+    ],
+    [
+     "FC Barcelona · Barça–Man City (8 dic)",
+     "https://www.fcbarcelona.es/es/partidos/141538/fc-barcelona-man-city-liga-de-campeones-2026-2027"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Sports Mole (4 dic) no daba bajas en el City; del Chelsea no hemos encontrado parte de lesionados de esta semana: algunas webs que salen en la búsqueda hablan de Badiashile y Acheampong, pero son de una temporada anterior y no las tenemos en cuenta. Revisa los partes del jueves y viernes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); hora confirmada en la web oficial de la Premier; el Arsenal empató en el derbi y saca cuatro puntos al City; Kovacic y Nunes son duda en el City y João Pedro y Anselmino en el Chelsea. Posición del Chelsea con 22 puntos: 6.º en ESPN, 7.º en Sky Sports (empate a puntos con Brentford y Bournemouth). Gittens vuelve a estar disponible en el Chelsea. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Sports Mole (4 dic) no daba bajas en el City; del Chelsea no hemos encontrado parte de lesionados de esta semana: algunas webs que salen en la búsqueda hablan de Badiashile y Acheampong, pero son de una temporada anterior y no las tenemos en cuenta. Revisa los partes del jueves y viernes. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); hora confirmada en la web oficial de la Premier; el Arsenal empató en el derbi y saca cuatro puntos al City; Kovacic y Nunes son duda en el City y João Pedro y Anselmino en el Chelsea. Posición del Chelsea con 22 puntos: 6.º en ESPN, 7.º en Sky Sports (empate a puntos con Brentford y Bournemouth). Gittens vuelve a estar disponible en el Chelsea. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Se añade la derrota del City en Barcelona; ninguna fuente consultada informa de lesiones nuevas. Sin parte de Kovacic ni Nunes."
   },
   {
    "id": "psg-pfc",
@@ -1531,7 +1376,7 @@
    "a": "ligue1-pfc",
    "hn": "Paris SG",
    "an": "Paris FC",
-   "d": 4,
+   "d": 3,
    "date": "sáb 12 dic",
    "time": "17:15",
    "venue": "Parc des Princes · Ligue 1, jornada 14",
@@ -1662,7 +1507,7 @@
      "https://www.fortmaillot.com/blog/resultats-ligue-1-journee-12-le-psg-creuse-lecart-lom-et-monaco-frappent-fort/"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). No hay cambio de horario respecto a la programación de octubre. Pendiente: la sanción oficial de Mayulu (comisión de la LFP, miércoles 9), el parte del PSG después del Aston Villa y las bajas del Paris FC, sin parte fiable. Foot Mercato da una lista de bajas sin decir de qué equipo es cada una (Akliouche, Chevalier, Longoni, Simon, Chergui, Krasso, Pagis, entre otros), pero Chergui, Pagis y Simon jugaron ante el Le Mans, así que no la hemos usado. Las fuentes no coinciden en la racha del Paris FC: QuatreTroisTrois habla de dos partidos de liga seguidos sin marcar y Sport News Africa de tres. Maxifoot escribió tras el viernes que el Paris FC estaba a nueve puntos, porque aún no había jugado; tras su empate son ocho. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). No hay cambio de horario respecto a la programación de octubre. Pendiente: la sanción oficial de Mayulu (comisión de la LFP, miércoles 9), el parte del PSG después del Aston Villa y las bajas del Paris FC, sin parte fiable. Foot Mercato da una lista de bajas sin decir de qué equipo es cada una (Akliouche, Chevalier, Longoni, Simon, Chergui, Krasso, Pagis, entre otros), pero Chergui, Pagis y Simon jugaron ante el Le Mans, así que no la hemos usado. Las fuentes no coinciden en la racha del Paris FC: QuatreTroisTrois habla de dos partidos de liga seguidos sin marcar y Sport News Africa de tres. Maxifoot escribió tras el viernes que el Paris FC estaba a nueve puntos, porque aún no había jugado; tras su empate son ocho. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   },
   {
    "id": "atm-val",
@@ -1671,7 +1516,7 @@
    "a": "laliga-val",
    "hn": "Ath Madrid",
    "an": "Valencia",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "14:00",
    "venue": "Riyadh Air Metropolitano · LaLiga, jornada 16",
@@ -1682,7 +1527,8 @@
     "Antes de este partido el Atlético visita al PSV en Champions el miércoles 9 a las 21:00; el Valencia tiene la semana libre.",
     "El Valencia de Javier Aguirre ganó 0-3 en Getafe (Pepelu de penalti y doblete de Danjuma con dos asistencias de Javi Guerra) y sube al 15.º puesto con 16 puntos (El Gol Digital, Valencia CF).",
     "Todas las victorias ligueras del Valencia han llegado fuera de casa: 13 de sus 16 puntos son a domicilio y aún no ha ganado en Mestalla (El Gol Digital).",
-    "El Atlético ha ganado los cinco últimos duelos ante el Valencia en Liga, el último 0-2 en Mestalla el 2 de mayo de 2026 (Comuniate)."
+    "El Atlético ha ganado los cinco últimos duelos ante el Valencia en Liga, el último 0-2 en Mestalla el 2 de mayo de 2026 (Comuniate).",
+    "Antes, el Atlético juega en Eindhoven el miércoles 9 (Champions)."
    ],
    "form": [
     [
@@ -1709,7 +1555,7 @@
      [
       "Cristian Romero",
       "Duda",
-      "Vuelve de una distensión muscular; no jugó ante el Betis y apuestasonline lo da pendiente de evolución"
+      "No viaja a Eindhoven por motivos personales, con permiso del club (El Desmarque, 8 dic); antes venía de una distensión muscular"
      ]
     ],
     "a": [
@@ -1820,9 +1666,13 @@
     [
      "GidStats · Atlético–Valencia",
      "https://gidstats.com/es/futbol/la-liga/2026-12-13-1570483-atletico-madrid-valencia/"
+    ],
+    [
+     "El Desmarque · bajas del Atlético ante el PSV (8 dic)",
+     "https://www.eldesmarque.com/futbol/champions-league/20261208/altas-bajas-atletico-madrid-psv-champions_18_020914098.html"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Pendiente: parte del Atlético tras el PSV (miércoles 9) y la lista de bajas del Valencia, que solo tenemos del 6 dic. Guido Rodríguez cumplió sanción en Getafe y en principio vuelve; no hemos encontrado confirmación. GidStats sitúa el partido a las 16:00 UTC (17:00 en Madrid) y da rachas que no cuadran con las demás fuentes; el horario oficial que citan eldesmarque, el Valencia CF y Comuniate es domingo a las 14:00. Los balances de casa/fuera de Comuniate pueden no incluir aún la jornada 15. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Pendiente: parte del Atlético tras el PSV (miércoles 9) y la lista de bajas del Valencia, que solo tenemos del 6 dic. Guido Rodríguez cumplió sanción en Getafe y en principio vuelve; no hemos encontrado confirmación. GidStats sitúa el partido a las 16:00 UTC (17:00 en Madrid) y da rachas que no cuadran con las demás fuentes; el horario oficial que citan eldesmarque, el Valencia CF y Comuniate es domingo a las 14:00. Los balances de casa/fuera de Comuniate pueden no incluir aún la jornada 15. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Cuti Romero se queda fuera del viaje a Eindhoven por motivos personales; sigue en duda para el domingo."
   },
   {
    "id": "gra-gir",
@@ -1831,7 +1681,7 @@
    "a": "segunda-gir",
    "hn": "Granada",
    "an": "Girona",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "16:15",
    "venue": "Nuevo Los Cármenes · Segunda División, jornada 18",
@@ -1962,7 +1812,7 @@
      "https://www.udalmeriasad.com/noticias/la-liga-se-pondra-al-dia-el-proximo-miercoles"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Elegido en lugar del Almería–Albacete (líder contra el 17.º) por ser un duelo directo entre el tercero y el cuarto con horario oficial de LaLiga; además, el Almería–Albacete tenía fechas contradictorias (LaLiga: vie 11 a las 20:30; futboltotal: dom 13 a las 17:00). Pendiente: parte médico de Van de Beek, lista de bajas actualizada de ambos y cuotas. La racha del Granada varía según la fuente (9, 10 u 11 partidos sin perder, según se cuente o no la Copa). La clasificación se ha calculado con la tabla oficial anterior a la J17 y los resultados del domingo. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 20:30 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Novedad: el Granada jugará el aplazado ante el Tenerife el miércoles 9 (21:00), así que llega con un partido más en las piernas. La ficha de LaLiga en versión internacional muestra las horas en UTC (20:00 = 21:00 en Madrid). Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). Elegido en lugar del Almería–Albacete (líder contra el 17.º) por ser un duelo directo entre el tercero y el cuarto con horario oficial de LaLiga; además, el Almería–Albacete tenía fechas contradictorias (LaLiga: vie 11 a las 20:30; futboltotal: dom 13 a las 17:00). Pendiente: parte médico de Van de Beek, lista de bajas actualizada de ambos y cuotas. La racha del Granada varía según la fuente (9, 10 u 11 partidos sin perder, según se cuente o no la Copa). La clasificación se ha calculado con la tabla oficial anterior a la J17 y los resultados del domingo. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 20:30 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Novedad: el Granada jugará el aplazado ante el Tenerife el miércoles 9 (21:00), así que llega con un partido más en las piernas. La ficha de LaLiga en versión internacional muestra las horas en UTC (20:00 = 21:00 en Madrid). Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   },
   {
    "id": "laz-rom",
@@ -1971,7 +1821,7 @@
    "a": "seriea-rom",
    "hn": "Lazio",
    "an": "Roma",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "12:30",
    "venue": "Estadio Olímpico (Roma) · Serie A, jornada 15",
@@ -2098,7 +1948,7 @@
      "https://www.giallorossi.net/giallorossi-di-sera-wesley-2026-finito-gasp-scuote-la-roma-lazio-frenata-gattuso-vieta-di-parlare-del-derby/"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Ojo: el titular de Tuttosport habla de «la Lazio en 10», pero el propio texto dice que el expulsado fue Dele-Bashiru, del Atalanta; tomamos el texto. Los puntos (Lazio 36, Roma 33) los calculamos con los resultados de la jornada 14; no los hemos visto en una tabla oficial. La hora de las 12:30 sale del calendario de la Lega publicado por Juventus.com; no hay parte de bajas de la Lazio. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); CORRECCIÓN: Dele-Bashiru es jugador de la Lazio, no del Atalanta (LazioPress y varias webs lo confirman): la Lazio acabó con diez y él se pierde el derbi, así que el titular de Tuttosport era correcto y la lectura anterior no. Hora confirmada en la web oficial de la Lega Serie A. Bajas nuevas: Dele-Bashiru, Marusic y Sutalo en la Lazio; Rensch en la Roma. La duración de la baja de Wesley varía según la fuente (40 días o de cuatro a seis semanas). Esta vez no se pudo volver a abrir la crónica de Tuttosport (no se concedió el acceso a tiempo). Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Ojo: el titular de Tuttosport habla de «la Lazio en 10», pero el propio texto dice que el expulsado fue Dele-Bashiru, del Atalanta; tomamos el texto. Los puntos (Lazio 36, Roma 33) los calculamos con los resultados de la jornada 14; no los hemos visto en una tabla oficial. La hora de las 12:30 sale del calendario de la Lega publicado por Juventus.com; no hay parte de bajas de la Lazio. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); CORRECCIÓN: Dele-Bashiru es jugador de la Lazio, no del Atalanta (LazioPress y varias webs lo confirman): la Lazio acabó con diez y él se pierde el derbi, así que el titular de Tuttosport era correcto y la lectura anterior no. Hora confirmada en la web oficial de la Lega Serie A. Bajas nuevas: Dele-Bashiru, Marusic y Sutalo en la Lazio; Rensch en la Roma. La duración de la baja de Wesley varía según la fuente (40 días o de cuatro a seis semanas). Esta vez no se pudo volver a abrir la crónica de Tuttosport (no se concedió el acceso a tiempo). Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   },
   {
    "id": "hof-bay",
@@ -2107,7 +1957,7 @@
    "a": "bundesliga-bay",
    "hn": "Hoffenheim",
    "an": "Bayern Munich",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "17:30",
    "venue": "PreZero Arena (Sinsheim) · Bundesliga, jornada 13",
@@ -2307,7 +2157,7 @@
      "https://ran.joyn.de/sports/ticker/ma12520482-rsc-anderlecht-tsg-hoffenheim"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Bajas del Bayern según Yahoo Nachrichten (3 dic), sin parte oficial del club: el estado de Davies, Gnabry, Upamecano y Urbig puede cambiar tras la Champions del martes 8. El recurso por la sanción de Kimmich se resuelve el 10 dic. No hemos encontrado parte de bajas del Hoffenheim. Los puntos salen de football-data (hasta la jornada 11) más los resultados de la jornada 12; el resultado del Schalke–Dortmund de hoy está pendiente. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); hora confirmada en la web oficial de la Bundesliga (16:30 UTC); el Dortmund ganó en Schalke (0-1) y pasa al Bayern; primer parte de bajas del Hoffenheim (Gendrey, Hajdari, Hranac, De Cat y dudas de Kabak, Rots, Burger y Bernardo). Bundesliga.com llama al estadio «SNP Arena» y nosotros lo teníamos como PreZero Arena: no hemos comprobado si ha cambiado de nombre. LigaInsider ya no incluye a Davies, Gnabry, Upamecano ni Urbig entre las bajas del Bayern, pero no hay parte oficial que lo confirme y los mantenemos como duda. Stuttgart y Elversberg tienen un partido menos. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). Bajas del Bayern según Yahoo Nachrichten (3 dic), sin parte oficial del club: el estado de Davies, Gnabry, Upamecano y Urbig puede cambiar tras la Champions del martes 8. El recurso por la sanción de Kimmich se resuelve el 10 dic. No hemos encontrado parte de bajas del Hoffenheim. Los puntos salen de football-data (hasta la jornada 11) más los resultados de la jornada 12; el resultado del Schalke–Dortmund de hoy está pendiente. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); hora confirmada en la web oficial de la Bundesliga (16:30 UTC); el Dortmund ganó en Schalke (0-1) y pasa al Bayern; primer parte de bajas del Hoffenheim (Gendrey, Hajdari, Hranac, De Cat y dudas de Kabak, Rots, Burger y Bernardo). Bundesliga.com llama al estadio «SNP Arena» y nosotros lo teníamos como PreZero Arena: no hemos comprobado si ha cambiado de nombre. LigaInsider ya no incluye a Davies, Gnabry, Upamecano ni Urbig entre las bajas del Bayern, pero no hay parte oficial que lo confirme y los mantenemos como duda. Stuttgart y Elversberg tienen un partido menos. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   },
   {
    "id": "fen-trb",
@@ -2316,7 +2166,7 @@
    "a": "superlig-trb",
    "hn": "Fenerbahce",
    "an": "Trabzonspor",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "17:00",
    "venue": "Estadio Şükrü Saracoğlu (Kadıköy, Estambul) · Süper Lig, jornada 15",
@@ -2459,7 +2309,7 @@
      "https://www.yenibakishaber.com/fenerbahce-trabzonspor-derbisinde-deplasman-karari"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). La hora (17:00 en Madrid) sale del calendario oficial de la TFF que ya usa la app; la nota de Yeni Bakış no da hora. El Trabzonspor–Çorum seguía en juego cuando lo consultamos: revisa el resultado final. No hemos encontrado partes de bajas de ninguno de los dos. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); el Trabzonspor–Çorum acabó 3-0; Emre Belözoğlu, sancionado; bajas del Trabzonspor según NTV y 61Saat. La web de la TFF no se pudo abrir esta vez: la hora sale de Türkiye Gazetesi y Spor Ekranı, que coinciden con la ya publicada. Savic no jugó ante el Çorum por sanción (NTV); no hemos confirmado que esté disponible para el derbi. Yeni Şafak tituló el 14 nov que Aké se perdería este partido, pero ya volvió a jugar el 5 dic (Fotomaç). Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 18:00 del 6 dic. Flashscore.es no se pudo consultar (no se concedió el acceso a la página a tiempo). La hora (17:00 en Madrid) sale del calendario oficial de la TFF que ya usa la app; la nota de Yeni Bakış no da hora. El Trabzonspor–Çorum seguía en juego cuando lo consultamos: revisa el resultado final. No hemos encontrado partes de bajas de ninguno de los dos. Revisión 06:00 del 7 dic: Flashscore.es no se pudo consultar (sin acceso a la página); el Trabzonspor–Çorum acabó 3-0; Emre Belözoğlu, sancionado; bajas del Trabzonspor según NTV y 61Saat. La web de la TFF no se pudo abrir esta vez: la hora sale de Türkiye Gazetesi y Spor Ekranı, que coinciden con la ya publicada. Savic no jugó ante el Çorum por sanción (NTV); no hemos confirmado que esté disponible para el derbi. Yeni Şafak tituló el 14 nov que Aké se perdería este partido, pero ya volvió a jugar el 5 dic (Fotomaç). Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   },
   {
    "id": "oly-om",
@@ -2468,7 +2318,7 @@
    "a": "ligue1-om",
    "hn": "Lyon",
    "an": "Marseille",
-   "d": 5,
+   "d": 4,
    "date": "dom 13 dic",
    "time": "20:45",
    "venue": "Groupama Stadium · Ligue 1, jornada 14",
@@ -2644,7 +2494,7 @@
      "https://www.footballclubdemarseille.fr/om-actualites/le-mans-levski-auxerre-3-infos-om-semaine-28-novembre-2026.html"
     ]
    ],
-   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). No hay cambio de horario respecto a la programación de octubre. Pendiente: el parte del OM después del partido ante el Niza y el del Lyon tras el Union SG (el jueves). La ficha de Foot Mercato da bajas sin decir de qué equipo es cada una. En el Lyon añade a Bengui João, Nuamah, Kluivert y Tessmann, pero Nuamah jugó en Troyes. En el OM incluye a Weah, Egan-Riley y Aguerd, que la misma web ponía en el once probable ante el Niza. Por eso no los hemos contado. Falta saber el árbitro. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes."
+   "nb": "Partido nuevo en la revisión de las 06:00 del 7 dic. Flashscore.es no se pudo consultar (sin acceso a la página). No hay cambio de horario respecto a la programación de octubre. Pendiente: el parte del OM después del partido ante el Niza y el del Lyon tras el Union SG (el jueves). La ficha de Foot Mercato da bajas sin decir de qué equipo es cada una. En el Lyon añade a Bengui João, Nuamah, Kluivert y Tessmann, pero Nuamah jugó en Troyes. En el OM incluye a Weah, Egan-Riley y Aguerd, que la misma web ponía en el once probable ante el Niza. Por eso no los hemos contado. Falta saber el árbitro. Revisión 12:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo); sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 7 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Esta revisión se centró en los partidos de Champions del 8 y 9 dic; en este partido no hay cambios. Revisión 06:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 12:00 del 8 dic: Flashscore.es no se pudo consultar (la petición de acceso a la página no se respondió a tiempo). Sin novedades encontradas en el resto de fuentes. Revisión 18:00 del 8 dic: Flashscore.es no se pudo consultar; sin novedades encontradas en el resto de fuentes. Revisión 06:00 del 9 dic: Flashscore.es no se consultó para este partido; sin novedades buscadas en esta revisión."
   }
  ]
 }
